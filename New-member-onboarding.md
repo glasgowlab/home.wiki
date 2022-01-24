@@ -1,6 +1,6 @@
 ## Welcome!
 We're glad you're here!
-TOC: [[Getting started]] | 
+TOC: [Getting started](#Getting started) | 
 [[New member onboarding#If you will be working in the wet lab...]] | [[New member onboarding#Software]] | [[New member onboarding#Where is stuff around the lab]] | [[New member onboarding#Recycling and waste]] | 
 
 ### Getting started
