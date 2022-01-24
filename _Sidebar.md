@@ -15,7 +15,7 @@
 
 ## Wet lab
 * Wet lab basics
-* EHS / Safety / Waste disposal
+* EHS / safety / waste disposal
 * [Chemical inventory](https://docs.google.com/spreadsheets/d/1s9xD0TldwpKejumfCu3w8Pt3SysrjGUIe58-3hbLaiI/edit#gid=0)
 * Molecular biology record-keeping
 * Buffers and reagents
