@@ -23,6 +23,6 @@
 * Mercury at CUIMC
 * Getting started with Rosetta
   * Install Pyrosetta
-  * Rosetta tutorials and other links
+  * Tutorials
 * Computational protocols
 * Useful tools
