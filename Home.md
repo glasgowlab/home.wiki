@@ -8,3 +8,4 @@
 * Google calendars, for meetings
 * [Slack](https://glasgow-lab.slack.com), for gup-shup
 * [Public lab website](https://www.glasgowlab.org), which we can eventually migrate here
+* [[Group meeting schedule]]
