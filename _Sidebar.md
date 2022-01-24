@@ -2,7 +2,7 @@
 [[How to use this wiki]]
 
 ## General
-* New member onboarding
+* [[New member onboarding]]
 * Lab jobs
 * Columbia/BMB info
 * Seminar schedules
