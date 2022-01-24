@@ -1,5 +1,3 @@
-**Group meetings**
-
 Tuesdays at 3:15 pm in the Hammer 5 seminar room
 
 RT: round table discussion
