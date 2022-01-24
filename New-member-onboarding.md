@@ -1,7 +1,9 @@
 ## Welcome!
 We're glad you're here!
-TOC: [Getting started](#Getting-started) | 
-[[New member onboarding#If you will be working in the wet lab...]] | [[New member onboarding#Software]] | [[New member onboarding#Where is stuff around the lab]] | [[New member onboarding#Recycling and waste]] | 
+
+[Getting started](#Getting-started) | [Starting in the wet lab](#If-you-will-be-working-in-the-wet-lab...) | [Software](#Software) | [Where to find things](#Where-is-stuff-around-the-lab) | [Recycling and waste](#Recycling-and-waste)
+
+***
 
 ### Getting started
 Here's a checklist of things you need to get going.
@@ -23,13 +25,13 @@ Complete [C-14 training](https://research.columbia.edu/certificate-fitness-infor
 * PyMOL, ChemDraw, Schrodinger software: Columbia has licenses, found [here](https://library.columbia.edu/libraries/dsc/scisoftware.html)
 
 ### Where is stuff around the lab
-Office supplies
+**Office supplies**
 * Tape, tube labels, lab markers, etc.: bottom drawer in the second bay, across from the door in room 503
 * *computer cables, dongles...*
 * *lab phone...*
 * Printer/Photocopier/Scanner: currently in the Steckelberg lab, and the *IP address is...* (or connect via USB)
 
-Safety equipment and PPE
+**Safety equipment and PPE**
 * Lab coats and goggles: in the drawer next to the office supplies across from the door in room 503
 * First aid kit: *ordered this*
 * Chemical spill kit: *ordered this*
@@ -38,12 +40,12 @@ Safety equipment and PPE
 * Eyewashes are in the sinks. Turn these on periodically so they don't get gross.
 
 ### Recycling and waste
-Many types of waste can be recycled.
+**Many types of waste can be recycled.**
 * Office paper, cardboard, and small/medium plastics: we take this out ourselves to the blue bin at the end of the hall, or by the freight elevator between the IGM offices and the cold room
 * Cardboard boxes: heavy cardboard used for shipping (e.g. equipment, electronics, books) should be flattened and placed next to the freight elevator
 * Batteries and lightbulbs: *no clue about this, TBD*
 
-Lab waste
+**Lab waste**
 * *Biohazard waste* including plates and bio-contaminated consumables go in the red bins, which should have red bags in them.
 * *Sharps* including tips and serological pipettes go in the red sharps bin. We take this out by the freight elevators as well when it gets full, and we can pick up a new one there too.
 * *Glass* goes in a cardboard glass waste box.
