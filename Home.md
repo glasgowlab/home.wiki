@@ -1,4 +1,4 @@
-## Welcome to the Glasgow Lab wiki!
+## Hello world
 
 [[How to use this wiki]]: adding/editing pages, writing markdown, searching, adding images
 
