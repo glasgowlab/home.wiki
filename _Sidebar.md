@@ -1,8 +1,6 @@
 ## Home
 [[How to use this wiki]]
 
-***
-
 ## General
 * New member onboarding
 * Lab jobs
@@ -11,8 +9,6 @@
 * Lab contact list
 * How to order
 
-***
-
 ## Wet lab
 * Wet lab basics
 * EHS / safety / waste disposal
@@ -20,8 +16,6 @@
 * Molecular biology record-keeping
 * Buffers and reagents
 * Protocols library
-
-***
 
 ## Dry lab
 * Server access
