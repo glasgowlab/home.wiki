@@ -6,7 +6,7 @@ RT: round table discussion
 
 **2/1**	RT
 
-**2/8**	> RT
+**2/8**	RT
 
 **2/15** Kyle Weber
 
