@@ -7,5 +7,5 @@
 * Google groups, which is our email listserv
 * Google calendars, for meetings
 * [Slack](https://glasgow-lab.slack.com), for gup-shup
-* [Public lab website](https://www.glasgowlab.org), which we can eventually migrate to the Lab GitHub
+* [Public lab website](https://www.glasgowlab.org), which we can eventually migrate to hosting on the the Lab GitHub
 * [[Group meeting schedule]]
