@@ -1,4 +1,3 @@
-## COVID PCR testing schedule
 Make an appointment through the [Columbia Testing Portal](http://secure.health.columbia.edu/) for the Black Building lobby.
 
 You can set appointments a week in advance.
