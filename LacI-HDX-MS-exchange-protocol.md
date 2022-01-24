@@ -9,7 +9,7 @@ Check all pH values!
 Time points: 0 s, 15 s, 30 s, 45 s, 1 min, 5 min, 15 min, 1 h, 2 h, 4 h
 Label tubes for all TPs.
 
-Thaw aliquot of LacI at 1 mg/ml, spin 20 min at max speed at 4C in tabletop centrifuge, and filter the supe.
+Thaw aliquot of the protein sample at 1 mg/ml, spin 20 min at max speed at 4C in tabletop centrifuge, and filter the supe.
 
 ## Exchange
 1. Pipette 100 µl quench into all TP tubes.
@@ -20,7 +20,7 @@ Thaw aliquot of LacI at 1 mg/ml, spin 20 min at max speed at 4C in tabletop cent
 
 All samples will have ~3 µM final protein concentration in 200 µl volumes.
 
-Don't forget to collect MS/MS for a few water samples (no exchange).
+Don't forget to save enough protein for MS/MS on a few water samples (no exchange).
 
 ## Storage
 -80C
