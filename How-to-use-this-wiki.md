@@ -1,5 +1,3 @@
-# How to use this wiki
-
 ## Who can access this wiki
 This wiki is housed on Github and is not private, but I think only people who are members of our lab's GitHub organization can add or edit pages. It's not indexed by Google.
 
