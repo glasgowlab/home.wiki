@@ -39,6 +39,7 @@ Add your favorites!
 * Circular dichroism protocol
 * Biolayer interferometry protocol
 * [[Differential scanning fluorometry protocol]]
+* [[Bradford assay]]
 
 ### HDX/MS
 * [[LacI HDX: exchange protocol]]
