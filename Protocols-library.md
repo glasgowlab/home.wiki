@@ -32,9 +32,9 @@ Add your favorites!
 * Using the FPLC
 
 ### Protein characterization
-* SDS-PAGE protocol
-* Coomassie staining protocol
-* Western blotting protocol
+* [[SDS-PAGE protocol]]
+* [[Coomassie staining protocol]]
+* [[Western blotting protocol]]
 * Pulldown protocol
 * Circular dichroism protocol
 * Biolayer interferometry protocol
