@@ -14,7 +14,7 @@ Add your favorites!
   * Less quick 'n less dirty CaCl2 comp cells preparation
   * [[Electrocompetent cells preparation]]
 * Transformations
-  * Chemical transformation
+  * [[Chemical transformation]]
   * [[Electroporation]]
 * Yeast plasmid purification
 * Zymoprep protocol
