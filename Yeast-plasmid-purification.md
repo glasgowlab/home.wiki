@@ -6,7 +6,7 @@ Singh and Weil. [Analytical Biochemistry 307, 13-17.](https://doi.org/10.1016/S0
 * Lyticase from ICN Biomedicals
   * 1.2 M sorbitol
   * 0.1 M NaPO4 buffer, pH 7.4
-  * 5 mg/ml Arthrobactor luteus lyticase. (I substituted an equal mass of Zymolyase)
+  * 5 mg/ml Arthrobactor luteus lyticase. (can substitute an equal mass of Zymolyase)
 * Qiagen Miniprep Kit
 
 **For 1 L yeast grown overnight in YPD media**
