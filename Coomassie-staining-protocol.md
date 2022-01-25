@@ -1,4 +1,4 @@
-From Studier, F., Protein Expression and Purification, 1995
+From Studier, F., Protein Expression and Purification, 1995, this is the quick way to stain a gel.
 
 **Solutions**
 * _Stain solution 1:_  50% EtOH, 10% acetic acid
