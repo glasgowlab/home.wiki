@@ -1,6 +1,9 @@
 _**Biotinylation of avi-tagged proteins**_
 
 This protocol uses a [kit](https://www.avidity.com/commerce/product.asp?NUMBER=1), but works fine with BirA we purify ourselves too.
+* Biomix A: 0.5M bicine buffer solution, pH 8.3
+* Biomix B: 100mM ATP, 100mM Mg(OAc)2, 500uM d-biotin
+* 1 mg/mL BirA biotin-protein ligase
 
 1.	Buffer exchange proteins into 10 mM Tris-HCl, pH 8.0. (Salt inhibits BirA.)
 2.	Dilute to 1 mg/ml protein solution.
