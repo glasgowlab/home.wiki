@@ -9,7 +9,7 @@ Add your favorites!
 * Golden Gate cloning
 * Competent cells preparation
   * [[RbCl comp cells preparation]]
-  * Inoue comp cells preparation
+  * [[Inoue comp cells preparation]] (tricky, but best comp cells ever)
   * [[Quick 'n dirty CaCl2 comp cells preparation]]
   * Less quick 'n less dirty CaCl2 comp cells preparation
   * [[Electrocompetent cells preparation]]
