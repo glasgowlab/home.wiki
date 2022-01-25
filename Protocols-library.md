@@ -28,7 +28,7 @@ Add your favorites!
 * Benchtop nickel purification
 * [[Ni regeneration protocol]]
 * TEV protease cleavage protocol
-* BirA biotinylation protocol
+* [[BirA biotinylation protocol]]
 * Using the FPLC
 
 ### Protein characterization
