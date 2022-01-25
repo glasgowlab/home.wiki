@@ -25,7 +25,7 @@ Add your favorites!
 * Compiled yeast protein expression methods
 * Generic LacI/GalR family protein purification protocol
 * Benchtop nickel purification
-* Ni regeneration protocol
+* [[Ni regeneration protocol]]
 * TEV protease cleavage protocol
 * BirA biotinylation protocol
 * Using the FPLC
@@ -36,7 +36,7 @@ Add your favorites!
 * Pulldown protocol
 * Circular dichroism protocol
 * Biolayer interferometry protocol
-* Differential scanning fluorometry protocol
+* [[Differential scanning fluorometry protocol]]
 
 ### HDX/MS
 * [[LacI HDX: exchange protocol]]
