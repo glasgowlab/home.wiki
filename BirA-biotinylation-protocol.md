@@ -1,5 +1,6 @@
 _**Biotinylation of avi-tagged proteins**_
-This uses a [kit](https://www.avidity.com/commerce/product.asp?NUMBER=1), but works fine with BirA we purify ourselves too.
+
+This protocol uses a [kit](https://www.avidity.com/commerce/product.asp?NUMBER=1), but works fine with BirA we purify ourselves too.
 
 1.	Buffer exchange proteins into 10 mM Tris-HCl, pH 8.0. (Salt inhibits BirA.)
 2.	Dilute to 1 mg/ml protein solution.
