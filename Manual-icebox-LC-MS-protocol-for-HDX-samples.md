@@ -1,4 +1,4 @@
-## OPERATING THE LC/MS AND COLLECTION OF MS DATA
+## Operating the LC/MS and collection of MS data
 1. Check that VICI box is set to A.
 2. Check 0.1% formic acid solution is full – if not, make some more.
 3. Loosen the 2 black valves on HPLC and place beakers under them, then press the buttons to turn the pumps on.
@@ -27,7 +27,7 @@
 26. Wait for the pressure to be constant in both pumps, then run the MS/MS sample the same way after a few minutes, except with the MS-MS protocol instead of HDX-MS.
 27. If there are a good number of peptides (>75) and PSMs (~300-400) from MS/MS according to PeptideExplorer, fill the cooler with ice water so that all the lines are submerged, switch the method back to HDX-MS, and run the samples, starting with a water sample for the zero TP.
 
-## SHUT DOWN
+## Shut down protocol
 1. 15-20 minute wash in the top pump of acetonitrile
 2. Switch off and wait for both pumps to stop
 3. Put away columns
