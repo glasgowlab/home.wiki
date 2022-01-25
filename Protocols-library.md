@@ -16,7 +16,7 @@ Add your favorites!
 * Transformations
   * [[Chemical transformation]]
   * [[Electroporation]]
-* Yeast plasmid purification
+* [[Yeast plasmid purification]]
 * Zymoprep protocol
 
 ### Protein expression and purification
