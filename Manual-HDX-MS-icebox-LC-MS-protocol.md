@@ -1,4 +1,4 @@
-## OPERATING THE LC/MS AND COLLECTION OF MS DATA.
+## OPERATING THE LC/MS AND COLLECTION OF MS DATA
 1. Check that VICI box is set to A.
 2. Check 0.1% formic acid solution is full – if not, make some more.
 3. Loosen the 2 black valves on HPLC and place beakers under them, then press the buttons to turn the pumps on.
