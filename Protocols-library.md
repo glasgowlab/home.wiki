@@ -12,10 +12,10 @@ Add your favorites!
   * Inoue comp cells preparation
   * Quick 'n dirty CaCl2 comp cells preparation
   * Less quick 'n less dirty CaCl2 comp cells
-  * Electrocompetent cells preparation
+  * [[Electrocompetent cells preparation]]
 * Transformations
-  * Chemical transformations
-  * Electroporations
+  * Chemical transformation
+  * [[Electroporation]]
 * Yeast plasmid purification
 * Zymoprep protocol
 
