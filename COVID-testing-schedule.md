@@ -14,4 +14,4 @@ You can get tested once a week, but the week resets on Monday (so you could get 
 
 **Thursday:** Malcolm Wells
 
-**Friday:** Daniel Pineda
+**Friday:** Daniel Pineda, Kyle Helms 
