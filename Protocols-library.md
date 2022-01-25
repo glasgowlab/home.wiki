@@ -24,18 +24,20 @@ Add your favorites!
 * Culturing mammalian cells
 * Compiled yeast protein expression methods
 * Generic LacI/GalR family protein purification protocol
-* Benchtop nickel purification / Ni regeneration
-* TEV protease cleavage
+* Benchtop nickel purification / Ni regeneration protocol
+* TEV protease cleavage protocol
+* BirA biotinylation protocol
 * Using the FPLC
 
 ### Protein characterization
 * SDS-PAGE protocol
 * Western blotting protocol
-* Pulldowns
+* Pulldown protocol
 * Circular dichroism protocol
 * Biolayer interferometry protocol
 
 ### HDX/MS
 * [[LacI HDX: exchange protocol]]
+* [[Packing a trap column]]
 * Detailed HDX protocol with the LEAP system
 * Quench buffers
