@@ -18,6 +18,7 @@ Add your favorites!
   * [[Electroporation]]
 * [[Yeast plasmid purification]]
 * Zymoprep protocol
+* [[Ethanol precipitation]]
 
 ### Protein expression and purification
 * Autoinduction protocol
