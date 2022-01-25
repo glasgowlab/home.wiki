@@ -11,7 +11,7 @@ Add your favorites!
   * RbCl comp cells preparation
   * Inoue comp cells preparation
   * Quick 'n dirty CaCl2 comp cells preparation
-  * Less quick 'n less dirty CaCl2 comp cells
+  * Less quick 'n less dirty CaCl2 comp cells preparation
   * [[Electrocompetent cells preparation]]
 * Transformations
   * Chemical transformation
@@ -35,6 +35,7 @@ Add your favorites!
 * Pulldown protocol
 * Circular dichroism protocol
 * Biolayer interferometry protocol
+* Differential scanning fluorometry protocol
 
 ### HDX/MS
 * [[LacI HDX: exchange protocol]]
