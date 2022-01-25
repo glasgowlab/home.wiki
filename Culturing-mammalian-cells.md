@@ -100,4 +100,5 @@ Cells should not be maintained indefinitely (usually less than 20 passages or so
  
 ## Useful information for various sizes of cell culture dishes and flasks
 There are various sizes of dishes and flasks used for cell culture. Some useful numbers such as surface area and volumes of dissociation solutions are given below for various size culture vessels.
+
 ![](https://github.com/glasgowlab/home/blob/main/images/cell_culture_dishes.png)
