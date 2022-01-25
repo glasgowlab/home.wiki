@@ -4,7 +4,7 @@
 
 2. Prepare 50 μl BSA Standard at 1 mg/ml and at 0.1 mg/ml. 
 
-3. Prepare 40 μl 20x dilution of cell extract.
+3. Prepare 40 μl 20x dilution of protein sample, or cell extract (this can vary depending on your rough estimation of concentration).
 
 4. Add 800 μl water to 7 cuvettes. 
 
