@@ -7,29 +7,21 @@ This rubidium chloride protocol gives better transformation efficiencies than th
 * dry ice / isopropanol bath
 
 **TFB1**
-30 mM potassium acetate
-
-10 mM CaCl2
-
-50 mM MnCl2
-
-100 mM RbCl
-
-15% glycerol
-
+* 30 mM potassium acetate
+* 10 mM CaCl2
+* 50 mM MnCl2
+* 100 mM RbCl
+* 15% glycerol
 Adjust pH to 5.8 with 1 M acetic acid. Filter-sterilize (0.45 µM) and store at RT.
 
 **TFB2**
-
-10 mM MOPS or PIPES (pH 6.5)
-
-75 mM CaCl2
-
-10 mM RbCl
-
-15% glycerol
-
+* 10 mM MOPS or PIPES (pH 6.5)
+* 75 mM CaCl2
+* 10 mM RbCl
+* 15% glycerol
 Adjust pH to 6.5 with 1 M KOH. Filter-sterilize (0.45 µM) and store at RT.
+
+**Protocol**
 
 1. Inoculate a single colony from an LB plate into 2.5 ml of LB medium + antibiotics. Incubate overnight at 37 °C with shaking at 225 rpm.
 
