@@ -8,8 +8,8 @@
 **Protocol**
 * Cut away stacking gel, cut corner for orientation, and soak in transfer buffer 45 min.
 * Cut PVDF and four 3mm Whatman blotting paper to correct size.  Cut corner of PVDF.
-* Wet PVDF with methanol, soak 5 minutes in H20, then 10 minutes in transfer buffer.  Blotting papers in transfer buffer 10 min
-* Sandwich (protein moves towards (+) anode... not the same each instrument).  Note orientation.
+* Wet PVDF with methanol, soak 5 minutes in H20, then 10 minutes in transfer buffer.  Leave the blotting papers in transfer buffer for 10 min, shaking gently.
+* **Transfer:** Sandwich the gel and membrane between the blotting papers and start the power (protein moves towards (+) anode... not the same each instrument).  Note orientation.
 * **Block:** 1 hr on rocker with 5% milk/TBST. Use the lid of tip box and 15 mL fluid to cover blot. 
 * **Wash:** 10 minutes 3X in 15 mL TBST.
 * **Secondary antibody:** incubate 30 minutes with antibody in TBST (0.1%).  10-50 ng/ml.
