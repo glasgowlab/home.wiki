@@ -1,4 +1,4 @@
-## Links to some wet lab protocols.
+## Wet lab protocols.
 Add your favorites!
 
 ### Cloning
