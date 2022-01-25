@@ -24,7 +24,8 @@ Add your favorites!
 * Culturing mammalian cells
 * Compiled yeast protein expression methods
 * Generic LacI/GalR family protein purification protocol
-* Benchtop nickel purification / Ni regeneration protocol
+* Benchtop nickel purification
+* Ni regeneration protocol
 * TEV protease cleavage protocol
 * BirA biotinylation protocol
 * Using the FPLC
