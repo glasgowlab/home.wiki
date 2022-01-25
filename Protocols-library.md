@@ -41,6 +41,6 @@ Add your favorites!
 ### HDX/MS
 * [[LacI HDX: exchange protocol]]
 * [[Packing a trap column]]
-* [[Manual HDX/MS icebox LC/MS protocol]]
-* Detailed HDX protocol with the LEAP system
+* [[Manual icebox LC/MS protocol for HDX samples]]
+* Detailed HDX/MS protocol with the LEAP system
 * Quench buffers
