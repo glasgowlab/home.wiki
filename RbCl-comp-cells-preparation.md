@@ -6,7 +6,7 @@ This rubidium chloride protocol gives better transformation efficiencies than th
 * TFB2, ice-cold
 * dry ice / isopropanol bath
 
-**TFB1**
+_TFB1_
 * 30 mM potassium acetate
 * 10 mM CaCl2
 * 50 mM MnCl2
@@ -14,7 +14,7 @@ This rubidium chloride protocol gives better transformation efficiencies than th
 * 15% glycerol
 Adjust pH to 5.8 with 1 M acetic acid. Filter-sterilize (0.45 µM) and store at RT.
 
-**TFB2**
+_TFB2_
 * 10 mM MOPS or PIPES (pH 6.5)
 * 75 mM CaCl2
 * 10 mM RbCl
