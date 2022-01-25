@@ -33,6 +33,7 @@ Add your favorites!
 
 ### Protein characterization
 * SDS-PAGE protocol
+* Coomassie staining protocol
 * Western blotting protocol
 * Pulldown protocol
 * Circular dichroism protocol
