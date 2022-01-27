@@ -2,7 +2,7 @@
 Add your favorites!
 
 ### Cloning
-* PCR
+* [[PCR]]
 * Quikchange
 * Site-directed mutagenesis
 * Gibson cloning
