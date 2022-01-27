@@ -16,6 +16,7 @@
 * Molecular biology record-keeping
 * Buffers and reagents
 * [[Protocols library]]
+* DNA synthesis and primers
 
 ## Dry lab
 * Server access
