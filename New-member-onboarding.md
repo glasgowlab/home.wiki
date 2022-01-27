@@ -35,10 +35,11 @@ Complete [C-14 training](https://research.columbia.edu/certificate-fitness-infor
 **Safety equipment and PPE**
 * Lab coats and goggles: in the drawer next to the office supplies across from the door in room 503
 * First aid kit: *ordered this*
-* Chemical spill kit: *ordered this*
+* Chemical spill kit: under the FPLC computer desk
 * Fire blanket and fire extinguishers: on the wall in room 505, next to the door
 * *should get some flashlights*
 * Eyewashes are in the sinks. Turn these on periodically so they don't get gross.
+* Face shield for cutting gels under UV: hanging on the wall in the gel room
 
 ### Recycling and waste
 **Many types of waste can be recycled.**
