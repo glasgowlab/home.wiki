@@ -1,0 +1,24 @@
+## _E. coli_
+For full genotypes see [here](https://openwetware.org/wiki/E._coli_genotypes).
+
+### Cloning
+* TOP10 (good cloning strain)
+* TG1 (grows fast, but not recA-)
+
+### Protein expression
+* BL21(DE3)
+* BL21(DE3) pLysS (CmR)
+* BL21-AI (induced by arabinose, not IPTG)
+* [LOBSTR](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4086167/)
+* DH10B(DE3)
+
+### LacI KO strains
+* JW0336-1 from _E. coli _ Keio Collection / Coli Genetics Stock Collection (lacI785(del)::kan, CGSC #8525)
+* homemade BL21-AI lacI KO strain (KanR)
+* E. coli DH10B lac:220 from Raman lab
+
+## Yeast
+* Saccharomyces cerevisiae, EBY100
+
+## Bacillus
+* Bacillus subtilis 168 WT
