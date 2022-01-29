@@ -13,12 +13,12 @@ For full genotypes see [here](https://openwetware.org/wiki/E._coli_genotypes).
 * DH10B(DE3)
 
 ### LacI KO strains
-* JW0336-1 from _E. coli _ Keio Collection / Coli Genetics Stock Collection (lacI785(del)::kan, CGSC #8525)
+* JW0336-1 from _E. coli_ Keio Collection / Coli Genetics Stock Collection (lacI785(del)::kan, CGSC #8525)
 * homemade BL21-AI lacI KO strain (KanR)
-* E. coli DH10B lac:220 from Raman lab
+* DH10B lac:220 from Raman lab
 
 ## Yeast
-* Saccharomyces cerevisiae, EBY100
+* _Saccharomyces cerevisiae_, EBY100
 
-## Bacillus
+## _Bacillus_
 * Bacillus subtilis 168 WT
