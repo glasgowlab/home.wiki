@@ -8,6 +8,7 @@
 * Seminar schedules
 * Lab contact list
 * How to order
+* [[Group meeting schedule]]
 
 ## Wet lab
 * Wet lab basics
