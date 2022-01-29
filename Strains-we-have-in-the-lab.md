@@ -21,4 +21,4 @@ For full genotypes see [here](https://openwetware.org/wiki/E._coli_genotypes).
 * _Saccharomyces cerevisiae_, EBY100
 
 ## _Bacillus_
-* Bacillus subtilis 168 WT
+* _Bacillus subtilis_ 168 WT
