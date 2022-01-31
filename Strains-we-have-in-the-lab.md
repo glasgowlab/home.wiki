@@ -15,7 +15,7 @@ For full genotypes see [here](https://openwetware.org/wiki/E._coli_genotypes).
 
 ### LacI KO strains
 * JW0336-1 from _E. coli_ Keio Collection / Coli Genetics Stock Collection (lacI785(del)::kan, CGSC #8525)
-* homemade BL21-AI lacI KO strain (KanR)
+* homemade BL21-AI lacI KO strain (CmR)
 * DH10B lac:220 from Raman lab
 
 ## Yeast
