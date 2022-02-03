@@ -6,7 +6,7 @@
 * Lab jobs
 * Columbia/BMB info
 * [[Seminar schedules]]
-* Lab contact list
+* [[Lab contact list]]
 * How to order
 * [[Group meeting schedule]]
 
