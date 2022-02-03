@@ -1,7 +1,6 @@
 ## Boston Protein Modeling and Design Club
 * First Tuesday every month
-* Youtube
-* Twitter
+* [YouTube page](https://www.youtube.com/c/BostonProteinDesignandModelingClub)
 
 ## BMB student seminar & social
 * Third Friday each month
