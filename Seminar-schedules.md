@@ -7,6 +7,10 @@
 
 ## Upcoming seminars at Columbia
 
+### Department seminar series
+* Third Thursday of every month at 2:45 PM in HHSC 301
+* 2/17: **Kristen Lynch** from University of Pennsylvania, "RNA Processing in the Immune System"
+
 ### Leemor Joshua-Tor
 
 “Mad About U: Regulating a Developmental miRNA”
