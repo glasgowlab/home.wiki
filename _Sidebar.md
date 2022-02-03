@@ -5,7 +5,7 @@
 * [[New member onboarding]]
 * Lab jobs
 * Columbia/BMB info
-* Seminar schedules
+* [[Seminar schedules]]
 * Lab contact list
 * How to order
 * [[Group meeting schedule]]
