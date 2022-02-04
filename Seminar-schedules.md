@@ -17,10 +17,10 @@ Tuesday, February 8, 2022 at 11:00am
 * Webinar ID: 927 9218 9419 / Passcode: 559942
 
 ### Engineering in Medicine Symposium
+Thursday, February 17, 2022, 10:30AM - 5:00PM EST
+
 * [Program](https://www.bme.columbia.edu/files/seas/content/2022_eim_program_v1.pdf)
 * More information and registration link [here](https://www.bme.columbia.edu/columbia-university-6th-annual-engineering-medicine-symposium-february-17-2022)
-
-Thursday, February 17, 2022, 10:30AM - 5:00PM EST
 
 ## Boston Protein Modeling and Design Club
 * First Tuesday every month
