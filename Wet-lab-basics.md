@@ -35,9 +35,11 @@ You are part of a lab, so it is important to be a good lab citizen.
 ### Common equipment
 * Anytime you centrifuge, all tubes need to be balanced. Unbalanced centrifugation is damaging to the centrifuge and can become dangerous in certain cases. Balance everything.
 * Chemidoc gel imager: trays are in a drawer underneath the imager, please rinse and wipe dry with a paper towel after use.
+* UV transilluminator: wipe this down after use, and use the built-in shield as well as the face-shield (hanging on the wall near the transilluminator) when cutting out bands.
 * NanoDrop: after use, please wipe the sample pedestal with a kimwipe wetted with deionized water, followed by a dry kimwipe.
 * Shakers: if you are doing a large-scale expression and need particular temperatures or a lot of space, check with everyone else to make sure you won't be disrupting someone else's experiment.
 * FPLC: SEC runs in particular can take a long time, so check with others to make sure everyone can schedule their run. Be considerate... some proteins are less stable, and some proteins we don't know, so collectively prioritize those. Try to get your samples off as soon as your run is done. Make sure to leave the buffers full, the waste beaker empty, the lines washed, the valves purged, and the fraction collector empty. Save your runs with your initials and date. After you use columns, equilibrate them in water (for short periods) or 20% ethanol (for longer periods). Filter everything that goes on the FPLC and degas all buffers. No cell lysates.
+* Gel area: keep this area clean and tidy by retrieving your gels right away after you run them. You can store DNA gels short-term in a covered box in the fridge in TAE buffer, but the DNA will diffuse over time. Wipe everything down with water after use, including gel boxes and gel-related materials. If you won't be running more gels, wash out the gel boxes. Put all items away in drawers after use to leave the area open for others. Gelred is light-sensitive.
 
 ### Locations of certain common reagents
 * All common enzymes are in the -20° C freezer in room 501.
