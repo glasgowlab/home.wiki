@@ -33,7 +33,9 @@ You are part of a lab, so it is important to be a good lab citizen.
 * Only dispense enzymes with clean tips – you do not want to contaminate the enzyme tube with anything.
 
 ### Common equipment
-* **Centrifuges** Anytime you centrifuge, all tubes need to be balanced. Unbalanced centrifugation is damaging to the centrifuge and can become dangerous in certain cases. Balance everything. If you need it cold, keep the lid closed; otherwise, set the temperature up or turn it off and leave it open.
+* **Centrifuges**
+  * Anytime you centrifuge, all tubes need to be balanced. Unbalanced centrifugation is damaging to the centrifuge and can become dangerous in certain cases. Balance everything.
+  * If you need it cold, keep the lid closed; otherwise, set the temperature up or turn it off and leave it open.
 * **NanoDrop:** after use, please wipe the sample pedestal with a kimwipe wetted with deionized water, followed by a dry kimwipe.
 * **Shakers:** if you are doing a large-scale expression and need particular temperatures or a lot of space, check with everyone else to make sure you won't be disrupting someone else's experiment.
 * **FPLC** 
