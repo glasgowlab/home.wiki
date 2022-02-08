@@ -9,7 +9,7 @@ These are your tools - take care of them and don't use others' pipettes. Clean t
 
 ### Sterile and autoclaved materials
 * Many experiments require sterile technique and tools. This is another reason to avoid borrowing things from other people’s benches – you do not want to contaminate any of their things. For this reason, it is normal practice for each person to have their own sterile water, sterile pipette tips, and sterile media. All of these are available so there should be no reason to borrow these things from other people. Once you open media, it's yours, so keep it on your bench.
-* If you can, aliquot from common stocks into a separate container, to avoid potentially contaminating the common stock.
+* If you can, aliquot from common stocks into a separate container to avoid potentially contaminating the common stock.
 Things that are sterile are marked with autoclave tape. Autoclave tape has white stripes that turn black after the tape has been sterilized in the autoclave. Check the tape to make sure that whatever you think is sterile has in fact been sterilized.
 
 ### Dishes and sinks
@@ -22,7 +22,7 @@ The dishwasher on the 5th floor across the hall from our lab currently works - f
 ### Deliveries
 * When boxes arrive, please unpack them. You can let whoever's thing it is know that their thing came, or if you don't know whose thing it is, send a general message on Slack.
 * Store things in the fridge, at -20C, or at -80C right away if the item requires it.
-* If the delivery person asks, please sign and write the date of arrival on the packing slip and put the it on the desk near the back windows in room 503 with the other packing slips.
+* If the delivery person asks, please sign and write the date of arrival on the packing slip. You can put packing slips on the desk near the back windows in room 503 with the other packing slips.
 
 ### Common materials
 You are part of a lab, so it is important to be a good lab citizen.
