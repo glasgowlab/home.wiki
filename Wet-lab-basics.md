@@ -58,7 +58,7 @@ You are part of a lab, so it is important to be a good lab citizen.
   * Chloramphenicol is dissolved in 70% EtOH and in the fridge. It is 34mg/mL, which is generally 1000x concentrated.
   * Kanamycin is dissolved in water. There are aliquots at 30 mg/mL in the freezer compartment of the fridge in room 503. This is also generally 1000x concentrated.
 * Competent cells are always kept at -80° C. Always keep the cells cold. Only take cells you are going to use.
-* Bacterial plates are kept in the fridge (4° C). Note that while the sleeves of the plates are labeled. Do not remove labels from the sleeves and confuse others.
+* Bacterial plates are kept in the fridge (4° C). The sleeves of the plates are labeled. Do not remove labels from the sleeves and confuse others.
 
 ### If you have questions
 Just ask someone. Everyone is willing to help. It’s better to know what you’re doing and understand correct procedures than to be guessing! If you think you’ve made a mistake, contaminated a reagent or enzyme, or noticed contamination in something, please let someone know. Always better to fix problems than to try and hide them.
