@@ -11,7 +11,7 @@
 * [[Group meeting schedule]]
 
 ## Wet lab
-* Wet lab basics
+* [[Wet lab basics]]
 * EHS / safety / waste disposal
 * [Chemical inventory](https://docs.google.com/spreadsheets/d/1s9xD0TldwpKejumfCu3w8Pt3SysrjGUIe58-3hbLaiI/edit#gid=0)
 * Molecular biology
