@@ -5,6 +5,7 @@ Add your favorites!
 * [[PCR]]
 * Quikchange
 * Site-directed mutagenesis
+* [[PCR Mutagenesis (QuikChange® II)]]
 * [[Gibson cloning]]
 * Golden Gate cloning
 * Competent cells preparation
