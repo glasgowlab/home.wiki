@@ -32,6 +32,6 @@
 
 #### 5. Add 1 µl of the Dpn I restriction enzyme (10 U/µl) directly to each amplification reaction. Gently and thoroughly mix by pipetting.
 
-6. Spin down the reaction mixtures in a microcentrifuge for 1 minute, then immediately incubate the reactions at 37°C for 1 hour to digest.
+#### 6. Spin down the reaction mixtures in a microcentrifuge for 1 minute, then immediately incubate the reactions at 37°C for 1 hour to digest.
 
 
