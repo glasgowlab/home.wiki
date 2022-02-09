@@ -1,4 +1,4 @@
-### Link to full protocol/manual: https://gladstone.org/u/sfinkbeiner/labdocs/specsheets/stragene_quikchange_mutagesis_kit.pdf
+### Link to full manual: https://gladstone.org/u/sfinkbeiner/labdocs/specsheets/stragene_quikchange_mutagesis_kit.pdf
 
 #### 1. Primer Creation:
 
