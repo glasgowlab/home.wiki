@@ -23,10 +23,11 @@
 | Segment       | Cycles        | Temperature  | Time                |
 |:-------------:|:-------------:|:------------:|:-------------------:|
 | 1             | 1             |95°C          | 1 minute            |
-|               |               |95°C          | 50 seconds          |
-| 2             | 18            |60°C          | 50 seconds          |
+| 2             | 18            |95°C          | 50 seconds          |
+|               |               |60°C          | 50 seconds          |
 |               |               |68°C          | 1 min/kb of plasmid | 
 | 3             | 1             |68°C          | 7 minutes           |
+
 
 #### 4. Following temperature cycling, place the reaction tubes on ice for 2 minutes to cool the reactions to ≤37°C.
 
