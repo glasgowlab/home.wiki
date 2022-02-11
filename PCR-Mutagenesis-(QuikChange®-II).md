@@ -12,8 +12,8 @@
 
   * 5 µl of 10× reaction buffer
   * X µl (10 ng) of 4.5-kb plasmid
-  * X µl (125 ng) of oligonucleotide control primer #1
-  * X µl (125 ng) of oligonucleotide control primer #2
+  * X µl (125 ng) of oligonucleotide primer #1
+  * X µl (125 ng) of oligonucleotide primer #2
   * 1 µl of dNTP mix
   * 3 µl of QuikSolution reagent
   * X µl ddH2O to a final volume of 50 µl
