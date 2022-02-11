@@ -1,4 +1,3 @@
-## Gibson ligation protocol
 courtesy of the Steckelberg Lab
 
 ### Making Gibson Master Mix according to Gibson et al. Nature Methods 2010:
