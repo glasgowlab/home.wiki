@@ -85,7 +85,7 @@ These routine splits are for maintaining cells. For experiments, cells should be
  
 ## Cell Transfection 
 
-![image](https://user-images.githubusercontent.com/97554619/153925631-d10f53ce-3144-4039-b336-ad6cbbe7a9d5.png)
+![image](https://user-images.githubusercontent.com/97554619/153925731-83266dfd-6c45-44f3-aa61-c8d10e908cd4.png)
 
 ## Freezing cells
 Cells should not be maintained indefinitely (usually less than 20 passages or so). Store low-passage stocks in liquid nitrogen and thaw new vials routinely. Cells usually should be frozen slowly in 5-10% DMSO in complete media at ~3-5 million cells/ml (see ATCC page for cell-specific instructions)
