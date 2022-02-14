@@ -83,6 +83,10 @@ a.	detaching adherent cells should round up and float off.
 
 These routine splits are for maintaining cells. For experiments, cells should be counted and viability checked with Trypan blue for reproducibility.
  
+## Cell Transfection 
+
+![image](https://user-images.githubusercontent.com/97554619/153925631-d10f53ce-3144-4039-b336-ad6cbbe7a9d5.png)
+
 ## Freezing cells
 Cells should not be maintained indefinitely (usually less than 20 passages or so). Store low-passage stocks in liquid nitrogen and thaw new vials routinely. Cells usually should be frozen slowly in 5-10% DMSO in complete media at ~3-5 million cells/ml (see ATCC page for cell-specific instructions)
 
