@@ -1,0 +1,14 @@
+## Wet lab
+* Ordering supplies
+* Enforcing safety rules and safety training
+* Fixing equipment
+* Replacing Millipore water system filters and calibrating pipettes
+* Making 10X SDS buffer
+* Making TEV protease
+* Pouring plates
+* Running wet cycles
+* Running dry cycles
+
+## Dry lab
+* Talking to IT and setting up computers
+* Managing Google group, Google calendars, Github, lab website, and Slack
