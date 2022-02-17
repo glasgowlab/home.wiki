@@ -1,9 +1,9 @@
 ## Wet lab
-* Ordering supplies
+* Ordering supplies - Anum
 * Enforcing safety rules and safety training
 * Fixing equipment
 * Replacing Millipore water system filters and calibrating pipettes
-* Making 10X SDS buffer
+* Making 10X SDS buffer - Anum
 * Making TEV protease
 * Pouring plates
 * Running wet cycles
