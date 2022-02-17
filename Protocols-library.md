@@ -42,6 +42,7 @@ Add your favorites!
 * [[Differential scanning fluorometry protocol]]
 * [[Bradford assay]]
 * [[ELISA]]
+* [[Isothermal titration calorimetry]]
 
 ### HDX/MS
 * [[LacI HDX: exchange protocol]]
