@@ -1,7 +1,7 @@
 ## Overview
 You can coat the plate directly with your protein of interest or (for biotinylated antigens), coat with streptavidin/neutravidin followed by antigen to preserve the native structure. Without a plate reader, just do washes by hand with a multichannel pipette, flicking the waste solution into the sink. I also like to slam the plate on a paper towel on the bench to get all the liquid out. 
 
-## Reagents needed:
+## Reagents needed
 * NeutrAvidin protein (Fisher Scientific: PI31000)
 * Nunc MaxiSorp 384-Well Plates (Nunc 464718)
 * Enough Fc-antigen (2 µL x 1 uM stock per colony == (25 µL*2 +50 µL) x 20 nM solution per colony)
