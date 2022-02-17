@@ -41,6 +41,7 @@ Add your favorites!
 * Biolayer interferometry protocol
 * [[Differential scanning fluorometry protocol]]
 * [[Bradford assay]]
+* [[ELISA]]
 
 ### HDX/MS
 * [[LacI HDX: exchange protocol]]
