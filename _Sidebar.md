@@ -3,7 +3,7 @@
 
 ## General
 * [[New member onboarding]]
-* Lab jobs
+* [[Lab jobs]]
 * Columbia/BMB info
 * [[Seminar schedules]]
 * [[Lab contact list]]
