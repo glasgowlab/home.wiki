@@ -14,11 +14,11 @@ You can coat the plate directly with your protein of interest or (for biotinylat
 * Wash buffer
   * PBS + 0.05% Tween
 
-_Shake the plate for each step at a fixed speed._
-
 ## Protocol
 
-1. Coat each well of 384-well Fischer maxisorp plate with 50 µL of 0.5 µg/mL NeutrAvidin in PBS. 
+_Shake the plate for each step at a fixed speed._
+
+1. Coat each well of 384-well Fischer MaxiSorp plate with 50 µL of 0.5 µg/mL NeutrAvidin in PBS. 
 2. Incubate plate overnight at 4 ˚C or 2 hours at RT.
 3. Remove coating solution and block plate with 100 µL of blocking buffer for 1 hour at RT.
 4. Add 25µL of 20 nM biotinylated antigen or Fc and allow capture for 30 minutes.
