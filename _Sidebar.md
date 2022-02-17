@@ -20,7 +20,7 @@
   * Useful plasmids we have in the lab
 * Buffers and reagents
 * [[Protocols library]]
-* DNA synthesis and primers
+* [[DNA synthesis and primers]]
 
 ## Dry lab
 * Server access
