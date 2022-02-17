@@ -1,5 +1,6 @@
 ## DNA synthesis
 We often get primers and genes from IDT.
+
 Ask someone in the lab for the login and password information for our account.
 
 * eBlocks
