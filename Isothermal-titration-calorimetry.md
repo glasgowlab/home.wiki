@@ -1,4 +1,12 @@
-courtesy of Jia Ma
+## MicroCal Auto-iTC200 specifications
+* Operating temperature: 2 °C to 80 °C
+* Sample storage temperature: 4°C to ambient
+* Response time: 10 seconds
+* Cell design: 200 µl coin-shaped
+* Titration syringe: 40 µl
+* Usable syringe volume: 38 µl
+* Smallest injection size: 0.1 µl
+* Stirring speed: 500-1,500 rpm
 
 All samples and buffers should be filtered by 0.2 μm filter and degassed
 
