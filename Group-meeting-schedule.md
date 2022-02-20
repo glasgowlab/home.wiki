@@ -8,7 +8,7 @@ RT: round table discussion
 
 **2/15** Kyle Weber
 
-**2/22** Julia Urban
+**2/22** Anum Glasgow
 
 **3/1** Malcolm Wells
 
@@ -16,7 +16,7 @@ RT: round table discussion
 
 **3/15** RT
 
-**3/22** Anum Glasgow
+**3/22** Julia Urban
 
 **3/29** Kyle Helms
 
