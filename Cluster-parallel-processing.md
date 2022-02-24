@@ -88,5 +88,11 @@ for cmd in rankCommands:
 </code></pre>
 
 ### Submitting jobs:
-To submit the job you need to run qsub <First File>.sh<br />
-You can check the status of the job with "qstat".
+To submit the job you need to run `qsub "First File".sh`<br />
+You can check the status of the job with `qstat`.
+
+
+### Installing python/conda packages
+We are making a lab python bin. If you need to add packages/libraries you can do so.
+If you need to pip a package run the following command: `/ifs/data/ag4522_gp/software/miniconda3/bin/python3 -m pip install "name"` <br />
+If you need to conda a package run the following command: `/ifs/data/ag4522_gp/software/miniconda3/bin/conda install "name"` <br />
