@@ -25,7 +25,7 @@
 ## Dry lab
 * Server access
 * [C2B2 HPC access](https://confluence.columbia.edu/confluence/display/rcs/Habanero+-+Getting+Started)
-* [Cluster parallel processing]
+* [[Cluster parallel processing]]
 * Mercury at CUIMC
 * Getting started with Rosetta
   * Install Pyrosetta
