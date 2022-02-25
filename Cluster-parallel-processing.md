@@ -73,7 +73,7 @@ for x in range(0,5):
 os.chdir("/ifs/scratch/ag4522_gp/kcw2152/relaxedMono")
 
 """DO NOT CHANGE FROM HERE (2)"""
-
+processerMask = 1 << psutil.Process().cpu_num()
 #how many commands a node should have
 commandPerNode = math.floor(len(commands)/size) + (1 if rank < len(commands) % size else 0)
 #assigning commands to each node
@@ -81,7 +81,7 @@ rankCommands = [commands[rank+i*size] for i in range(commandPerNode)]
 
 #cycles throughs the commands the thread needs to run - waits till the first one is done before moving on to the next one.
 for cmd in rankCommands:
-    test = subprocess.Popen(cmd,shell=True,preexec_fn=_set_pdeathsig(signal.SIGTERM))
+    test = subprocess.Popen("/ifs/data/ag4522_gp/software/schedtool/schedtool/schedtool -a " + str(hex(processerMask)) + " -e " cmd,shell=True,preexec_fn=_set_pdeathsig(signal.SIGTERM))
     test.wait()
 
 """TO HERE (2)"""
