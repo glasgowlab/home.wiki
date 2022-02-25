@@ -81,7 +81,7 @@ rankCommands = [commands[rank+i*size] for i in range(commandPerNode)]
 
 #cycles throughs the commands the thread needs to run - waits till the first one is done before moving on to the next one.
 for cmd in rankCommands:
-    test = subprocess.Popen("/ifs/data/ag4522_gp/software/schedtool/schedtool/schedtool -a " + str(hex(processerMask)) + " -e " cmd,shell=True,preexec_fn=_set_pdeathsig(signal.SIGTERM))
+    test = subprocess.Popen("/ifs/data/ag4522_gp/software/schedtool/schedtool/schedtool -a " + str(hex(processerMask)) + " -e " + cmd,shell=True,preexec_fn=_set_pdeathsig(signal.SIGTERM))
     test.wait()
 
 """TO HERE (2)"""
