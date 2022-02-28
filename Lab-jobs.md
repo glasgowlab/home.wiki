@@ -1,6 +1,6 @@
 ## Wet lab
 * Ordering supplies - Anum
-* Enforcing safety rules and safety training
+* Enforcing safety rules and safety training - Kyle
 * Fixing equipment
 * Replacing Millipore water system filters and calibrating pipettes
 * Making 10X SDS buffer - Anum
@@ -10,5 +10,5 @@
 * Running dry cycles
 
 ## Dry lab
-* Talking to IT and setting up computers
+* Talking to IT and setting up computers - Kyle
 * Managing Google group, Google calendars, Github, lab website, and Slack
