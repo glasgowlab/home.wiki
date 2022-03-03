@@ -1,0 +1,14 @@
+| Antibody                                          | Isotype        | Catalog # (BioLegend) |
+|:-------------------------------------------------:|:--------------:|:---------------------:|
+| PerCP/Cyanine5.5 anti-HA.11 Epitope Tag Antibody  | Mouse IgG1, κ  | 901531                |
+| Alexa Fluor® 488 anti-HA.11 Epitope Tag Antibody  | Mouse IgG1, κ  | 901509                |
+| PE anti-HA.11 Epitope Tag Antibody                | Mouse IgG1, κ  | 901517                |
+|                                                   |                |                       |
+| Purified anti-c-Myc Antibody                      | Mouse IgG1, κ  | 626801                |
+| Biotin anti-c-Myc Antibody                        | Mouse IgG1, κ  | 908805                |
+| Direct-Blot™ HRP anti-c-Myc Antibody              | Mouse IgG1, κ  | 626804                |
+|                                                   |                |                       |
+| Purified anti-Phosphoserine Antibody              |                | 944101                |
+| Alexa Fluor® 488 anti-c-Myc Antibody              |                | 626811                |
+| Direct-Blot™ HRP anti-DYKDDDDK Tag Antibody       | Rat IgG2a, λ   | 637312                |
+| HRP anti-His Tag Antibody                         | Mouse IgG1, κ  | 652503                |
