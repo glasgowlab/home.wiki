@@ -2,6 +2,7 @@
 * The most important part of maintenance is to _keep the cytometer clean_.
   * Use the flow cell cleaning solution 1X/day when doing experiments.
   * Run the "sanitize SIP" protocol between runs.
+  * Use 10% bleach as cleaning solution. The final concentration of bleach should be 0.5% sodium hypochlorite.
   * Inspect the lines to make sure they're not cloudy every time.
   * For bacterial samples, run an extra cleaning protocol with 10% bleach or cleaning solution before and after finishing the experiment, and after running the performance tracking beads.
   * The "rinse" protocol just cleans the inside of the probe.
@@ -15,6 +16,7 @@
 * Compartments should be wiped dry after changing out fluids and waste.
 * Log in and out of the software every day.
 * Data should be backed up immediately.
+* Fastest support: 1-800-955-6288 help line at Thermo.
 
 ## Starting up
 * If the instrument is off, then switch the autosampler on first, then the cytometer, then the computer, then open the software.
