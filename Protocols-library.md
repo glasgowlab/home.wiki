@@ -43,6 +43,7 @@ Add your favorites!
 * [[Bradford assay]]
 * [[ELISA]]
 * [[Isothermal titration calorimetry]]
+* [[Flow cytometry]]
 
 ### HDX/MS
 * [[LacI HDX: exchange protocol]]
