@@ -16,7 +16,7 @@
 * Compartments should be wiped dry after changing out fluids and waste.
 * Log in and out of the software every day.
 * Data should be backed up immediately.
-* Fastest support: 1-800-955-6288 help line at Thermo.
+* **Fastest support: 1-800-955-6288** help line at Thermo.
 
 ## Starting up
 * If the instrument is off, then switch the autosampler on first, then the cytometer, then the computer, then open the software.
@@ -70,3 +70,14 @@
 * Options --> customize software allows for user management, like adding users.
 * Admins can access anyone's data but have to change the password to do so.
 * Templates for experiments with all the custom settings can also be saved and used on starting up a new experiment.
+
+## Useful links
+### Attune NxT information
+* [Attune NxT Hardware User's Manual](https://tools.thermofisher.com/content/sfs/manuals/100024235_AttuneNxT_HW_UG.pdf)
+* [Attune NxT Software User’s Manual](https://tools.thermofisher.com/content/sfs/manuals/100024236_AttuneNxT_SW_UG.pdf)
+* [Attune NxT Maintenance and Troubleshooting Guide](https://tools.thermofisher.com/content/sfs/manuals/100024234_AttuneNxT_Maint_TS_Guide.pdf)
+
+### Flow cytometry resources
+* [ThermoFisher Scientific Spectra Viewer](http://www.thermofisher.com/us/en/home/life-science/cell-analysis/labeling-chemistry/fluorescence-spectraviewer.html)
+* [Flow Cytometry Resource Center](http://www.thermofisher.com/us/en/home/life-science/cell-analysis/flow-cytometry/flow-cytometry-technical-resources.html)
+* [Flow Cytometry Tutorials](http://www.thermofisher.com/us/en/home/support/tutorials.html)
