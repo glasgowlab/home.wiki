@@ -1,3 +1,5 @@
+100 µM stocks are in the -20 °C freezer. Dilute to 5 µM and send 5 µl per Sanger sequencing reaction. 
+
 | Name       | Sequence                                                    | Description                  |
 |:----------:|:-----------------------------------------------------------:|:----------------------------:|
 | AAG262F    | GTTGGAACCTCTTACGTGCC                                        | pAAG16 FWD sequencing primer |
