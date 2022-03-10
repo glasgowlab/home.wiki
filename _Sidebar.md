@@ -18,6 +18,7 @@
   * Record-keeping
   * [[Strains we have in the lab]]
   * Useful plasmids we have in the lab
+  * [[Useful primers we have in the lab]]
   * [[Antibodies we have in the lab]]
 * Buffers and reagents
 * [[Protocols library]]
