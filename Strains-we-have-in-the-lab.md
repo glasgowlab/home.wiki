@@ -5,6 +5,7 @@ For full genotypes see [here](https://openwetware.org/wiki/E._coli_genotypes).
 * TOP10 (good cloning strain)
 * TG1 (grows fast, but not recA-)
 * XL10 Gold
+* NEB Turbo (TG1 derivatives that also grow fast)
 
 ### Protein expression
 * BL21(DE3)
