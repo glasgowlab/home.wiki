@@ -31,7 +31,7 @@
 * The performance test needs to be run once per day that flow experiments are being run.
 * Check that the beads lot on the bottle matches the lot shown in the software.
 * Check the instrument configuration in the software to make sure it matches reality.
-* Add 3 drops of beads to 2 ml focusing fluid in a tube, put the tube in the tube holder, and run the test.
+* Vortex the beads and add 3 drops of beads to 2 ml focusing fluid in a tube, put the tube in the tube holder, and run the test.
 * Check the delta PMTV numbers and check for a robust %CV (should be less than 6-7%).
 * If the delta PMTVs are high, run the debubble protocol.
 
