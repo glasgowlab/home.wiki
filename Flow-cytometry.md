@@ -18,6 +18,8 @@
 * Data should be backed up immediately.
 * **Fastest support: 1-800-955-6288** help line at Thermo.
 
+![](https://github.com/glasgowlab/home/blob/main/images/cytometer_maintenance.jpg)
+
 ## Starting up
 * If the instrument is off, then switch the autosampler on first, then the cytometer, then the computer, then open the software.
 * When it's full, there is enough sheath fluid in the compartment to do 6-8 hrs of continuous flow.
