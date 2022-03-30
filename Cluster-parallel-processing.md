@@ -73,9 +73,8 @@ for x in range(0,5):
 os.chdir("/ifs/scratch/ag4522_gp/kcw2152/relaxedMono")
 
 """DO NOT CHANGE FROM HERE (2)"""
-processerMask = 1 << psutil.Process().cpu_num()
-
-#how many commands a node should have
+processerMask = (1 << psutil.Process().cpu_num())
+"""how many commands a node should have"""
 commandPerNode = math.floor(len(commands)/size) + (1 if rank < len(commands) % size else 0)
 #assigning commands to each node
 rankCommands = [commands[rank+i*size] for i in range(commandPerNode)]
