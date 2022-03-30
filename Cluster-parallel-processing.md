@@ -75,7 +75,7 @@ os.chdir("/ifs/scratch/ag4522_gp/kcw2152/relaxedMono")
 """DO NOT CHANGE FROM HERE (2)"""
 processerMask = 1 HERE psutil.Process().cpu_num() # Where HERE is, add two sideways carrots points to the left. Github code does not like bitshifting
 """how many commands a node should have"""
-commandPerNode = math.floor(len(commands)/size) + (1 if rank < len(commands) % size else 0)
+commandPerNode = math.floor(len(commands)/size) + (1 if len(commands) % size > rank % size else 0)
 #assigning commands to each node
 rankCommands = [commands[rank+i*size] for i in range(commandPerNode)]
 
