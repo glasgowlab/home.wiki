@@ -23,7 +23,7 @@
 * Buffers and reagents
 * [[Protocols library]]
 * [[DNA synthesis and primers]]
-* [[-80C Freezer organization]]
+* [[80C Freezer organization]]
 
 ## Dry lab
 * Server access
