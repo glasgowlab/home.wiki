@@ -10,3 +10,4 @@
 | AAG272R    | CTGCCCGCTTTCCAGTCG                                          | LacI REV sequencing primer   |
 | AAG273F    | cgaaattaatacgactcactatag	                                   | T7 FWD sequencing primer     |
 | AAG274F    | TCCCTATCAGTGATAGAGATTG                                      | pTET FWD sequencing primer   |
+| AAG275F    | CAATTGTGAGCGGATAACAA                                        | p_LlacO-1 sequencing primer  |
