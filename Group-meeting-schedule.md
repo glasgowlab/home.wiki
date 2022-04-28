@@ -1,9 +1,9 @@
-Tuesdays at 3:15 pm in the Hammer 5 seminar room
+Mondays at 3:15 pm in the Hammer 5 seminar room
 
 
 **4/26** Daniel Pineda and Kyle Weber - Pyrosetta bootcamp review
 
-**5/5** Malcolm Wells
+**5/5, Thursday, 9 am** Malcolm Wells
 
 **5/9** Kyle Weber
 
