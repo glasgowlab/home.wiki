@@ -7,6 +7,7 @@ Add your favorites!
 * [[PCR Mutagenesis (QuikChange® II)]]
 * [[Gibson cloning]]
 * Golden Gate cloning
+* [[Colony PCR]]
 * Competent cells preparation
   * [[RbCl comp cells preparation]]
   * [[Inoue comp cells preparation]] (tricky, but best comp cells ever)
