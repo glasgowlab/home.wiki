@@ -9,5 +9,5 @@
 | template   | 5 ul    |
 | oligo 1    | 1.25 ul |
 | oligo 2    | 1.25 ul |
-| Q5 MM      | 12.5 ul |
+| Q5 2X MM   | 12.5 ul |
 | water      | 5 ul    |
