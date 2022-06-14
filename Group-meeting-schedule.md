@@ -1,16 +1,14 @@
 Mondays at 3:15 pm in the Hammer 5 seminar room
 
 
-**4/26** Daniel Pineda and Kyle Weber - Pyrosetta bootcamp review
+**6/27** Journal club: (Robust deep learning based protein sequence design using ProteinMPNN)[https://www.biorxiv.org/content/10.1101/2022.06.03.494563v1]
 
-**5/5, Thursday, 9 am** Malcolm Wells
+**7/11** Malcolm Wells
 
-**5/9** Kyle Weber
+**7/18** Kyle Weber
 
-**5/16** Andrew Reckers
+**7/25** Andrew Reckers
 
-**5/23** Belen Sundberg
+**8/1** Belen Sundberg
 
-**6/6** Daniel Pineda
-
-**6/13** Matt McDaniel
+**8/15** Daniel Pineda
