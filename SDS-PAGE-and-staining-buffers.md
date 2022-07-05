@@ -2,6 +2,7 @@
 * 30.3 g Tris base
 * 144.0 g Glycine
 * 10.0 g SDS
+
 This makes 1L – scale up for more volume. No need to adjust pH
 
 ## Coomassie Staining
