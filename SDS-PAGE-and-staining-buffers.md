@@ -3,7 +3,8 @@
 * 144.0 g Glycine
 * 10.0 g SDS
 
-This makes 1L – scale up for more volume. No need to adjust pH
+This makes 1 L – scale up for more volume.
+No need to adjust pH.
 
 ## Coomassie Staining
 from: Studier, F., Protein Expression and Purification, 1995
