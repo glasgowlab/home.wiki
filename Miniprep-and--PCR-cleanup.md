@@ -1,5 +1,3 @@
-# MINIPREP BUFFERS
-
 ## PCR purification buffer
 * 5.5 M GuHCL
 * 20 mM Tris pH 6.6
