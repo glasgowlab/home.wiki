@@ -1,1 +1,1 @@
-* [[Miniprep / PCR cleanup buffers]]
+* [[Miniprep and PCR cleanup buffers]]
