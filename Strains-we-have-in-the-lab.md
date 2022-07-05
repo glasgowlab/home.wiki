@@ -2,17 +2,18 @@
 For full genotypes see [here](https://openwetware.org/wiki/E._coli_genotypes).
 
 ### Cloning
-* TOP10 (good cloning strain)
-* TG1 (grows fast, but not recA-)
+* G1: TOP10 / DH10B (good cloning strain)
+* G7: TG1 (grows fast, but not recA-)
 * XL10 Gold
-* NEB Turbo (TG1 derivatives that also grow fast)
+* G6: NEB Turbo (TG1 derivatives that also grow fast)
 
 ### Protein expression
-* BL21(DE3)
-* BL21(DE3) pLysS (CmR)
-* BL21-AI (induced by arabinose, not IPTG)
-* [LOBSTR](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4086167/)
-* DH10B(DE3)
+* G8: DH10B(DE3)
+* G2: BL21(DE3) pLysS (CmR)
+* G3: BL21-AI (induced by arabinose, not IPTG)
+* G4: [LOBSTR](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4086167/)
+* G9: DH10B pLysS (CmR)
+* G5: [ArcticExpress RIL](https://www.chem-agilent.com/pdf/strata/230193.pdf) (SpR / GnR)
 
 ### LacI KO strains
 * JW0336-1 from _E. coli_ Keio Collection / Coli Genetics Stock Collection (lacI785(del)::kan, CGSC #8525)
