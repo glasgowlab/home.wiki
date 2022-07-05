@@ -4,7 +4,8 @@
 * 10.0 g SDS
 This makes 1L – scale up for more volume. No need to adjust pH
 
-## Coomassie Staining (Studier, F., Protein Expression and Purification, 1995)
+## Coomassie Staining
+from: Studier, F., Protein Expression and Purification, 1995
 * Stain solution 1:  50% EtOH, 10% acetic acid
 * Stain solution 2:  5% ethanol, 7.5% acetic acid
 * Coomassie stock solution: 0.25% Coomassie brilliant blue R250 in 95% ethanol
