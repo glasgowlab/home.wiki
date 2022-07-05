@@ -20,7 +20,7 @@
   * Useful plasmids we have in the lab
   * [[Useful primers we have in the lab]]
   * [[Antibodies we have in the lab]]
-* Buffers and reagents
+* [[Buffers and reagents]]
 * [[Protocols library]]
 * [[DNA synthesis and primers]]
 * [[80C Freezer organization]]
