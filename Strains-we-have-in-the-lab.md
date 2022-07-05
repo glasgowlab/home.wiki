@@ -1,5 +1,6 @@
 ## _E. coli_
 For full genotypes see [here](https://openwetware.org/wiki/E._coli_genotypes).
+
 All strains are labeled "Gx" and the frozen stocks are in the -80C box "Glasgow Lab Strains".
 
 ### Cloning
