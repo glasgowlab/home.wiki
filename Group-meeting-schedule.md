@@ -8,7 +8,6 @@ Mondays at 3:15 pm in the Hammer 5 seminar room
 **7/25** Kyle Weber
 
 **8/1** Neel Shanmugam
-Andrew Reckers
 
 **8/15** Andrew Reckers
 
