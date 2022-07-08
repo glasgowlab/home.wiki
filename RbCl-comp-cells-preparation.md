@@ -23,9 +23,9 @@ Adjust pH to 6.5 with 1 M KOH. Filter-sterilize (0.45 µM) and store at RT.
 
 **Protocol**
 
-1. Inoculate a single colony from an LB plate into 2.5 ml of LB medium + antibiotics. Incubate overnight at 37 °C with shaking at 225 rpm.
+1. Inoculate a single colony from an LB plate into 2.5 ml of LB medium + antibiotics (if necessary for your cells). Incubate overnight at 37 °C with shaking at 225 rpm.
 
-2. Subculture the overnight culture 1:100 by inoculating 1 ml into 100 ml of pre-warmed LB + antibiotics. Grow the cells in a 250 ml flask until the OD600 reaches 0.4-0.6. Timing depends on the strain.
+2. Subculture the overnight culture 1:100 by inoculating 1 ml into 100 ml of pre-warmed LB + antibiotics (if necessary). Grow the cells in a 250 ml flask until the OD600 reaches 0.4-0.6. Timing depends on the strain.
 
 3. Cool the culture on ice for 5 min, and transfer the culture to a sterile, round-bottom centrifuge tube.
 
