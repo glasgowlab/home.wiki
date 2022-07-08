@@ -5,10 +5,13 @@ Mondays at 3:15 pm in the Hammer 5 seminar room
 
 **7/11** Malcolm Wells
 
-**7/18** Kyle Weber
+**7/25** Kyle Weber
 
-**7/25** Andrew Reckers
+**8/1** Neel Shanmugam
+Andrew Reckers
 
-**8/1** Belen Sundberg
+**8/15** Andrew Reckers
 
-**8/15** Daniel Pineda
+**8/22** Belen Sundberg
+
+**9/1** Daniel Pineda
