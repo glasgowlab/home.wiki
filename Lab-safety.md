@@ -2,7 +2,10 @@
 Sarah Aloe is our Safety Advisor.  
 Ph: (212) 305-0140  
 Email: [sa4073@cumc.columbia.edu](mailto:sa4073@cumc.columbia.edu)  
-[EH&S website](http://www.ehs.columbia.edu/)
+[EH&S website](http://www.ehs.columbia.edu/)  
+EH&S Medical Center phone number: 212-305-6780.  
+ 
+Feel free to reach out to myself or [labsafety@columbia.edu](mailto:labsafety@columbia.edu) with any questions or concerns. Thanks!
 
 ## General information related to safe lab work
 * Things to avoid
