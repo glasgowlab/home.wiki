@@ -1,7 +1,7 @@
-## EH&S contact information
+## Environmental Health and Safety (EH&S) contact information
 Sarah Aloe is our Safety Advisor.  
 Ph: (212) 305-0140  
-E: [sa4073@cumc.columbia.edu](mailto:sa4073@cumc.columbia.edu)  
+Email: [sa4073@cumc.columbia.edu](mailto:sa4073@cumc.columbia.edu)  
 [EH&S website](http://www.ehs.columbia.edu/)
 
 ## General information related to safe lab work
