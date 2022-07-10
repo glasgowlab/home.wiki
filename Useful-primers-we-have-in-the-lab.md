@@ -11,3 +11,8 @@
 | AAG273F    | cgaaattaatacgactcactatag	                                   | T7 FWD sequencing primer     |
 | AAG274F    | TCCCTATCAGTGATAGAGATTG                                      | pTET FWD sequencing primer   |
 | AAG275F    | CAATTGTGAGCGGATAACAA                                        | p_LlacO-1 sequencing primer  |
+| AAG290R    | CCCGACCTCGACAAGG                                            | pCMV FWD sequencing primer   |
+| AAG291F    | tgaagctccggttttgaact                                        | pUBQ FWD sequencing primer   |
+| AAG293R    | CCTTGTCGAGGTCGGG                                            | pCMV REV sequencing primer   |
+| AAG294R    | gctagttattgctcagcgg                                         | T7 terminator REV primer     |
+| AAG295R    | ccttctgataggcagcct                                          | pUBQ REV sequencing primer   |
