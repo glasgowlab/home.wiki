@@ -23,7 +23,25 @@ E: [sa4073@cumc.columbia.edu](mailto:sa4073@cumc.columbia.edu)
 
 [EH&S website](http://www.ehs.columbia.edu/)
 
-## RASCAL trainings
+## EH&S contact information
+Sarah Aloe is our Safety Advisor.
+
+Ph: (212) 305-0140
+
+E: [sa4073@cumc.columbia.edu](mailto:sa4073@cumc.columbia.edu)
+
+[EH&S website](http://www.ehs.columbia.edu/)
+
+## C14 training
+
+## Safety trainings
+
+### C-14 certification of fitness training
+* Everyone who works in the wet lab should do this training ASAP - it can take months to go through the process.
+* If you are C-14 certified, then you can work in the lab alone. But if you are not C-14 certified, then at least one C-14 certified person must be in the lab space when you are there.
+* [C-14 information](https://research.columbia.edu/certificate-fitness-information)
+
+### RASCAL trainings
 * General lab safety
   * [TC1450](https://www.rascal.columbia.edu/tc/course/TC1450/courseOverview) COI
   * [TC0508](https://www.rascal.columbia.edu/tc/course/TC0508/courseOverview) rDNA
