@@ -1,3 +1,9 @@
+## EH&S contact information
+Sarah Aloe is our Safety Advisor.  
+Ph: (212) 305-0140  
+E: [sa4073@cumc.columbia.edu](mailto:sa4073@cumc.columbia.edu)  
+[EH&S website](http://www.ehs.columbia.edu/)
+
 ## General information related to safe lab work
 * Things to avoid
   * running in the lab
@@ -14,25 +20,6 @@
   * We also have freezer gloves and autoclave gloves
   * Washing lab coats - I will look into a local service
 
-## EH&S contact information
-Sarah Aloe is our Safety Advisor.
-
-Ph: (212) 305-0140
-
-E: [sa4073@cumc.columbia.edu](mailto:sa4073@cumc.columbia.edu)
-
-[EH&S website](http://www.ehs.columbia.edu/)
-
-## EH&S contact information
-Sarah Aloe is our Safety Advisor.
-
-Ph: (212) 305-0140
-
-E: [sa4073@cumc.columbia.edu](mailto:sa4073@cumc.columbia.edu)
-
-[EH&S website](http://www.ehs.columbia.edu/)
-
-## C14 training
 
 ## Safety trainings
 
