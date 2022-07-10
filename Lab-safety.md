@@ -1,3 +1,28 @@
+## General information related to safe lab work
+* Things to avoid
+  * running in the lab
+  * leaving waste or reagents on the bench unlabeled
+  * storing glass bottles precariously
+  * eating and drinking in the lab (OK to eat/drink in the dry lab)
+  * throwing away food related items in the wet lab garbage
+  * incorrectly disposing waste
+  * preparation of noxious buffers outside the fume hood
+* Personal protective equipment (PPE)
+  * Clothing: wear close-toed shoes, and avoid shorts and short dresses
+  * Wear gloves, a lab coat, and safety glasses at the bench
+  * Use the face shield for cutting out bands from gels with the UV on
+  * We also have freezer gloves and autoclave gloves
+  * Washing lab coats - I will look into a local service
+
+## EH&S contact information
+Sarah Aloe is our Safety Advisor.
+
+Ph: (212) 305-0140
+
+E: [sa4073@cumc.columbia.edu](mailto:sa4073@cumc.columbia.edu)
+
+[EH&S website](http://www.ehs.columbia.edu/)
+
 ## RASCAL trainings
 * General lab safety
   * [TC1450](https://www.rascal.columbia.edu/tc/course/TC1450/courseOverview) COI
