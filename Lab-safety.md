@@ -1,4 +1,4 @@
-## RASCAL trainings:
+## RASCAL trainings
 * General lab safety
   * [TC1450](https://www.rascal.columbia.edu/tc/course/TC1450/courseOverview) COI
   * [TC0508](https://www.rascal.columbia.edu/tc/course/TC0508/courseOverview) rDNA
