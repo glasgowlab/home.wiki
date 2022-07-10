@@ -25,6 +25,7 @@ Email: [sa4073@cumc.columbia.edu](mailto:sa4073@cumc.columbia.edu)
 
 ### C-14 certification of fitness training
 C-14 training is required by FDNY for everyone who does benchwork in NYC. If you plan to work in the wet lab, do this training ASAP - it can take months to go through the process. If you are C-14 certified, then you can work in the lab alone. But if you are not C-14 certified, then at least one C-14 certified person must be in the lab space when you are there.  
+
 Useful links:
 * [C-14 information and instructions](https://research.columbia.edu/certificate-fitness-information)
 * [FDNY C-14 "study guide"](https://www1.nyc.gov/assets/fdny/downloads/pdf/business/cof-c14-noe-study-materials.pdf)
