@@ -5,7 +5,7 @@
   * storing glass bottles precariously
   * eating and drinking in the lab (OK to eat/drink in the dry lab)
   * throwing away food related items in the wet lab garbage
-  * incorrectly disposing waste
+  * (incorrectly disposing waste)[[Waste disposal]]
   * preparation of noxious buffers outside the fume hood
 * Personal protective equipment (PPE)
   * Clothing: wear close-toed shoes, and avoid shorts and short dresses
