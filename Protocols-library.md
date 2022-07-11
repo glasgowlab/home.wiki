@@ -6,7 +6,7 @@ Add your favorites!
 * Site-directed mutagenesis
 * [[PCR Mutagenesis (QuikChange® II)]]
 * [[Gibson cloning]]
-* Golden Gate cloning
+* [Golden Gate Assembly](https://github.com/glasgowlab/home/wiki/Golden-gate-assembly-protocol)
 * [[Colony PCR]]
 * Competent cells preparation
   * [[RbCl comp cells preparation]]
