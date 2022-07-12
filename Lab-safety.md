@@ -37,7 +37,7 @@ Useful links:
   * [TC1450](https://www.rascal.columbia.edu/tc/course/TC1450/courseOverview) COI
   * [TC0508](https://www.rascal.columbia.edu/tc/course/TC0508/courseOverview) rDNA
   * [TC0950](https://www.rascal.columbia.edu/tc/course/TC0950/courseOverview) lab safety/waste
-* Other trainings:
+* Other trainings
   * [TC0509](https://www.rascal.columbia.edu/tc/course/TC0509/courseOverview) blood-borne pathogens
   * [TC0076](https://www.rascal.columbia.edu/tc/course/TC0076/courseOverview) dry ice shipping
   * [TC0507](https://www.rascal.columbia.edu/tc/course/TC0507/courseOverview) shipping of biological materials
