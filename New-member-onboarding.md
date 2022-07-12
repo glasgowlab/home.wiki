@@ -12,7 +12,7 @@ Here's a checklist of things you need to get going.
 * Get added to the lab GitHub organization (github.com/glasgowlab)
 * Sign up for the lab Slack (not compulsory, but fun!)
 * Get a desk/bench - talk to others to see what space is free
-* If you will be doing computational work, sign up for a [C2B2 HPC cluster account](https://confluence.columbia.edu/confluence/display/rcs/Habanero+-+Getting+Started)
+* If you will be doing computational work, you could sign up for a [C2B2 HPC cluster account](https://confluence.columbia.edu/confluence/display/rcs/Habanero+-+Getting+Started)
 * If you will be doing Rosetta work, you need to sign the Developers' Agreement, register with the RosettaCommons, and be added to the RosettaCommons GitHub. Instructions for this are found on the [RosettaCommons wiki](https://wiki.rosettacommons.org/index.php/NewDevelopersPage).
 * *We need a data management & storage system - Google Drive? Box? Dropbox? Server? Cluster? AWS? Giant external hard drives?*
 
@@ -20,18 +20,17 @@ Here's a checklist of things you need to get going.
 Complete [C-14 training](https://research.columbia.edu/certificate-fitness-information), and [[lab safety]] trainings on RASCAL.
 
 ### Software
-* Rosetta: *should compile a page on this later*
+* [[Getting started with Rosetta]]
 * PyMOL, ChemDraw, Schrodinger software: Columbia has licenses, found [here](https://library.columbia.edu/libraries/dsc/scisoftware.html)
 
 ### Where is stuff around the lab
-**Office supplies**
+**Supplies**
 * Tape, tube labels, lab markers, etc.: bottom drawer in the second bay, across from the door in room 503
-* *computer cables, dongles...*
-* *lab phone...*
-* Printer/Photocopier/Scanner: currently in the Steckelberg lab, and the *IP address is...* (or connect via USB)
+* Office supplies: in the dry lab cabinet next to the couch
+* Printer/Photocopier/Scanner: in the dry lab lab. Connect to GLAB wifi.
 
 **Safety equipment and PPE**
-* Lab coats and goggles: in the drawer next to the office supplies across from the door in room 503
+* Lab coats and goggles: in the drawer across from the door in room 503
 * First aid kit: *ordered this*
 * Chemical spill kit: under the FPLC computer desk
 * Fire blanket and fire extinguishers: on the wall in room 505, next to the door
@@ -51,3 +50,4 @@ Complete [C-14 training](https://research.columbia.edu/certificate-fitness-infor
 * *Glass* goes in a cardboard glass waste box.
 * *Liquid hazardous waste*, for example SDS-PAGE staining solutions, gets accumulated in plastic waste containers that EH&S provides. We label the waste by approximate percentage and call EH&S to pick it up when it's full.
 * *Nonhazardous waste beakers* on the bench should be labeled "Nonhazardous waste".
+* Buffers get collected in a carboy in the fume hood.
