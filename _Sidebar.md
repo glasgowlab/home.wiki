@@ -9,6 +9,7 @@
 * [[Lab contact list]]
 * How to order
 * [[Group meeting schedule]]
+* [[Lab birthdays]]
 
 ## Wet lab
 * [[Wet lab basics]]
