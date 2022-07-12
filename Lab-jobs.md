@@ -5,7 +5,7 @@
 * Replacing Millipore water system filters and calibrating pipettes - Belen
 * Making 10X SDS buffer - Anum
 * Making TEV protease - Malcolm
-* Pouring plates
+* Pouring plates - Andrew
 * Running wet cycles
 * Running dry cycles
 
