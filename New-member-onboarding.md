@@ -17,7 +17,7 @@ Here's a checklist of things you need to get going.
 * *We need a data management & storage system - Google Drive? Box? Dropbox? Server? Cluster? AWS? Giant external hard drives?*
 
 ### If you will be working in the wet lab...
-Complete [C-14 training](https://research.columbia.edu/certificate-fitness-information), and [[lab safety#safety trainings]] trainings on RASCAL.
+Complete [C-14 training](https://research.columbia.edu/certificate-fitness-information), and [[lab-safety#safety-trainings]] trainings on RASCAL.
 
 ### Software
 * Rosetta: *should compile a page on this later*
