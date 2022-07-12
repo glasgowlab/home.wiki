@@ -31,7 +31,7 @@
 * Server access
 * [C2B2 HPC access](https://confluence.columbia.edu/confluence/display/rcs/Habanero+-+Getting+Started)
 * [[Cluster parallel processing]]
-* Mercury at CUIMC
+* [Mercury at CUIMC](https://cumcprod.service-now.com/kb?id=kb_article_view&sys_kb_id=598b1aab1bf267009b698622dd4bcbfa)
 * Getting started with Rosetta
   * Install Pyrosetta
   * Tutorials
