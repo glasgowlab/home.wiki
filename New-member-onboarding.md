@@ -50,4 +50,4 @@ Complete [C-14 training](https://research.columbia.edu/certificate-fitness-infor
 * *Glass* goes in a cardboard glass waste box.
 * *Liquid hazardous waste*, for example SDS-PAGE staining solutions, gets accumulated in plastic waste containers that EH&S provides. We label the waste by approximate percentage and call EH&S to pick it up when it's full.
 * *Nonhazardous waste beakers* on the bench should be labeled "Nonhazardous waste".
-* Buffers get collected in a carboy in the fume hood.
+* *Buffers* get collected in a carboy in the fume hood.
