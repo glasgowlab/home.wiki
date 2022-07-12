@@ -9,4 +9,3 @@
 * [Slack](https://glasgow-lab.slack.com), for gup-shup
 * [Public lab website](https://www.glasgowlab.org), which we can eventually migrate to hosting here
 * [[Group meeting schedule]]
-* [[COVID testing schedule]]
