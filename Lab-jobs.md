@@ -6,7 +6,7 @@
 * Making 10X SDS buffer - Anum
 * Making TEV protease - Malcolm
 * Pouring plates - Andrew
-* Running wet cycles
+* Running wet cycles - Andrew
 * Running dry cycles
 
 ## Dry lab
