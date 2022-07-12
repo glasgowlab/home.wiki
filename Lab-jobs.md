@@ -2,7 +2,7 @@
 * Ordering supplies - Anum
 * Enforcing safety rules and safety training - Kyle
 * Fixing equipment
-* Replacing Millipore water system filters and calibrating pipettes
+* Replacing Millipore water system filters and calibrating pipettes - Belen
 * Making 10X SDS buffer - Anum
 * Making TEV protease - Malcolm
 * Pouring plates
