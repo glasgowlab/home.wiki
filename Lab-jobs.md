@@ -4,7 +4,7 @@
 * Fixing equipment
 * Replacing Millipore water system filters and calibrating pipettes
 * Making 10X SDS buffer - Anum
-* Making TEV protease
+* Making TEV protease - Malcolm
 * Pouring plates
 * Running wet cycles
 * Running dry cycles
