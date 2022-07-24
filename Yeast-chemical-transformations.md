@@ -32,4 +32,4 @@ _Note: PEG is very viscous and thus, if it is added first, it becomes very diffi
 15. Then, plate the cells on desired selective media and grow in a 30C incubator for approximately 3 days (or more).  
 _NOTE: Do not need to plate all of the cells, a quarter or a sixth is plenty._  
 
-After 3 days have elapsed, proceed to [[Yeast Colony PCR]].
+After 3 days have elapsed, proceed to [[yeast colony PCR]].
