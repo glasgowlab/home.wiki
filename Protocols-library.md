@@ -8,6 +8,7 @@ Add your favorites!
 * [[Gibson cloning]]
 * [Golden Gate Assembly](https://github.com/glasgowlab/home/wiki/Golden-gate-assembly-protocol)
 * [[Colony PCR]]
+* [[Yeast colony PCR]]
 * Competent cells preparation
   * [[RbCl comp cells preparation]]
   * [[Inoue comp cells preparation]] (tricky, but best comp cells ever)
