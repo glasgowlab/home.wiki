@@ -17,6 +17,7 @@ Add your favorites!
 * Transformations
   * [[Chemical transformation]]
   * [[Electroporation]]
+  * [[Yeast chemical transformations]]
 * [[Yeast plasmid purification]]
 * Zymoprep protocol
 * [[Ethanol precipitation]]
