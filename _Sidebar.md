@@ -7,7 +7,7 @@
 * Columbia/BMB info
 * [[Seminar schedules]]
 * [[Lab contact list]]
-* How to order
+* [[How to order]]
 * [[Group meeting schedule]]
 * [[Lab birthdays]]
 
