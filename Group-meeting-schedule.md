@@ -9,8 +9,12 @@ Mondays at 3:15 pm in the Hammer 5 seminar room
 
 **8/1** Neel Shanmugam
 
-**8/15** Andrew Reckers
+**8/15** RosettaCon recap
 
-**8/22** Belen Sundberg
+**8/22** Andrew Reckers
 
-**9/1** Daniel Pineda
+**8/29** Belen Sundberg
+
+**9/12** Joint meeting with Al-Hashimi lab (they are presenting)
+
+**9/19** Daniel Pineda
