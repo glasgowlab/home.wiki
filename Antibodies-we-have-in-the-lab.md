@@ -7,8 +7,14 @@
 | Purified anti-c-Myc Antibody                      | Mouse IgG1, κ  | 626801                |
 | Biotin anti-c-Myc Antibody                        | Mouse IgG1, κ  | 908805                |
 | Direct-Blot™ HRP anti-c-Myc Antibody              | Mouse IgG1, κ  | 626804                |
+| Alexa Fluor® 488 anti-c-Myc Antibody              |                | 626811                |
 |                                                   |                |                       |
 | Purified anti-Phosphoserine Antibody              |                | 944101                |
-| Alexa Fluor® 488 anti-c-Myc Antibody              |                | 626811                |
+|                                                   |                |                       |
 | Direct-Blot™ HRP anti-DYKDDDDK Tag Antibody       | Rat IgG2a, λ   | 637312                |
+|                                                   |                |                       |
 | HRP anti-His Tag Antibody                         | Mouse IgG1, κ  | 652503                |
+| anti-His Tag Antibody, primary                    | Mouse IgG1, κ  | 362602                |
+|                                                   |                |                       |
+| anti-MBP Antibody, primary                        | Mouse IgG1, κ  |                       |
+| anti-LacI Antibody, primary                       |                | from Thermo           |
