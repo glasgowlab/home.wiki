@@ -34,6 +34,7 @@ Add your favorites!
 * TEV protease cleavage protocol
 * [[BirA biotinylation protocol]]
 * Using the FPLC
+* [[Cleaning the Sephacryl Column]]
 
 ### Protein characterization
 * [[SDS-PAGE protocol]]
