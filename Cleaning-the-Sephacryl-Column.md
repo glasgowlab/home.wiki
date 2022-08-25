@@ -5,6 +5,7 @@
 2.	After cleaning, immediately equilibrate the column with at least two column volumes of buffer. Further equilibration is necessary if your buffer contains detergent. Wait until the UV baseline has stabilized before applying next sample.
 
 **More Rigirous Cleaning**
+
 16/60 (120mL CV)
 Total distilled water needed: 12 CV = 1440 mL 
 
