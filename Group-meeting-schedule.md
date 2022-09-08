@@ -13,8 +13,8 @@ Mondays at 3:15 pm in the Hammer 5 seminar room
 
 **8/29** Belen Sundberg
 
-**9/12** Joint meeting with Al-Hashimi lab (they are presenting)
+**9/16** Joint meeting with Al-Hashimi lab (they are presenting)
 
-**9/19** Andrew Reckers
+**9/23** Andrew Reckers
 
-**9/26** Daniel Pineda
+**9/30** Daniel Pineda
