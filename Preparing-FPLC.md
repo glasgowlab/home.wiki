@@ -10,14 +10,14 @@ _If you need to change columns, make sure you perform a wet transfer_
 * Make sure the old column is capped on both sides before storing
 
 **Purge hoses**
-In Inject Valve module, select the System Pump Waste option, so that mobile phase is going directly to waste
-In the System Pump module, set flow rate to 5mL/min and duration to 5min. Run 100% A and then 100% B for 5min each, isocratic
+* In Inject Valve module, select the System Pump Waste option, so that mobile phase is going directly to waste
+* In the System Pump module, set flow rate to 5mL/min and duration to 5min. Run 100% A and then 100% B for 5min each, isocratic
 
 **Purge pumps**
-Set flow rate to 0.4mL/min, 100%B (if column is already in H2O) and duration to 15min. Make sure Column Switching Valve is in Bypass mode
-In the Inject Valve module, change to Manual Load Loop
-Make sure that the 20EtOH falcon tube on the right side of the FSEC has at least 10mL, otherwise add more filtered 20EtOH
-Unscrew pump A slightly so that liquid is dripping, then use the big plastic syringe to suck out 1-2mL. Repeat for pump B
+* Set flow rate to 0.4mL/min, 100%B (if column is already in H2O) and duration to 15min. Make sure Column Switching Valve is in Bypass mode
+* In the Inject Valve module, change to Manual Load Loop
+* Make sure that the 20EtOH falcon tube on the right side of the FSEC has at least 10mL, otherwise add more filtered 20EtOH
+* Unscrew pump A slightly so that liquid is dripping, then use the big plastic syringe to suck out 1-2mL. Repeat for pump B
 
 **Flush injection valve**
 * Fill 4 beakers: Waste, EtOH, H2O, Buffer
