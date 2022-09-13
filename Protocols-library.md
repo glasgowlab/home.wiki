@@ -33,7 +33,7 @@ Add your favorites!
 * [[Ni regeneration protocol]]
 * TEV protease cleavage protocol
 * [[BirA biotinylation protocol]]
-* Using the FPLC
+* [Preparing FPLC](https://github.com/glasgowlab/home/wiki/Preparing-FPLC)
 * [[Cleaning the Sephacryl Column]]
 
 ### Protein characterization
