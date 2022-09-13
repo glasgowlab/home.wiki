@@ -1,6 +1,7 @@
 Follow these steps before starting your FPLC run. Please feel free to edit as you see fit.
 
-**Check column**\_If you need to change columns, make sure you perform a wet transfer_
+**Check column**\
+_If you need to change columns, make sure you perform a wet transfer_
 * While pumping mobile phase (ideally H2O), remove the bottom connection from the existing column (usually requires taking out the black connector first and then the brown connector, so that the tubes don't get too twisted)
 * Wait for mobile phase to drip out of the bottom of the column to assure that the entire column is wet
 * Cap the bottom of the existing column with a spring loaded cap
