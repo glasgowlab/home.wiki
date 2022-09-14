@@ -1,9 +1,9 @@
+Kyle - 3/23  
+
+Daniel - 9/14  
+
 Andrew - 9/15  
 
-Belen - 12/27
+Chenlin - 11/24  
 
-Kyle - 3/23
-
-Chenlin - 11/24
-
-All cakes are vegan cakes!!
+Belen - 12/27  
