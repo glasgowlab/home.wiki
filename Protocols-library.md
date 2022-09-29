@@ -20,7 +20,7 @@ Add your favorites!
   * [[Electroporation]]
   * [[Yeast chemical transformations]]
 * [[Yeast plasmid purification]]
-* Zymoprep protocol
+* [[Zymoprep protocol]]
 * [[Ethanol precipitation]]
 
 ### Protein expression and purification
