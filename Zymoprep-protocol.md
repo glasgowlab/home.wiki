@@ -14,7 +14,7 @@
 6. Incubate at RT for 10 minutes (becomes viscous)
 7. Add 14 ml N3, mix gently by inverting
 8. Incubate on ice for 30 minutes
-9. Centrifuge at 10,000 x g for 10 minutes at 4 °C
+9.  Centrifuge at 10,000 x g for 10 minutes at 4 °C
 10. Apply supernatant to “several” miniprep columns
 11. Wash once with 500 µl PB
 12. Wash once with 750 µl PE
@@ -31,11 +31,13 @@
 4. Add 300 µl P2, mix gently by inverting
 5. Incubate at RT for 10 minutes
 6. Add 420 µl N3, mix gently by inverting
-7. Apply supernatant to a miniprep column
-8. Wash once with 500 µl PB
-9. Wash once with 750 µl PE
-10. Spin once to remove residual ethanol
-11. Add 50 µl elution buffer, incubate 5 minutes at RT
-12. Spin 1 minute
-13. Add an additional 35 µl elution buffer, incubate 5 minutes at RT
+7. Centrifuge at 10,000 x g for 10 minutes 
+8. Apply supernatant to a miniprep column
+9. Wash once with 500 µl PB
+10. Wash once with 750 µl PE
+11. Spin once to remove residual ethanol
+12. Remove bottom part of miniprep column and placed miniprep filter on 1.5 ml tube. 
+13. Add 50 µl elution buffer, incubate 5 minutes at RT
 14. Spin 1 minute
+15. Add an additional 35 µl elution buffer, incubate 5 minutes at RT
+16. Spin 1 minute
