@@ -39,4 +39,4 @@
 
 4. add the custom domain
 
-    visit [Pages (github.com)](https://github.com/glasgowlab/glasgowlab.github.io/settings/pages) , search **Custom domain** and change it to "https://www.glasgowlab.org", save
+    visit [Pages (github.com)](https://github.com/glasgowlab/glasgowlab.github.io/settings/pages) , search **Custom domain** and change it to "glasgowlab.org", save
