@@ -1,5 +1,3 @@
-# update website
-
 1. Clone the website code repositories from Github
    
     ```bash
