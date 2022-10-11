@@ -22,5 +22,5 @@ Put the **BioFrac Ice Bath/Microplate Rack** first, then put the wanted plate on
 
 Remeber to configure in fplc method editor
 
-<img src="./figures/racks_list.png" alt="image-20221011145212523" width="700" />
+<img src="./figures/racks_list.png" alt="image-20221011145212523" width="600" />
 
