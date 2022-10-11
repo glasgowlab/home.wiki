@@ -16,11 +16,11 @@ Put the **Rock holer** first, then put the tube rack, the pos is automatically f
 
 Put the **BioFrac Ice Bath/Microplate Rack** first, then put the wanted plate on top of it.
 
-<img src="/Users/chenlin/Library/Application Support/typora-user-images/image-20221011145627333.png" alt="image-20221011145627333" style="zoom: 8%;" />
+<img src="./figures/BioFrac_Ice_Bath.png" alt="BioFrac_Ice_Bath" style="zoom:8%;" />
 
 ## Aviailable rack list 
 
 Remeber to configure in fplc method editor
 
-<img src="/Users/chenlin/Library/Application Support/typora-user-images/image-20221011145212523.png" alt="image-20221011145212523" style="zoom:50%;" />
+<img src="./figures/racks_list.png" alt="image-20221011145212523" style="zoom:50%;" />
 
