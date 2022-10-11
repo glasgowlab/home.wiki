@@ -16,7 +16,7 @@ Put the **Rock holer** first, then put the tube rack, the pos is automatically f
 
 Put the **BioFrac Ice Bath/Microplate Rack** first, then put the wanted plate on top of it.
 
-<img src="./figures/BioFrac_Ice_Bath.png" alt="BioFrac_Ice_Bath" width="48" />
+<img src="./figures/BioFrac_Ice_Bath.png" alt="BioFrac_Ice_Bath" width="200" />
 
 ## Aviailable rack list 
 
