@@ -34,6 +34,7 @@ Add your favorites!
 * TEV protease cleavage protocol
 * [[BirA biotinylation protocol]]
 * [Preparing FPLC](https://github.com/glasgowlab/home/wiki/Preparing-FPLC)
+* [[FPLC fraction collector]]
 * [[Cleaning the Sephacryl Column]]
 
 ### Protein characterization
