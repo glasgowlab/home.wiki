@@ -29,16 +29,7 @@ _If you need to change columns, make sure you perform a wet transfer_
 * In Inject Valve module, change to System Pump Inject Loop. Switch Column Switching Valve to 2 (so that the mobile phase pumps through the column)
 
 
-**Test fraction collector positioning**
-* Place the filled tube racks within the blue lines drawn on the fraction collector
-* Clear the fraction history by clicking on Fraction Collector Viewer, and clicking Remove All
-* Test the placement by double clicking on the fraction collector to open up Method Control
-* Set a starting tube for fraction collection, click apply, and then wait ~60 seconds for the collector arm to move to the correct tube and start dripping
-* Adjust the tube racks so that the drips are landing in the correct tube
-* Click Waste to stop collecting, and then repeat step 14 in a different position on tube rack A or B to confirm that the rack placement is adequate
-* Now that the rack is correctly positioned - DON'T MOVE IT! - empty and replace the few tubes you collected into
-* Clear the fraction collection history again by opening Fraction Collector Viewer and clicking Remove All
-
+**Collecting fractions**: [[FPLC fraction collector]]
 
 **Begin equilibration -> sample application -> elution -> equilibration method**
 * When you start the method, check the box to clear fraction collection history just to make sure that you start collecting at A1
