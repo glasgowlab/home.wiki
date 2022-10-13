@@ -29,7 +29,7 @@ _If you need to change columns, make sure you perform a wet transfer_
 * In Inject Valve module, change to System Pump Inject Loop. Switch Column Switching Valve to 2 (so that the mobile phase pumps through the column)
 
 
-**Collecting fractions**: [[FPLC fraction collector]]
+**Collecting fractions**: see this page by Chenlin - [[FPLC fraction collector]]
 
 **Begin equilibration -> sample application -> elution -> equilibration method**
 * When you start the method, check the box to clear fraction collection history just to make sure that you start collecting at A1
