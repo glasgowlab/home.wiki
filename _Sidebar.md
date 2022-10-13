@@ -26,7 +26,6 @@
 * [[Protocols library]]
 * [[DNA synthesis and primers]]
 * [[80C Freezer organization]]
-* [[FPLC]]
 
 ## Dry lab
 * Server access
