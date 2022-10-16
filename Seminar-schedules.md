@@ -7,3 +7,7 @@
 ## Boston Protein Modeling and Design Club
 * First Tuesday every month
 * [YouTube page](https://www.youtube.com/c/BostonProteinDesignandModelingClub)
+
+## Engineering Biology Research Consortium (EBRC) Synthetic Biology Young Speaker Series (SynBYSS)
+* Every Thursday, 11-12 am US ET (virtual)
+* Link to schedule [here](https://ebrc.org/synthetic-biology-young-speaker-series-synbyss/)
