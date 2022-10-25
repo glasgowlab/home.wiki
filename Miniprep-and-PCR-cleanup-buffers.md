@@ -13,7 +13,8 @@
 
 ## N3 buffer
 * 4 M GuHCL
-* 0.5 M K-Acetate pH 4.2
+* 0.5 M K-Acetate
+* adjust to pH 4.2
 
 ## PE buffer
 * 80% EtOH
