@@ -5,7 +5,7 @@
 ## P1 buffer
 * 50 mM Tris pH 8.0
 * 10 mM EDTA pH 8.0
-* (without RNaseA)
+* 100 ug/mL RNase A (then refrigerate)
 
 ## P2 lysis buffer
 * 0.2 M NaOH
