@@ -1,16 +1,17 @@
 Fridays at 1 pm in the Hammer 5 seminar room
 
+**1/13** Kyle Weber
 
-**10/21** Chenlin Lu
+**1/20** Daniel Pineda
 
-**11/4** Belen Sundberg 
+**1/27** Chenlin Lu
 
-**11/9 (Wednesday) at 3 pm** Malcolm Wells
+**2/3** Belen Sundberg 
 
-**11/18** Kyle Weber
+**2/10** Malcolm Wells
 
-**12/2** Neel Shanmugam
+**2/17** Neel Shanmugam
 
-**12/9** Andrew Reckers
+**2/24** Andrew Reckers
 
-**12/16** Daniel Pineda
+**3/3** Will Mallen
