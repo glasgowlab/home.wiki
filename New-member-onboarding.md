@@ -14,6 +14,7 @@ Here's a checklist of things you need to get going.
 * Get a desk/bench - talk to others to see what space is free
 * If you will be doing computational work, you could sign up for a [C2B2 HPC cluster account](https://confluence.columbia.edu/confluence/display/rcs/Habanero+-+Getting+Started)
 * If you will be doing Rosetta work, you need to sign the Developers' Agreement, register with the RosettaCommons, and be added to the RosettaCommons GitHub. Instructions for this are found on the [RosettaCommons wiki](https://wiki.rosettacommons.org/index.php/NewDevelopersPage).
+* Get someone to add you to the lab server.
 * *We need a data management & storage system - Google Drive? Box? Dropbox? Server? Cluster? AWS? Giant external hard drives?*
 
 ### If you will be working in the wet lab...
