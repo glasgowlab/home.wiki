@@ -85,7 +85,24 @@ These routine splits are for maintaining cells. For experiments, cells should be
  
 ## Cell Transfection 
 
-![image](https://user-images.githubusercontent.com/97554619/153925909-9b17b7b3-f41b-494e-8fb4-6d56da96986b.png)
+### Using PEI
+**Materials**
+1. PEI solution
+2. 150 mM NaCl solution
+3. Seeded cells in a plate or flask at <80% confluency
+4. plasmids to be transfected
+
+**Procedure**
+1. On the bench, prepare the DNA in an Eppendorf tube for each transfection. Aim for a total of 750-800 ng DNA for each well in a 24-well plate, but adjust for different surface areas for other size wells/plates. Mastermixes are fine if one transfection corresponds to multiple wells. Keep an extra tube to mix PEI and NaCl solution later. 
+2. In the TC room, turn on the biohood, spray down the inside with ETOH, and then spray down your tube rack, pipette tip boxes, and Falcon tubes with the PEI and 150 mM NaCl solution and put those inside also.
+3. Adjust the volume of all the transfection tubes with NaCl solution such that you have 13 ul per well.
+4. In the extra tube, mix 1:12 PEI/NaCl for a total volume equal to the number of wells * 12 ul.
+5. Vortex tubes and wait 10 minutes, leaving tubes at RT.
+6. Add a volume of the PEI/NaCl solution to each tube equal to its DNA solution volume.
+7. Vortex tubes, spray down, and reinsert in the hood.
+8. Open up plate or flask to expose the cells and media. For each transfection, pipette the DNA/PEI mixture, dispense it dropwise around the well (20-25 ul per well for a 24 well plate, 65 ul for a 6 well plate). 
+9. After dispensing all the DNA, shake the plate/flask on the biohood internal surface to stir the mixture into the media and place it back in the incubator.
+10. Spray down the hood surface with ETOH, put all the materials back, and turn off the hood light and vent.
 
 ## Freezing cells
 Cells should not be maintained indefinitely (usually less than 20 passages or so). Store low-passage stocks in liquid nitrogen and thaw new vials routinely. Cells usually should be frozen slowly in 5-10% DMSO in complete media at ~3-5 million cells/ml (see ATCC page for cell-specific instructions)
