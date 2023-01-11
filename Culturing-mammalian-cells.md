@@ -95,8 +95,8 @@ These routine splits are for maintaining cells. For experiments, cells should be
 **Procedure**
 1. On the bench, prepare the DNA in an Eppendorf tube for each transfection. Aim for a total of 750-800 ng DNA for each well in a 24-well plate, but adjust for different surface areas for other size wells/plates. Mastermixes are fine if one transfection corresponds to multiple wells. Keep an extra tube to mix PEI and NaCl solution later. 
 2. In the TC room, turn on the biohood, spray down the inside with ETOH, and then spray down your tube rack, pipette tip boxes, and Falcon tubes with the PEI and 150 mM NaCl solution and put those inside also.
-3. Adjust the volume of all the transfection tubes with NaCl solution such that you have 13 ul per well.
-4. In the extra tube, mix 1:12 PEI/NaCl for a total volume equal to the number of wells * 12 ul.
+3. Adjust the volume of all the transfection tubes with NaCl solution such that you have 13 ul per well (for a 24-well plate - it will be 33 ul per well for a 6-well plate).
+4. In the extra tube, mix 1:12 PEI/NaCl for a total volume equal to the number of wells * 12 ul (for a 24-well plate).
 5. Vortex tubes and wait 10 minutes, leaving tubes at RT.
 6. Add a volume of the PEI/NaCl solution to each tube equal to its DNA solution volume.
 7. Vortex tubes, spray down, and reinsert in the hood.
