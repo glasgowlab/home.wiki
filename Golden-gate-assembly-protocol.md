@@ -1,12 +1,12 @@
 For one to three fragments:
-x1 µl vector DNA
-x2 µl insert 1
-x3 µl insert 2
-x4 µl insert 3
-1.0 µl T4 DNA ligase
-0.5 µl type IIS enzyme (BsaI, in our case)
-1.5 µl 10× ligation buffer
-H2O to 15 µl
+x1 µl vector DNA. 
+x2 µl insert 1. 
+x3 µl insert 2. 
+x4 µl insert 3. 
+1.0 µl T4 DNA ligase. 
+0.5 µl type IIS enzyme (BsaI, in our case). 
+1.5 µl 10× ligation buffer. 
+H2O to 15 µl. 
 
 1. Measure the DNA concentration of insert and vector plasmids nanodrop
 
