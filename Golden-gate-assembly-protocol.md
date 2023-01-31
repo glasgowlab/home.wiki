@@ -1,6 +1,6 @@
 For one to three fragments:
-x1 µl vector DNA. 
-x2 µl insert 1. 
+x1 µl vector DNA 
+x2 µl insert 1 
 x3 µl insert 2. 
 x4 µl insert 3. 
 1.0 µl T4 DNA ligase. 
