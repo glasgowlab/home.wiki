@@ -1,4 +1,4 @@
-Wednesdays at 9 am in the Hammer 5 seminar room
+Wednesdays at 9:30 am in the Hammer 5 seminar room
 
 **1/13** Kyle Weber
 
