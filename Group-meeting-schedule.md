@@ -20,3 +20,5 @@ Wednesdays at 9:30 am in the Hammer 5 seminar room
 **4/26** Neel Shanmugam
 
 **5/3** Andrew Reckers
+
+**5/10** Emily Kilroy
