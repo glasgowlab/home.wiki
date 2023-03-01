@@ -2,10 +2,11 @@
 * Third Friday each month
 
 ### Department seminar series
-* Third Thursday of every month at 2:45 PM in HHSC 301
+* Frequently on Thursdays at 4 PM in HHSC 301
+* Schedule [here](https://www.biochem.cuimc.columbia.edu/seminars/bmb-departmental-seminar-series)
 
 ### Boston Protein Modeling and Design Club
-* First Tuesday every month
+* Second Wednesday every month
 * [YouTube page](https://www.youtube.com/c/BostonProteinDesignandModelingClub)
 
 ### Engineering Biology Research Consortium (EBRC) Synthetic Biology Young Speaker Series (SynBYSS)
