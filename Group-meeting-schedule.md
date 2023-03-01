@@ -1,17 +1,22 @@
 Wednesdays at 9:30 am in the Hammer 5 seminar room
 
-**1/13** Kyle Weber
+**3/8** Journal club. 
+* [3D variability analysis: Resolving continuous flexibility and discrete heterogeneity from single particle cryo-EM](https://www.sciencedirect.com/science/article/pii/S1047847721000071): Will
+* [Large language models generate functional protein sequences across diverse families](https://www.nature.com/articles/s41587-022-01618-2): Belen & Daniel
+* Chenlin & Andrew's paper pick
 
-**1/18** Daniel Pineda
+**3/15** no group meeting
 
-**1/25** Chenlin Lu
+**3/22** Kyle Weber
 
-**2/1** Belen Sundberg 
+**3/29** Daniel Pineda
 
-**2/8** Malcolm Wells
+**4/5** Chenlin Lu
 
-**2/15** Neel Shanmugam
+**4/12** Belen Sundberg 
 
-**2/22** Andrew Reckers
+**4/19** Malcolm Wells
 
-**3/1** Will Mallen
+**4/26** Neel Shanmugam
+
+**5/3** Andrew Reckers
