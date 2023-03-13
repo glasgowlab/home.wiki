@@ -55,6 +55,7 @@ Add your favorites!
 * [[LacI HDX: exchange protocol]]
 * [[Packing a trap column]]
 * [[Manual icebox LC/MS protocol for HDX samples]]
+* [HDX data analysis workflow](https://github.com/glasgowlab/home/wiki/HDX-data-analysis-workflow)
 * Detailed HDX/MS protocol with the LEAP system
 * Quench buffers
 
