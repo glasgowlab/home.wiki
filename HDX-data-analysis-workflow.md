@@ -22,6 +22,7 @@ error button pops up, click switch to
 floppy disk to save .mgf
 right click on blank box below Global peptide results and save to csv
 copy whole day folder to MQIET-2
+
 **ON MQIET-2 (aka MQIET-old) COMPUTER:**
 open HDXaminer
 paste sequence (or click new and select txt or fasta file with sequence)
@@ -30,4 +31,5 @@ choose csv
 -will ask about columns in csv...make sure charge, RT, and score are all there. Check "add peptides directly box"
 add time points in analysis tab
 for zero time point (MSMS), mark as undeuterated
+
 **Analyze in HDXaminer**
