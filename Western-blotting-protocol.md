@@ -15,3 +15,6 @@
 * **Secondary antibody:** incubate 30 minutes with antibody in TBST (0.1%).  10-50 ng/ml.
 * **Wash:** 10 minutes 3X in 15 mL TBST.
 * Image!
+
+**Important Note**
+The electrodes on the trays and inside of the turboblot system are sensitive to salt buildup from the buffers. After using, use a wet kimwipe to remove all buffer inside the tray. Also wipe down the electrodes on the lid, tray, and inside of the system (that the trays connect to) to prevent salt buildup
