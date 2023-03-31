@@ -16,3 +16,5 @@
 | AAG293R    | CCTTGTCGAGGTCGGG                                            | pCMV REV sequencing primer   |
 | AAG294R    | gctagttattgctcagcgg                                         | T7 terminator REV primer     |
 | AAG295R    | ccttctgataggcagcct                                          | pUBQ REV sequencing primer   |
+| AAG302F    | GAGAATCTGTACTTTCA                                           | TEV fwd primer               |
+| AAG303R    | GGCCTGAACGACATCTT                                           | AVI TAG fwd primer           |
