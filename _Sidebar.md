@@ -28,7 +28,7 @@
 * [[80C Freezer organization]]
 
 ## Dry lab
-* Server access
+* [Using server](https://github.com/glasgowlab/home/wiki/Using-server)
 * [C2B2 HPC access](https://confluence.columbia.edu/confluence/display/rcs/Habanero+-+Getting+Started)
 * [[Update lab website]]
 * [[Cluster parallel processing]]
