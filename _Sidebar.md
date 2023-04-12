@@ -36,6 +36,6 @@
 * Getting started with Rosetta
   * Install Pyrosetta
   * Tutorials
-* Computational protocols
+* [Clone Github](https://github.com/glasgowlab/home/wiki/Cloning-github-to-local-computer)
 * [[Gromacs-Tutorial]]
 * Useful tools
