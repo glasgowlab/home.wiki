@@ -9,7 +9,7 @@ We're glad you're here!
 Here's a checklist of things you need to get going.
 * Get your email on our listserv (managed by Google groups)
 * Get your email added to the lab Google calendars
-* Get added to the lab GitHub organization (github.com/glasgowlab)
+* Get added to the lab GitHub organization (github.com/glasgowlab) and [clone github to your local device](https://github.com/glasgowlab/home/wiki/Cloning-github-to-local-computer)
 * Sign up for the lab Slack (not compulsory, but fun!)
 * Get a desk/bench - talk to others to see what space is free
 * If you will be doing computational work, you could sign up for a [C2B2 HPC cluster account](https://confluence.columbia.edu/confluence/display/rcs/Habanero+-+Getting+Started)
