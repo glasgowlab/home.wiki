@@ -9,7 +9,7 @@ Glab:
 * Storage: 2 14TB hard drives
 * GPUs: 2 RTX 4090s
 * PowerSupply: 2000W PS/2 Multi-Output Power Supply
-* Size: 150 x 86 x 200 mm
+* Size: 535mm X 222mm X 573mm
 
 Node1:
 * OS: Ubuntu server: Ubuntu 22.04.1 LTS
