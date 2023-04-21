@@ -1,7 +1,6 @@
 Glab:
 * OS: Ubuntu server: Ubuntu 22.04.1 LTS
 * Job distributer: Sungride
-* Page: https://www.google.com/searchq=threaripper+uspermicro&rlz=1C1CHBF_enUS1030US1030&oq=threaripper+uspermicro&aqs=chrome..69i57.2752j0j7&sourceid=chrome&ie=UTF-8
 * Ram: 512 GB ECC ddr4
 * Mother board: Super M12SWA-TF
 * CPU: 3950WX PRO Series processor
