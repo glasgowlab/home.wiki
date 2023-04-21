@@ -38,4 +38,5 @@
   * Tutorials
 * [Clone Github](https://github.com/glasgowlab/home/wiki/Cloning-github-to-local-computer)
 * [[Gromacs-Tutorial]]
+*[[Cluster Specs]]
 * Useful tools
