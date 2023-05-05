@@ -21,4 +21,4 @@ Wednesdays at 9:30 am in the Hammer 5 seminar room
 
 **5/3** Andrew Reckers
 
-**5/10** Emily Kilroy
+**5/10** Anum Glasgow
