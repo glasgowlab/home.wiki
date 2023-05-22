@@ -8,5 +8,5 @@ You can use the server python interpreter rather than a local interpreter, which
 4. For password, use server password
 5. Navigate to ifs/data/glab/conda/envs/general/bin/python3
 
-**SSH into server**
+**SSH into server**\
 In the terminal, use the command `ssh UNI@SERVER IP`
