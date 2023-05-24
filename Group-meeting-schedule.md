@@ -4,7 +4,7 @@ Wednesdays at 9:30 am in the Hammer 5 seminar room
 
 **5/24** Andrew practice quals
 
-**5/31** no group meeting
+**5/31** Andrew practice quals
 
 **6/7** Chenlin Lu
 
