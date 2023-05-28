@@ -56,6 +56,7 @@ Add your favorites!
 * [[Packing a trap column]]
 * [[Manual icebox LC/MS protocol for HDX samples]]
 * [HDX data analysis workflow](https://github.com/glasgowlab/home/wiki/HDX-data-analysis-workflow)
+* [Analyze intact mass on Compass](https://github.com/glasgowlab/home/wiki/Analyze-intact-mass-on-Compass)
 * Detailed HDX/MS protocol with the LEAP system
 * Quench buffers
 
