@@ -1,11 +1,11 @@
-* in compass, on your TIC/BPC, right click and drag to select small range from TIC
+* in compass, on your TIC/BPC, right click and drag to select small range
 * This will display in spectrum view, confirm that noise is low-ish
 * right click copy to compound spectra
 * you can use charge state rule (on top toolbar) to check that you're looking at the right protein (approximate mass)
 * Deconvolute->parameters
 * -max entropy mode
 * -change masses to narrow range around your protein (+-1kD)
-* -TOF: 50,000
+* -Instrument resolving power: 50,000
 * -resolution: High
 * -Apply, OK
 * Deconvolute->Mass spectra
