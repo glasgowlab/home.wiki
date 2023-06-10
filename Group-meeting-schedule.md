@@ -10,7 +10,7 @@ Wednesdays at 9:30 am in the Hammer 5 seminar room
 
 **6/14** Savannah McBride
 
-**6/21** Journal club
+**6/21** Guest lecture: Roksana Azad, Gardner Lab @ ASRC
 
 **6/28** Belen Sundberg 
 
