@@ -42,7 +42,8 @@ Complete [C-14 training](https://research.columbia.edu/certificate-fitness-infor
 **Many types of waste can be recycled.**
 * Office paper, cardboard, and small/medium plastics: we take this out ourselves to the blue bin at the end of the hall, or by the freight elevator between the IGM offices and the cold room
 * Cardboard boxes: heavy cardboard used for shipping (e.g. equipment, electronics, books) should be flattened and placed next to the freight elevator
-* Batteries and lightbulbs: *no clue about this, TBD*
+* Batteries: small box on the ground by the elevators
+* Lightbulbs: no clue about this, TBD
 
 **Lab waste**
 * *Biohazard waste* including plates and bio-contaminated consumables go in the red bins, which should have red bags in them.
