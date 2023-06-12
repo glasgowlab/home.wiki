@@ -3,7 +3,7 @@ We use a shared github repository for our scripts. You can clone that repo to yo
 glasgowlab/projects
 1. In terminal, run: ssh-keygen -t ed25519 -C "your_email@example.com"
 2. Press enter three times (I think) until process appears complete
-3. In terminal, run: cat ~/.ssh/id_rsa.pub
+3. In terminal, run: cat ~/.ssh/id_rsa.pub (may have to tab complete this to get it to find file)
 4. Copy the whole printed statement that starts with ssh
 5. Go to github in browser, click your avatar in top right and navigate to settings
 6. In sidebar, click SSH and GPG keys, then click the green New SSH key button
