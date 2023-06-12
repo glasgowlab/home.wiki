@@ -28,7 +28,7 @@ Complete [C-14 training](https://research.columbia.edu/certificate-fitness-infor
 **Supplies**
 * Tape, tube labels, lab markers, etc.: bottom drawer in the second bay, across from the door in room 503
 * Office supplies: in the dry lab cabinet next to the couch
-* Printer/Photocopier/Scanner: in the dry lab lab. Connect to GLAB wifi.
+* Printer/Photocopier/Scanner: in the dry lab. Connect to GLAB wifi. HP DeskJet 2700 Series
 
 **Safety equipment and PPE**
 * Lab coats and goggles: in the drawer across from the door in room 503
