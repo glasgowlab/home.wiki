@@ -1,5 +1,4 @@
-* [ethanol_pickup.pdf](https://github.com/glasgowlab/home/files/10346973/ethanol_pickup.pdf)
-     * [ethanol_pickup_filled_out.pdf](https://github.com/glasgowlab/home/files/10347132/ethanol_pickup_filled_out.pdf)
+* Andrew has the ethanol order sheets
      * https://research.ps.columbia.edu/content/ethanol-stockroom
 * [[Miniprep and PCR cleanup buffers]]
 * [[SDS-PAGE and staining buffers]]
