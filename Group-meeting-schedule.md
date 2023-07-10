@@ -18,6 +18,12 @@ Wednesdays at 9:30 am in the Hammer 5 seminar room
 
 **7/12** Andrew Reckers
 
-**7/19** Daniel Pineda and Emily Kilroy
+**7/19** Andrew again (Protein Society recap)
 
-**7/26** Melody Ma and Airam Martinez Rodriguez
+**7/26** Daniel Pineda and Emily Kilroy
+
+**8/2** Melody Ma and Airam Martinez Rodriguez
+
+**8/9** no group meeting
+
+**8/16** RosettaCon Recap
