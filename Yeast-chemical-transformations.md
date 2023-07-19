@@ -3,7 +3,7 @@ This works great with EBY100 / _S. cerevisiae_.
 
 ### Prepping for the yeast transformation
 1. Start a 5 ml cell culture by transferring 5 ml of yeast media (e.g. YPD) into a culture tube and inoculating the tube with a single colony.    
-_Note: If yeast cells are grown in media without antibiotics, use careful sterile technique to not contaminate the cultures._
+_Note: If yeast cells are grown in media without antibiotics, use careful sterile technique to not contaminate the cultures. Also always grow yeast in a flask to avoid the cells sinking into the bottom of tubes. _
 2. Grow the yeast cell cultures shaking overnight at 30°C.
 3. The next morning, measure the O.D. of the cell culture(s) 600 nm and dilute the cell culture(s) down to a starting O.D. of 0.25. Dilute the cell culture(s) with the yeast media that was used to grow the cell cultures the night before.
 4. Grow the diluted cell cultures back up to an O.D. of 0.7 (this usually takes about 4 hours).
