@@ -15,6 +15,7 @@
 |                                                   |                |                       |
 | HRP anti-His Tag Antibody                         | Mouse IgG1, κ  | 652503                |
 | anti-His Tag Antibody, primary                    | Mouse IgG1, κ  | 362602                |
+| FITC anti-His-Tag                                 | Mouse IgG1, κ  | 362618                |
 |                                                   |                |                       |
 | anti-MBP Antibody, primary                        | Mouse IgG1, κ  |                       |
 | anti-LacI Antibody, primary                       |                | from Thermo           |
