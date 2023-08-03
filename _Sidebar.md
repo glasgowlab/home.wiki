@@ -39,5 +39,5 @@
 * [Clone Github](https://github.com/glasgowlab/home/wiki/Cloning-github-to-local-computer)
 * [[Gromacs-Tutorial]]
 * [[Cluster Specs]]
-* [[Deep MSA and Statistical Coupling Analysis]](https://github.com/glasgowlab/home/wiki/Deep-MSA-and-Statistical-Coupling-Analysis)
+* [[Deep MSA and Statistical Coupling Analysis]]
 * [[Useful tools]]
