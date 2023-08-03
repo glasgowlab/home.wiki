@@ -1,5 +1,5 @@
 ## 1. Compile a database of homologous sequences
-* All of the scripts I used are available in _/ifs/scratch/home/mm6732/_. They will need to be edited before running.
+* All of the scripts I used are available in _/ifs/scratch/home/mm6732/_. They will need to be modified to your file paths before running.
 ### A. Run phmmer
 * Download [phmmer](http://hmmer.org/download.html  ) 
 * The database used to compare sequences to is stored in the server at _/ifs/data/glab/uniref90_
