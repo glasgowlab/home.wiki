@@ -4,7 +4,7 @@
 * Download [phmmer](http://hmmer.org/download.html  ) 
 * Phmmer compares a query sequence to a database of protein sequences. The database used to compare sequences to is stored in the server at _/ifs/data/glab/uniref90_
 * Use the command _phmmer -o output.txt query_protein.fasta /path/to/database_ which takes in an input amino acid sequence fasta file and returns a hmmer txt file with ranked homologs
-### B. Filter homologs by EC number. This makes sure all of your homologs catalyze the same reaction.
+### B. Filter homologs by Enzyme Commission (EC) number. This makes sure all of your homologs catalyze the same reaction.
 * The phmmer output only contains the accession numbers, not EC numbers or sequences, so you will need to map the accession number to EC numbers. 
 *  Start by making a copy of the phmmer output text file and adding an additional column for ec numbers by mapping accession numbers to the uniref database. [accession_to_ec.py]
 *  Then filter the original phmmer output text file to only include accession numbers that map to the ec number for your protein. [filter_phmmer_ec.py]
