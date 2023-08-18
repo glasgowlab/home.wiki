@@ -23,7 +23,7 @@ on cd machine, yellowish headlight on left will turn on
 Open chirascan
 
 Open pro data viewer
-Right click and set working directory to AndrewR folder
+Right click and set working directory to your folder
 In data viewer, preferences->always on line->local IP
 
 In chirascan:
