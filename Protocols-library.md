@@ -43,7 +43,7 @@ Add your favorites!
 * [[Western blotting protocol]]
 * [Dot blot](https://github.com/glasgowlab/home/wiki/Dot-blot)
 * Pulldown protocol
-* Circular dichroism protocol
+* [Circular dichroism](https://github.com/glasgowlab/home/wiki/Circular-dichroism)
 * Biolayer interferometry protocol
 * [[Differential scanning fluorometry protocol]]
 * [[Bradford assay]]
