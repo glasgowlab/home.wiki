@@ -2,7 +2,7 @@
 * All of the scripts I used are available in _/ifs/scratch/home/mm6732/_. They will need to be modified with your correct file paths before running.
 ### A. Run phmmer
 * Download [phmmer](http://hmmer.org/download.html  ) 
-* Phmmer compares a query sequence to a database of protein sequences. The database used to compare sequences to is stored in the server at _/ifs/data/glab/uniref90_
+* Phmmer compares a query sequence to a database of protein sequences. The database used to compare sequences to is stored in the server at _/ifs/data/glab/uniref90/uniref90.fasta_
 * Use the command _phmmer -o output.txt query_protein.fasta /path/to/database_ which takes in an input amino acid sequence fasta file and returns a hmmer txt file with ranked homologs
 ### B. Filter homologs by Enzyme Commission (EC) number. This makes sure all of your homologs catalyze the same reaction.
 * The phmmer output only contains the accession numbers, not EC numbers or sequences, so you will need to map the accession number to EC numbers. 
