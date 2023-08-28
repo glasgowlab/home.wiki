@@ -2,7 +2,7 @@ Wednesdays at 9:30 am in the Hammer 5 seminar room
 
 **8/30** Kyle Weber
 
-**9/6** PIGEON code session
+**9/6** PIGEON code session 🐦
 
 **9/13** Chenlin Lu
 
