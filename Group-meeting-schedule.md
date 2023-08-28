@@ -1,29 +1,25 @@
 Wednesdays at 9:30 am in the Hammer 5 seminar room
 
-**5/17** Kyle Weber
+**8/30** Kyle Weber
 
-**5/24** Andrew practice quals
+**9/6** PIGEON code session
 
-**5/31** Andrew practice quals
+**9/13** Andrew Reckers
 
-**6/7** Chenlin Lu
+**9/20** Chenlin Lu
 
-**6/14** Savannah McBride
+**9/27** Savannah McBride
 
-**6/21** Belen Sundberg 
+**10/4** Belen Sundberg
 
-**6/28** Guest lecture: Roksana Azad, Gardner Lab @ ASRC
+**10/11** Malcolm Wells
 
-**7/5** Malcolm Wells
+**10/18** Journal club
 
-**7/12** Andrew Reckers
+**10/25** no group meeting
 
-**7/19** Andrew again (Protein Society recap)
+**11/1** Undergraduates I
 
-**7/26** Daniel Pineda and Emily Kilroy
+**11/8** Undergraduates II
 
-**8/2** Melody Ma and Airam Martinez Rodriguez
-
-**8/9** no group meeting
-
-**8/16** RosettaCon Recap
+**11/15** Daniel Sultanov
