@@ -1,25 +1,25 @@
 Wednesdays at 9:30 am in the Hammer 5 seminar room
 
-**8/30** Kyle Weber
+**9/4** Kyle Weber
 
-**9/6** PIGEON code session 🐦
+**9/11** Chenlin Lu
 
-**9/13** Chenlin Lu
+**9/18** PIGEON code session 🐦
 
-**9/20** Savannah McBride
+**9/25** no group meeting
 
-**9/27** Andrew Reckers
+**10/2** Savannah McBride
 
-**10/4** Journal club
+**10/9** Andrew Reckers
 
-**10/11** Belen Sundberg
+**10/16** Journal club
 
-**10/18** Malcolm Wells
+**10/23** Belen Sundberg
 
-**10/25** no group meeting
+**10/30** Malcolm Wells
 
-**11/1** Undergraduates I
+**11/6** Undergraduates I
 
-**11/8** Undergraduates II
+**11/13** Undergraduates II
 
-**11/15** Daniel Sultanov
+**11/20** Daniel Sultanov
