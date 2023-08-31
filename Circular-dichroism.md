@@ -27,14 +27,14 @@ Right click and set working directory to your folder
 In data viewer, preferences->always on line->local IP
 
 In chirascan:
-leave absorbance box checked (which is the default)
-if running melt curve:
-open temp settings and set ramping temps (22 to 92C with 5C steps)
-set the T# probe that will be used, and place probe in cuvette
-in Advanced settings (Adv button), set the wavelengths to be monitored
-Best to look at spectra for that specific protein to determine the wavelength(s) to monitor
--generally, 222nm is best for helical proteins, 218 is best for sheety proteins
-run in Spectra-Kinetics mode
+* leave absorbance box checked (which is the default)
+* if running melt curve:
+* open temp settings and set ramping temps (22 to 92C with 5C steps)
+* set the T# probe that will be used, and place probe in cuvette
+* in Advanced settings (Adv button), set the wavelengths to be monitored
+* Best to look at spectra for that specific protein to determine the wavelength(s) to monitor
+* generally, 222nm is best for helical proteins, 218 is best for sheety proteins
+* run in Spectra-Kinetics mode
 
 Spectra recommended settings:
 Low 200nm
