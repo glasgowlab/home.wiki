@@ -4,9 +4,9 @@ Mondays at 1:30 pm in the Hammer 5 seminar room
 
 **9/18** Chenlin Lu
 
-**9/25** PIGEON code session 🐦
+**9/25** no group meeting
 
-**10/2** no group meeting
+**10/2** PIGEON code session 🐦
 
 **10/9** Savannah McBride
 
