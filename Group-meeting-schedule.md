@@ -2,7 +2,7 @@ Mondays at 1:30 pm in the Hammer 5 seminar room
 
 **9/11** Kyle Weber
 
-**9/18** Chenlin Lu
+**9/19** Chenlin Lu
 
 **9/25** no group meeting
 
