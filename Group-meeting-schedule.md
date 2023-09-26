@@ -8,7 +8,7 @@ Mondays at 1:30 pm in the Hammer 5 seminar room
 
 **10/2** PIGEON code session 🐦
 
-**10/9** Savannah McBride
+**10/9** Holiday
 
 **10/16** Andrew Reckers
 
@@ -22,4 +22,4 @@ Mondays at 1:30 pm in the Hammer 5 seminar room
 
 **11/20** Undergraduates II
 
-**11/27** Daniel Sultanov
+**11/27** Savannah McBride
