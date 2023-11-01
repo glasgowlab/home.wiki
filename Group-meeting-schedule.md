@@ -22,4 +22,4 @@ Mondays at 1:30 pm in the Hammer 5 seminar room
 
 **11/20** Undergraduates II
 
-**11/27** Savannah McBride
+**11/27** Savannah McBride - Qual Practice! 
