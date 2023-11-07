@@ -41,6 +41,7 @@ Add your favorites!
 * [[SDS-PAGE protocol]]
 * [[Coomassie staining protocol]]
 * [[Western blotting protocol]]
+* [Run 1x Gel: Coomassie staining w/ Western blotting protocol](https://github.com/glasgowlab/home/wiki/Coomassie-and-Western-Blot-on-PVDF)
 * [Dot blot](https://github.com/glasgowlab/home/wiki/Dot-blot)
 * Pulldown protocol
 * [Circular dichroism](https://github.com/glasgowlab/home/wiki/Circular-dichroism)
