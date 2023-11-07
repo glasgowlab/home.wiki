@@ -1,5 +1,5 @@
 * in compass, on your TIC/BPC, right click and drag to select small range
-* This will display in spectrum view, confirm that noise is low-ish
+* This will display in spectrum view. Look for an envelope. Confirm that noise is low-ish
 * right click copy to compound spectra
 * you can use charge state rule (on top toolbar) to check that you're looking at the right protein (approximate mass)
 * Deconvolute->parameters
