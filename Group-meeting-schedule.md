@@ -18,8 +18,8 @@ Mondays at 1:30 pm in the Hammer 5 seminar room
 
 **11/6** Malcolm Wells
 
-**11/13** Emily and Erin
+**11/13** Emily Kilroy and Erin Ahern
 
-**11/20** Airam (TIME/ROOM CHANGE: 11 AM, HHSC 303)
+**11/20** Airam Martinez (TIME/ROOM CHANGE: 11 AM, HHSC 303)
 
 **11/27** Savannah McBride - Qual Practice! 
