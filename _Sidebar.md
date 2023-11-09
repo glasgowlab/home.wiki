@@ -40,4 +40,5 @@
 * [[Gromacs-Tutorial]]
 * [[Cluster Specs]]
 * [[Deep MSA and Statistical Coupling Analysis]]
+* [MMseqs2: Make MSA and analyze taxonomy](https://github.com/glasgowlab/home/wiki/MMseqs2:-Make-MSA-and-analyze-taxonomy)
 * [[Useful tools]]
