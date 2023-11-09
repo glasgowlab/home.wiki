@@ -30,6 +30,7 @@ b. _ Params I used (From Foldit github script):_ mmseqs result2msa <queryDB> <ta
 
 **5. Convert .a3m to fasta (I used jalview)**
 
+***
 
 **MMseqs2 taxonomy:**
 
