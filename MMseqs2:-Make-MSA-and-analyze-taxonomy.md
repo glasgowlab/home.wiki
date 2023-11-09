@@ -14,11 +14,11 @@
 
 > **c. If you want to just search your query in a database of eukaryotes for example, make a database of just eukaryotes from UniRef90 database:**
 
- i. mmseqs filtertaxseqdb <UniRef90> <UniRef_EukOnlyDB> --taxon-list 2759
+> > i. mmseqs filtertaxseqdb <UniRef90> <UniRef_EukOnlyDB> --taxon-list 2759
 
- ii. 2759 is the taxonomy id for eukaryotes
+> > ii. 2759 is the taxonomy id for eukaryotes
 
- iii. Then use this filteredtaxseqdb as your db for making the MSA
+> > iii. Then use this filteredtaxseqdb as your db for making the MSA
 
 **4. Compute a MSA for each cluster**
 
