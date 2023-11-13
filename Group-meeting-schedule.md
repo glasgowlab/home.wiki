@@ -23,3 +23,5 @@ Mondays at 1:30 pm in the Hammer 5 seminar room
 **11/20** Airam Martinez (TIME/ROOM CHANGE: 11 AM, HHSC 303)
 
 **11/27** Savannah McBride - Qual Practice! 
+
+**12/4** Daniel Sultanov
