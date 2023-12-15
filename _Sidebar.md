@@ -4,7 +4,6 @@
 ## General
 * [[New member onboarding]]
 * [[Lab jobs]]
-* Columbia/BMB info
 * [[Seminar schedules]]
 * [[Lab contact list]]
 * [[How to order]]
