@@ -10,6 +10,7 @@
 * [[How to order]]
 * [[Group meeting schedule]]
 * [[Lab birthdays]]
+* [[Noteworthy local sandwiches]]
 
 ## Wet lab
 * [[Wet lab basics]]
