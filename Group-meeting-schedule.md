@@ -16,7 +16,7 @@ Mondays at 2:30 pm in the Hammer 5 seminar room
 
 **2/26** Malcolm Wells
 
-**3/4** No group meeting
+**3/4** no group meeting
 
 **3/11** Savannah McBride
 
@@ -24,6 +24,6 @@ Mondays at 2:30 pm in the Hammer 5 seminar room
 
 **3/25** Brainstorming / troubleshooting session 
 
-**4/1** No group meeting
+**4/1** no group meeting
 
 **4/8** Emily Kilroy & Erin Ahern
