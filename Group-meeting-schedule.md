@@ -1,27 +1,29 @@
-Mondays at 1:30 pm in the Hammer 5 seminar room
+Mondays at 2:30 pm in the Hammer 5 seminar room
 
-**9/11** Kyle Weber
+**1/8** Chenlin Lu
 
-**9/19** Chenlin Lu
+**1/15** no group meeting
 
-**9/25** no group meeting
+**1/22** Kyle Weber
 
-**10/2** PIGEON code session 🐦
+**1/29** Andrew Reckers
 
-**10/9** Holiday
+**2/5** Belen Sundberg
 
-**10/16** Andrew Reckers
+**2/12** Journal club / AM: lab cleanup day (with -80 defrost)
 
-**10/23** Journal club
+**2/19** no group meeting
 
-**10/30** Belen Sundberg
+**2/26** Malcolm Wells
 
-**11/6** Malcolm Wells
+**3/4** No group meeting
 
-**11/13** Emily Kilroy and Erin Ahern
+**3/11** Savannah McBride
 
-**11/20** Airam Martinez (TIME/ROOM CHANGE: 11 AM, HHSC 303)
+**3/18** Daniel Sultanov
 
-**11/27** Savannah McBride - Qual Practice! 
+**3/25** Brainstorming / troubleshooting session 
 
-**12/4** Daniel Sultanov
+**4/1** No group meeting
+
+**4/8** Emily Kilroy & Erin Ahern
