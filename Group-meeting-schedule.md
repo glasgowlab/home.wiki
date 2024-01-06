@@ -2,7 +2,7 @@ Mondays at 2:30 pm in the Hammer 5 seminar room
 
 **1/8** Chenlin Lu
 
-**1/15** no group meeting
+**1/15** [no group meeting](https://www.npr.org/2010/01/18/122701268/i-have-a-dream-speech-in-its-entirety)
 
 **1/22** Kyle Weber
 
