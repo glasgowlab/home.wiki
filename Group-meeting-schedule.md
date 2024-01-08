@@ -23,6 +23,8 @@ Mondays at 2:30 pm in the Hammer 5 seminar room
 **3/18** Daniel Sultanov
 
 **3/25** Brainstorming / troubleshooting session 
+* [It takes two to think](https://www.nature.com/articles/s41587-023-02074-2)
+* [How to choose a good scientific problem](https://www.sciencedirect.com/science/article/pii/S1097276509006418?via%3Dihub)
 
 **4/1** no group meeting
 
