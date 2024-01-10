@@ -17,7 +17,7 @@
 
 **Any format is fine for a lab notebook**, so long as it does the job (meaning that you update it every day and it respects our policies). Some options include:
 * OneNote
-* [Evernote](https://evernote.com/)
+* [Evernote](https://evernote.com/) - has a browser and desktop app option, and easy image incorporation + linking to other pages or folders
 * [Jupyter notebooks](https://jupyter.org/)
 * Microsoft Word or another text editor
 * [Benchling](https://www.benchling.com/)
