@@ -1,5 +1,5 @@
 ## Lab policies on record-keeping
-* We upload lab notebooks at least once per semester to the server at smb://156.111.43.238/ifs/scratch/lab_notebooks.
+* We upload lab notebooks at least once per semester to the server at /ifs/scratch/lab_notebooks.
 * Group meeting and subgroup slides should also be uploaded to scratch in separate folders.
 * It's OK to keep separate notebooks for wet and dry work, but it doesn't matter as long as everything is recorded.
 * Physical lab notebooks never leave the lab.
