@@ -37,4 +37,6 @@ Lab notebooks are also standard materials to establish intellectual property.
 
 ### Examples
 [Some pages from Anum's exp lab notebook](https://github.com/glasgowlab/home/blob/main/files/exp_lab_notebook_example.pdf).   
-[Some pages from Anum's comp lab notebook](https://github.com/glasgowlab/home/tree/main/files).
+[Some pages from Anum's comp lab notebook](https://github.com/glasgowlab/home/tree/main/files).   
+[Strains spreadsheet template](https://github.com/glasgowlab/home/blob/main/files/AAG%20strains.xlsx).   
+[Primers spreadsheet template](https://github.com/glasgowlab/home/blob/main/files/AAG%20primers.xlsx).
