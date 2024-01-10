@@ -28,9 +28,11 @@
 ### General advice
 [How to keep a lab notebook](https://www.science.org/content/article/how-keep-lab-notebook).  
 [Ten tips for organizing your lab notebook](https://bitesizebio.com/11068/10-tips-for-organizing-your-lab-book/).  
-[Examples of pages from Anum's exp lab notebook](https://github.com/glasgowlab/home/blob/main/files/exp_lab_notebook_example.pdf).   
 
 ### Record keeping for computational work
 [Ten simple rules for writing and sharing computational analyses in Jupyter Notebooks](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1007007).  
 [Ten simple rules for reproducible computational research](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003285).  
-[Examples of pages from Anum's comp lab notebook](https://github.com/glasgowlab/home/tree/main/files).
+
+### Examples
+[Some pages from Anum's exp lab notebook](https://github.com/glasgowlab/home/blob/main/files/exp_lab_notebook_example.pdf).   
+[Some pages from Anum's comp lab notebook](https://github.com/glasgowlab/home/tree/main/files).
