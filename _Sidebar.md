@@ -25,7 +25,7 @@
 * [[Buffers and reagents]]
 * [[Protocols library]]
 * [[DNA synthesis and primers]]
-* [[-80C freezer organization]]
+* [[80C freezer organization]]
 
 ## Dry lab
 * [Using server](https://github.com/glasgowlab/home/wiki/Using-server)
