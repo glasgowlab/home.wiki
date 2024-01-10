@@ -10,6 +10,7 @@
 * [[Group meeting schedule]]
 * [[Lab birthdays]]
 * [[Noteworthy local sandwiches]]
+* [[Lab notebooks]]
 
 ## Wet lab
 * [[Wet lab basics]]
@@ -17,9 +18,7 @@
 * [[Waste disposal]]
 * [Chemical inventory](https://docs.google.com/spreadsheets/d/1s9xD0TldwpKejumfCu3w8Pt3SysrjGUIe58-3hbLaiI/edit#gid=0)
 * Molecular biology
-  * Record-keeping
   * [[Strains we have in the lab]]
-  * Useful plasmids we have in the lab
   * [[Useful primers we have in the lab]]
   * [[Antibodies we have in the lab]]
 * [[Buffers and reagents]]
