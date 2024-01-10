@@ -17,7 +17,7 @@
 * [[Lab safety]]
 * [[Waste disposal]]
 * [Chemical inventory](https://docs.google.com/spreadsheets/d/1s9xD0TldwpKejumfCu3w8Pt3SysrjGUIe58-3hbLaiI/edit#gid=0)
-* [-20 inventory](https://docs.google.com/spreadsheets/d/1M22Yk-WKHbxD9Q5ShaAEYyFRnTfoy-x_cGHf50Drs1w/edit#gid=0)
+* [-20C inventory](https://docs.google.com/spreadsheets/d/1M22Yk-WKHbxD9Q5ShaAEYyFRnTfoy-x_cGHf50Drs1w/edit#gid=0)
 * Molecular biology
   * [[Strains we have in the lab]]
   * [[Useful primers we have in the lab]]
@@ -25,7 +25,7 @@
 * [[Buffers and reagents]]
 * [[Protocols library]]
 * [[DNA synthesis and primers]]
-* [[80C Freezer organization]]
+* [[-80C freezer organization]]
 
 ## Dry lab
 * [Using server](https://github.com/glasgowlab/home/wiki/Using-server)
