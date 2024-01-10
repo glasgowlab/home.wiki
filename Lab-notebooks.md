@@ -13,6 +13,7 @@
 **A good lab notebook accomplishes two things:**
 1) it keeps track of your activities in extreme detail day to day as part of the broader goals of your project
 2) it provides a way for someone else to exactly reproduce your sample, experimental results, analysis, method, setup, or anything else.
+
 Lab notebooks are also a standard way to establish intellectual property.
 
 
