@@ -14,10 +14,10 @@
 1) it keeps track of your activities in extreme detail day to day as part of the broader goals of your project
 2) it provides a way for someone else to exactly reproduce your sample, experimental results, analysis, method, setup, or anything else.
 
-Lab notebooks are also a standard way to establish intellectual property.
+Lab notebooks are also standard materials to establish intellectual property.
 
 
-**Any format is fine for a lab notebook**, so long as it does the job (meaning that you update it every day and it respects our policies). Some options include:
+**Any format is fine for a lab notebook**, so long as it does the job (meaning that you update it every day and it complies with our policies). Some options include:
 * OneNote
 * [Evernote](https://evernote.com/) - has a browser and desktop app option, and easy image incorporation + linking to other pages or folders
 * [Jupyter notebooks](https://jupyter.org/)
