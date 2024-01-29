@@ -4,7 +4,7 @@
 
 This enormous sandwich filled the hole in my soul and cost $4.25.
 
-**"Bedrock" sandwich at the bodega at 176 and Broadway**
+**"Bedrock" sandwich at the bodega at 174 and Broadway**
 * Grilled chicken, bacon, avocado, gouda, tomato
 * Some kind of spicy mayo
 * I am automatically suspicious of named foods, but Abdullah at the deli counter talked me into it.   
