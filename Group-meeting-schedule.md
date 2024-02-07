@@ -8,7 +8,7 @@ Mondays at 2:30 pm in the Hammer 5 seminar room
 
 **1/29** Andrew Reckers
 
-**2/7, WEDNESDAY** Belen Sundberg (rescheduled due to BMB event - room TBD)
+**2/7, WEDNESDAY** Belen Sundberg (rescheduled due to BMB event - HHSB LL108A)
 
 **2/12** Journal club / AM: lab cleanup day (with -80 defrost)
 
