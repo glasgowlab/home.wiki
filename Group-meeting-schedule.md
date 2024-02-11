@@ -12,6 +12,7 @@ Mondays at 2:30 pm in the Hammer 5 seminar room
 
 **2/12** Journal club / AM: lab cleanup day (with -80 defrost)
 * Chenlin/Belen, [AF-Cluster](https://www.nature.com/articles/s41586-023-06832-9?utm_campaign=related_content&utm_source=HEALTH&utm_medium=communities)
+* Erin/Emily, [RFDiffusion](https://www.nature.com/articles/s41586-023-06415-8)
 
 **2/19** no group meeting
 
