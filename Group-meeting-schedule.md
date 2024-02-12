@@ -13,6 +13,7 @@ Mondays at 2:30 pm in the Hammer 5 seminar room
 **2/12** Journal club / AM: lab cleanup day (with -80 defrost)
 * Chenlin/Belen, [AF-Cluster](https://www.nature.com/articles/s41586-023-06832-9?utm_campaign=related_content&utm_source=HEALTH&utm_medium=communities)
 * Sav/And, [Transfer learning to leverage larger datasets for improved prediction of protein stability changes](https://www.pnas.org/doi/10.1073/pnas.2314853121)
+* Erin/Emily, [RFDiffusion](https://www.nature.com/articles/s41586-023-06415-8)
 
 **2/19** no group meeting
 
@@ -33,6 +34,5 @@ Mondays at 2:30 pm in the Hammer 5 seminar room
 **4/8** Emily Kilroy & Erin Ahern
 
 **4/15** Journal club
-* Erin/Emily, [RFDiffusion](https://www.nature.com/articles/s41586-023-06415-8)
 * Kyle/Daniel, [Predicting structures of large protein assemblies](https://www.biorxiv.org/content/10.1101/2023.05.16.541003v1)
 * Malcolm, [Conformational ensembles of the human intrinsically disordered proteome](https://www.nature.com/articles/s41586-023-07004-5)
