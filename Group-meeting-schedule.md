@@ -15,6 +15,7 @@ Mondays at 2:30 pm in the Hammer 5 seminar room
 * Erin/Emily, [RFDiffusion](https://www.nature.com/articles/s41586-023-06415-8)
 * Kyle/Daniel, [Predicting structures of large protein assemblies](https://www.biorxiv.org/content/10.1101/2023.05.16.541003v1)
 * Sav/And, [Transfer learning to leverage larger datasets for improved prediction of protein stability changes](https://www.pnas.org/doi/10.1073/pnas.2314853121)
+* Malcolm, [Conformational ensembles of the human intrinsically disordered proteome](https://www.nature.com/articles/s41586-023-07004-5)
 
 **2/19** no group meeting
 
