@@ -17,9 +17,9 @@ Mondays at 2:30 pm in the Hammer 5 seminar room
 
 **2/19** no group meeting
 
-**2/26** Malcolm Wells
+**2/26** no group meeting
 
-**3/4** no group meeting
+**3/4** Malcolm Wells
 
 **3/11** Savannah McBride
 
