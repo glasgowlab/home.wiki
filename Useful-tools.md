@@ -7,3 +7,5 @@
 * [Alphafold multimer](https://cosmic-cryoem.org/tools/alphafoldmultimer/) on COSMIC2 (better than CoLab)
 
 * [PDBSum](https://www.ebi.ac.uk/thornton-srv/databases/pdbsum/) - protein/ligand visualization of structures in 3D, residue conservation, 2D structure and interaction schematic diagrams, breakdown of protein motifs and active sites
+
+* [LigPlot](https://www.ebi.ac.uk/thornton-srv/software/LigPlus/) - 2D ligand-protein interaction diagrams
