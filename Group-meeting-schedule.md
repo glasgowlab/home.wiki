@@ -42,4 +42,4 @@ Mondays at 2:30 pm in the Hammer 5 seminar room
 
 **4/29** Practice Qual: Kyle   
 
-**5/06** Practice Qual: Savannah
+**5/13** Practice Qual: Savannah
