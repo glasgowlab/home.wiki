@@ -38,8 +38,10 @@ Mondays at 2:30 pm in the Hammer 5 seminar room
 * Kyle/Daniel, [Predicting structures of large protein assemblies](https://www.biorxiv.org/content/10.1101/2023.05.16.541003v1)
 * Malcolm, [Conformational ensembles of the human intrinsically disordered proteome](https://www.nature.com/articles/s41586-023-07004-5)
 
-**4/22** Practice thesis prospectus: Malcolm  
+**4/22** no group meeting
 
-**4/29** Practice Qual: Kyle   
+**4/29** Practice thesis prospectus: Malcolm  
 
-**5/13** Practice Qual: Savannah
+**5/13** Practice Qual: Kyle  
+ 
+**5/20** Practice Qual: Savannah
