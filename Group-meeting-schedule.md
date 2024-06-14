@@ -4,7 +4,7 @@ Mondays at 9:30 am in the Hammer 5 seminar room
 
 **6/27** _no group meeting_
 
-**7/1,_ MONDAY AT 2:30 PM_** Andrew Reckers
+**7/1, _MONDAY AT 2:30 PM_** Andrew Reckers
 
 **7/11** Kyle Weber
 
