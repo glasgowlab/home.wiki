@@ -25,3 +25,5 @@ Thursdays at 9:30 am in the Hammer 5 seminar room
 **9/5** Brainstorming & troubleshooting session
 
 **9/12** Savannah McBride
+
+**9/19** Steven Rimmasch
