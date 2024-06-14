@@ -12,13 +12,13 @@ Thursdays at 9:30 am in the Hammer 5 seminar room
 
 **7/25** Journal club / lab cleanup day feat. chemical inventory
 
-**8/1** Chenlin Lu
+**8/1** Emily Kilroy & Erin Ahern, Chloe Allan
 
 **8/8** RosettaCon, _no group meeting_
 
 **8/15** RosettaCon Recap - Belen, Savannah, Daniel, Anum
 
-**8/22** Emily Kilroy and Erin Ahern
+**8/22** Chenlin Lu 
 
 **8/29** Malcolm Wells
 
