@@ -2,9 +2,9 @@ Mondays at 9:30 am in the Hammer 5 seminar room
 
 **6/20** Belen Sundberg
 
-**6/27** no group meeting
+**6/27** _no group meeting_
 
-**7/1, MONDAY AT 2:30 PM** Andrew Reckers
+**7/1,_ MONDAY AT 2:30 PM_** Andrew Reckers
 
 **7/11** Kyle Weber
 
@@ -14,7 +14,7 @@ Mondays at 9:30 am in the Hammer 5 seminar room
 
 **8/1** Chenlin Lu
 
-**8/8** RosettaCon, no group meeting
+**8/8** RosettaCon, _no group meeting_
 
 **8/15** RosettaCon Recap - Belen, Savannah, Daniel, Anum
 
