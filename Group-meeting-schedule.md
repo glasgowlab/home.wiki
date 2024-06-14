@@ -1,4 +1,4 @@
-Mondays at 9:30 am in the Hammer 5 seminar room
+Thursdays at 9:30 am in the Hammer 5 seminar room
 
 **6/20** Belen Sundberg
 
