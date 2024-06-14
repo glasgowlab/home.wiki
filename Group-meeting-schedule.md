@@ -10,9 +10,9 @@ Thursdays at 9:30 am in the Hammer 5 seminar room
 
 **7/18** Daniel Sultanov
 
-**7/25** Journal club / lab cleanup day feat. chemical inventory
+**7/25** Emily Kilroy & Erin Ahern, Chloe Allan
 
-**8/1** Emily Kilroy & Erin Ahern, Chloe Allan
+**8/1** Journal club / lab cleanup day feat. chemical inventory
 
 **8/8** RosettaCon, _no group meeting_
 
