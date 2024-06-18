@@ -9,3 +9,7 @@
 * [PDBSum](https://www.ebi.ac.uk/thornton-srv/databases/pdbsum/) - protein/ligand visualization of structures in 3D, residue conservation, 2D structure and interaction schematic diagrams, breakdown of protein motifs and active sites
 
 * [LigPlot](https://www.ebi.ac.uk/thornton-srv/software/LigPlus/) - 2D ligand-protein interaction diagrams
+
+* [MAGPIE](https://colab.research.google.com/github/glasgowlab/MAGPIE/blob/GoogleColab/MAGPIE_COLAB.ipynb) to visualize and analyze lots of protein-ligand interactions at once, with [tutorial](https://magpie-docs.readthedocs.io/en/latest/Introduction.html)
+
+* [AlphaFold3 server](https://alphafoldserver.com/about)
