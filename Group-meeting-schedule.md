@@ -26,4 +26,8 @@ Thursdays at 9:30 am in the Hammer 5 seminar room
 
 **9/12** Savannah McBride
 
-**9/19** Steven Rimmasch
+**9/19** Guest speaker, Jenn Gamarra
+
+**9/26**  _no group meeting_
+
+**10/3** Steven Rimmasch
