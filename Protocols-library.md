@@ -64,4 +64,5 @@ Add your favorites!
 
 ### Other
 * [[Lyophilizer usage]]
+* [[Plaque assay]]
 * [Autoclave and Glasswash use](https://github.com/glasgowlab/home/wiki/Autoclave-and-Glasswash)
