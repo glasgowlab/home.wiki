@@ -13,3 +13,5 @@
 * [MAGPIE](https://colab.research.google.com/github/glasgowlab/MAGPIE/blob/GoogleColab/MAGPIE_COLAB.ipynb) to visualize and analyze lots of protein-ligand interactions at once, with [tutorial](https://magpie-docs.readthedocs.io/en/latest/Introduction.html)
 
 * [AlphaFold3 server](https://alphafoldserver.com/about)
+
+* [PDB-REDO](https://pdb-redo.eu/) - re-refine old or otherwise non-optimal X-ray crystal structures for a better model
