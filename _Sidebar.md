@@ -7,7 +7,6 @@
 * [[Seminar schedules]]
 * [[How to order]]
 * [[Group meeting schedule]]
-* [[Noteworthy local sandwiches]]
 * [[Lab notebooks]]
 * [[Funding opportunities]]
 
