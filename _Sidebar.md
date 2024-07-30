@@ -9,7 +9,7 @@
 * [[Group meeting schedule]]
 * [[Noteworthy local sandwiches]]
 * [[Lab notebooks]]
-* [[Funding opportunties]]
+* [[Funding opportunities]]
 
 ## Wet lab
 * [[Wet lab basics]]
