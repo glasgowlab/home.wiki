@@ -15,3 +15,5 @@
 * [AlphaFold3 server](https://alphafoldserver.com/about)
 
 * [PDB-REDO](https://pdb-redo.eu/) - re-refine old or otherwise non-optimal X-ray crystal structures for a better model
+
+* [Biogrid](https://thebiogrid.org/) - database of protein-protein interactions and evidence for these
