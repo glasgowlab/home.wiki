@@ -17,3 +17,6 @@
 * [PDB-REDO](https://pdb-redo.eu/) - re-refine old or otherwise non-optimal X-ray crystal structures for a better model
 
 * [Biogrid](https://thebiogrid.org/) - database of protein-protein interactions and evidence for these
+
+* MSA subsampling methods to predict alternate conformations of proteins
+  * [AF-Cluster](https://colab.research.google.com/github/HWaymentSteele/AF_Cluster/blob/main/AFcluster.ipynb) [Link to paper](https://www.nature.com/articles/s41586-023-06832-9)
