@@ -19,4 +19,6 @@
 * [Biogrid](https://thebiogrid.org/) - database of protein-protein interactions and evidence for these
 
 * MSA subsampling methods to predict alternate conformations of proteins
-  * [AF-Cluster](https://colab.research.google.com/github/HWaymentSteele/AF_Cluster/blob/main/AFcluster.ipynb) [Link to paper](https://www.nature.com/articles/s41586-023-06832-9)
+  * [AF-Cluster](https://colab.research.google.com/github/HWaymentSteele/AF_Cluster/blob/main/AFcluster.ipynb) ([paper])(https://www.nature.com/articles/s41586-023-06832-9)
+  * [Rubenstein method](https://github.com/GMdSilva/gms_natcomms_1705932980_data) ([paper])(https://www.nature.com/articles/s41467-024-46715-9)
+  * [Cfold](https://github.com/GMdSilva/gms_natcomms_1705932980_data) ([paper])(https://www.nature.com/articles/s41467-024-51507-2)
