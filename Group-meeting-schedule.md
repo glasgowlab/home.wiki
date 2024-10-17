@@ -8,13 +8,13 @@ Thursdays at 1:00 pm in the Hammer 5 seminar room
 
 **11/14** Journal club / lab cleanup day
 
-**11/21** Brainstorming & troubleshooting session 
+**11/21** PARROTS: Protein Antivirals by Rapid Redesign of Tertiary Structures
 
 **11/28** _no group meeting_
 
 **12/5** Ensemble-activity relationships in lysozymes 
 
-**12/12** Ligand regulation of _E. coli_ PFK-1 
+**12/12** Ligand regulation of _E. coli_ PFK-1
 
 **12/19** Melody Ma's rotation talk: ligand regulation of human PFK-1
 
@@ -24,8 +24,8 @@ Thursdays at 1:00 pm in the Hammer 5 seminar room
 
 **1/9** The molecular basis for epistasis in p53-DNA interactions
 
-**1/16** Engineering metabolite sensors from the GABAB receptor
+**1/16** Brainstorming & troubleshooting session
 
-**1/23** PARROTS: Protein Antivirals by Rapid Redesign of Tertiary Structures
+**1/23** Engineering metabolite sensors from the GABAB receptor
 
 **1/30** Benchmarking PIGEON-FEATHER by NMR-derived PFs
