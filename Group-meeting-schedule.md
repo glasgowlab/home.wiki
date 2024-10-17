@@ -8,7 +8,7 @@ Thursdays at 1:00 pm in the Hammer 5 seminar room
 
 **11/14** Journal club / lab cleanup day
 
-**11/21** PARROTS: Protein Antivirals by Rapid Redesign of Tertiary Structures
+**11/21** PARROTS: Protein Antivirals by Rapid Redesign Of Tertiary Structures
 
 **11/28** _no group meeting_
 
