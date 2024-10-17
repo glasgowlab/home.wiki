@@ -22,7 +22,7 @@ Thursdays at 1:00 pm in the Hammer 5 seminar room
 
 **1/2** Ligand binding and cooperativity in DHFR orthologs
 
-*1/9** The molecular basis for epistasis in p53-DNA interactions
+**1/9** The molecular basis for epistasis in p53-DNA interactions
 
 **1/16** Engineering metabolite sensors from the GABAB receptor
 
