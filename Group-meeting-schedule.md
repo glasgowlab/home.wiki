@@ -1,37 +1,31 @@
 Thursdays at 1:00 pm in the Hammer 5 seminar room
 
-**6/20** Belen Sundberg
+**10/25 _FRIDAY AT 2 PM_** Yeast feast: designing yeast-tethered taste receptor binders as foods
 
-**6/27** _no group meeting_
+**10/31** Predicting ∆Gop from MD simulations
 
-**7/1, _MONDAY AT 2:30 PM_** Andrew Reckers
+**11/7** Evolutionary conservation of conformational changes in VFT-fold proteins
 
-**7/11** Kyle Weber
+**11/14** Journal club / lab cleanup day
 
-**7/18** Daniel Sultanov
+**11/21** Brainstorming & troubleshooting session 
 
-**7/25** Emily Kilroy & Erin Ahern, Chloe Allan
+**11/28** _no group meeting_
 
-**8/1** Journal club / lab cleanup day feat. chemical inventory
+**12/5** Ensemble-activity relationships in lysozymes 
 
-**8/8** RosettaCon, _no group meeting_
+**12/12** Ligand regulation of _E. coli_ PFK-1 
 
-**8/15** RosettaCon Recap - Belen, Savannah, Daniel, Anum
+**12/19** Melody Ma's rotation talk: ligand regulation of human PFK-1
 
-**8/22** Chenlin Lu 
+**12/26** _no group meeting_
 
-**8/29** Malcolm Wells
+**1/2** Ligand binding and cooperativity in DHFR orthologs
 
-**9/5** Brainstorming & troubleshooting session
+*1/9** The molecular basis for epistasis in p53-DNA interactions
 
-**9/12** _no group meeting_
+**1/16** Engineering metabolite sensors from the GABAB receptor
 
-**9/19** Guest speaker, Jenn Gamarra
+**1/23** PARROTS: Protein Antivirals by Rapid Redesign of Tertiary Structures
 
-**9/26** _no group meeting_
-
-**10/3** Steven Rimmasch
-
-**10/10** _no group meeting_
-
-**10/17** Savannah McBride
+**1/30** Benchmarking PIGEON-FEATHER by NMR-derived PFs
