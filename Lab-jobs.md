@@ -1,8 +1,10 @@
-* Enforcing safety rules and safety training - Andrew
-* Making 10X SDS buffer - Andrew
-* Wet autoclave - Malcolm
-* Dry autoclave - Savannah
-* Pouring plates - Emily
-* Occasionally checking safety eyewash - Emily
-* Talking to IT and setting up computers - Kyle
-* Ordering supplies - Anum
+* Safety officer - Belen
+* Flow cytometer maintenance - Daniel
+* Server admins - Kyle + Chenlin
+* FPLC maintenance - Chenlin
+* Dry autoclave - Andrew
+* Wet autoclave - Emily
+* Pouring plates - Erin (also, replacing printer toner)
+* Making comp cells - Kyle + Daniel
+* 10X SDS and TAE buffers - Steven
+* Ordering - Anum
