@@ -8,11 +8,11 @@ Thursdays at 1:00 pm in the Hammer 5 seminar room
 
 **11/14** Journal club / lab cleanup day
 
-**11/21** PARROTS: Protein Antivirals by Rapid Redesign Of Tertiary Structures
+**11/21** Ensemble-activity relationships in lysozymes
 
 **11/28** _no group meeting_
 
-**12/5** Ensemble-activity relationships in lysozymes 
+**12/5** PARROTS: Protein Antivirals by Rapid Redesign Of Tertiary Structures
 
 **12/12** Ligand regulation of _E. coli_ PFK-1
 
