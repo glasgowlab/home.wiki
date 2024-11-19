@@ -19,4 +19,6 @@ Hertz Fellowship Program
 
 NIH Ruth L. Kirschstein Predoctoral Individual National Research Service Award (NRSA) (aka F31 Graduate Fellowship)
 * [F31 program announcement](https://grants.nih.gov/grants/guide/pa-files/PA-23-272.html)
+* Two to three years of funding in a biomedical discipline
+* US citizens or permanent residents
 * [Belen's winning application]() and [summary statement]()
