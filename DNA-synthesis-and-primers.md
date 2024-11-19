@@ -10,7 +10,7 @@ Ask someone in the lab for the login and password information for our accounts.
   * Genes with or without Adapters (3.2kb-5.0kb) - $0.08/bp
   * Gene without Adapters (3.2bp-5.0kb) - $0.09/bp
 
-At Twist, we also have discounts on clonal genes (genes cloned into one of their, or our, vectors); custom vector onboarding; and oligo pools. And we don't pay shippingl
+At Twist, we also have discounts on clonal genes (genes cloned into one of their, or our, vectors); custom vector onboarding; and oligo pools. And we don't pay shipping.
 
 * eBlocks (IDT)
   * 300 to 900 bp
