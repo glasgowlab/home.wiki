@@ -17,12 +17,37 @@ PhRMA Foundation Postdoctoral Fellowship Program
 
 HHMI Hanna Gray Fellowship
 * [Hanna Gray official site](https://www.hhmi.org/programs/hanna-h-gray-fellows)
+* Broadly life sciences (basic and applicable research)
+* Applications open around January
+* Can apply within one year of receiving PhD
+* Non-US citizens can apply as long as you are at a US institution
 
 Life Sciences Research Fellowship (LSRF)
 * [LSRF official site](https://lsrf.org/)
+* Life sciences (broad)
+* Non-US citizens can apply as long as you are at a US institution
 
 Helen Hay Whitney Foundation Research Fellowship
 * [HHWF official site](https://hhwf.org/research-fellowship/)
+* Biological or medical sciences (broad)
+* Can apply within 5 years of receiving PhD (but not sure how far into postdoc)
+* Non-US citizens can apply as long as you are at a US institution
 
 Schmidt Science Fellows
 * [Schmidt Science Fellowship official site](https://schmidtsciencefellows.org/program/overview/)
+
+Human Frontiers Science Program
+* [HFSP official site](https://www.hfsp.org/funding/hfsp-funding/postdoctoral-fellowships)
+* LOI submission around mid May
+* **Must move countries for postdoc**
+* Have long-term fellowships and cross-disciplinary fellowships
+
+Damon Runyon Cancer Research Foundation
+* [Website](https://www.damonrunyon.org/for-scientists/application-guidelines/fellowship#Program%20Description)
+* Theoretical and experimental research relevant to the study of cancer and the search for cancer causes, mechanisms, therapies and prevention
+* Non-US citizens can apply
+
+American Cancer Society
+* [ACR website](https://www.cancer.org/research/we-fund-cancer-research/apply-research-grant/grant-types/postdoctoral-fellowships.html)
+* Must be related to cancer
+* Non-US citizens can apply
