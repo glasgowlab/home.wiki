@@ -9,6 +9,7 @@
 * [[Group meeting schedule]]
 * [[Lab notebooks]]
 * [[Funding opportunities]]
+* [[Philosophy of science]]
 
 ## Wet lab
 * [[Wet lab basics]]
