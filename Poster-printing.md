@@ -1,0 +1,1 @@
+You can print a poster on the 3rd floor in HHSB. The turnaround is 1-2 days (depends if you submit in the morning of afternoon) and you will need our lab’s chartstring to pay (or your credit card if you wish to pay yourself; they don’t accept P-cards). For a 24x36in paper poster the price is ~$54. It closes at 5pm.
