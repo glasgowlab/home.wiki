@@ -60,7 +60,7 @@ Add your favorites!
 * [Analyze intact mass on Compass](https://github.com/glasgowlab/home/wiki/Analyze-intact-mass-on-Compass)
 * [Calibrate MS](https://github.com/glasgowlab/home/wiki/Calibrate-MS)
 * Detailed HDX/MS protocol with the LEAP system
-* Quench buffers
+* [[Quench buffers]]
 
 ### Other
 * [[Lyophilizer usage]]
