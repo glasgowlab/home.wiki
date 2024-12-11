@@ -14,9 +14,9 @@ Thursdays at 1:00 pm in the Hammer 5 seminar room
 
 **12/5** PARROTS: Protein Antivirals by Rapid Redesign Of Tertiary Structures
 
-**12/12** Ligand regulation of _E. coli_ PFK-1
+**12/12** Ligand regulation of PFK-1
 
-**12/19** Melody Ma's rotation talk: ligand regulation of human PFK-1
+**12/19** _no group meeting_
 
 **12/26** _no group meeting_
 
