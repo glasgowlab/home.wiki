@@ -28,6 +28,6 @@ Thursdays at 1:00 pm in the Hammer 5 seminar room
 
 **1/23** Brainstorming & troubleshooting session
 
-**1/23** Engineering metabolite sensors from the GABAB receptor
+**1/30** Engineering metabolite sensors from the GABAB receptor
 
-**1/30** The molecular basis for epistasis in p53-DNA interactions
+**2/6** The molecular basis for epistasis in p53-DNA interactions
