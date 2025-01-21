@@ -22,10 +22,12 @@ Thursdays at 1:00 pm in the Hammer 5 seminar room
 
 **1/2** Ligand binding and cooperativity in DHFR orthologs
 
-**1/9** The molecular basis for epistasis in p53-DNA interactions
+**1/9** _no group meeting_
 
-**1/16** Brainstorming & troubleshooting session
+**1/16** Benchmarking PIGEON-FEATHER by NMR-derived PFs
+
+**1/23** Brainstorming & troubleshooting session
 
 **1/23** Engineering metabolite sensors from the GABAB receptor
 
-**1/30** Benchmarking PIGEON-FEATHER by NMR-derived PFs
+**1/30** The molecular basis for epistasis in p53-DNA interactions
