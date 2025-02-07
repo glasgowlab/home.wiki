@@ -8,7 +8,7 @@ Thursdays at 1:00 pm in the Hammer 5 seminar room
 
 **3/6** Evolutionary conservation of conformational changes in VFT-fold proteins
 
-**3/13** Rotation students: mini-talks
+**3/13** Rotation students: mini-talks (Ethan's birthday)
   * Pranay: Comparing MD-MSMs to HX data using classic and quantum-accurate forcefields
   * Ethan: Rationally engineering controllably inducible transcription factors
   * Matthew: Probing the activation mechanism of the umami receptor
