@@ -1,33 +1,39 @@
 Thursdays at 1:00 pm in the Hammer 5 seminar room
 
-**10/25 _FRIDAY AT 2 PM_** Yeast feast: designing yeast-tethered taste receptor binders as foods
+**2/13** The evolution of human PFK-1 structure
 
-**10/31** Predicting ∆Gop from MD simulations
+**2/20** Ligand regulation in E. coli PFK-1
 
-**11/7** Evolutionary conservation of conformational changes in VFT-fold proteins
+**2/27** _WRC, no group meeting_
 
-**11/14** Journal club / lab cleanup day
+**3/6** Evolutionary conservation of conformational changes in VFT-fold proteins
 
-**11/21** Ensemble-activity relationships in lysozymes
+**3/13** Rotation students: mini-talks
+  * Pranay: Comparing MD-MSMs to HX data using classic and quantum-accurate forcefields
+  * Ethan: Rationally engineering controllably inducible transcription factors
+  * Matthew: Probing the activation mechanism of the umami receptor
 
-**11/28** _no group meeting_
+**3/20** Ensemble-activity relationships in lysozymes
 
-**12/5** PARROTS: Protein Antivirals by Rapid Redesign Of Tertiary Structures
+**3/27** Journal club / lab cleanup day
+  * Shaker cleanup
+  * Flow area cleanup
+  * Back up data
 
-**12/12** Ligand regulation of PFK-1
+**4/3** PARROTS: Protein Antivirals by Rapid Redesign Of Tertiary Structures
 
-**12/19** _no group meeting_
+**4/10** Ligand binding and cooperativity in DHFR orthologs
 
-**12/26** _no group meeting_
+**4/17** _no group meeting_
 
-**1/2** Ligand binding and cooperativity in DHFR orthologs
+**4/24** Engineering metabolite sensors from the GABAB receptor
 
-**1/9** _no group meeting_
+**5/1** Brainstorming & troubleshooting session
 
-**1/16** Benchmarking PIGEON-FEATHER by NMR-derived PFs
+**5/8** Benchmarking PIGEON-FEATHER by NMR-derived PFs
 
-**1/23** Brainstorming & troubleshooting session
+**5/15** _no group meeting_
 
-**1/30** Engineering metabolite sensors from the GABAB receptor
+**5/22** Yeast Feast
 
-**2/6** The molecular basis for epistasis in p53-DNA interactions
+**5/29** The molecular basis for epistasis in p53-DNA interactions
