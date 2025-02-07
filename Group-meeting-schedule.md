@@ -30,10 +30,8 @@ Thursdays at 1:00 pm in the Hammer 5 seminar room
 
 **5/1** Brainstorming & troubleshooting session
 
-**5/8** Benchmarking PIGEON-FEATHER by NMR-derived PFs
+**5/8** Yeast Feast
 
 **5/15** _no group meeting_
 
-**5/22** Yeast Feast
-
-**5/29** The molecular basis for epistasis in p53-DNA interactions
+**5/22** The molecular basis for epistasis in p53-DNA interactions
