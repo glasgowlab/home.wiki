@@ -13,12 +13,12 @@ Thursdays at 1:00 pm in the Hammer 5 seminar room
   * Ethan: Rationally engineering controllably inducible transcription factors
   * Matthew: Probing the activation mechanism of the umami receptor
 
-**3/20** Ensemble-activity relationships in lysozymes
-
-**3/27** Journal club / lab cleanup day
+**3/20** Journal club / lab cleanup day
   * Shaker cleanup
   * Flow area cleanup
   * Back up data
+
+**3/27** Ensemble-activity relationships in lysozymes
 
 **4/3** PARROTS: Protein Antivirals by Rapid Redesign Of Tertiary Structures
 
