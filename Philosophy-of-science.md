@@ -9,3 +9,4 @@ Strategies for thinking creatively and working through difficult problems
 
 How to write good papers
 * [Whitesides' Group: writing a paper](https://onlinelibrary.wiley.com/doi/epdf/10.1002/adma.200400767)
+* [Point of View: Tell me a story (Elife)](https://elifesciences.org/articles/50527)
