@@ -34,4 +34,6 @@ Thursdays at 1:00 pm in the Hammer 5 seminar room
 
 **5/15** _no group meeting_
 
-**5/22** The molecular basis for epistasis in p53-DNA interactions
+**5/22** Guest speaker: Karol Buda
+
+**5/29** The molecular basis for epistasis in p53-DNA interactions
