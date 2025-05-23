@@ -3,7 +3,6 @@ Anum Glasgow
 * Email: ag4522@cumc.columbia.edu
 
 Kyle Weber
-* Phone: 863-514-9945
 * Email: kcw2152@cumc.columbia.edu
 
 Andrew
