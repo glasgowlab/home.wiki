@@ -38,4 +38,4 @@ Thursdays at 1:00 pm in the Hammer 5 seminar room
 
 **5/29** _no group meeting_
 
-**6/5** The molecular basis for epistasis in p53-DNA interactions
+**6/3** Sources of variability and error in p53 HX/MS analysis methods
