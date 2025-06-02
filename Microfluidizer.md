@@ -1,3 +1,4 @@
+**How to operate microfluidizer (100mLs minimum sample)**
 1. Check if cooling unit (metal cylinder with coil) contains any water. If so, loosen clamp and drain. Tighten clamp and fill cooling unit with an ice water mixture. (Depending on how long it takes to process your sample, you may need to drain the water and add more ice periodically). 
 2. If sample port (class cylinder) is empty, fill to top with water. If 70% isopropanol is still present, leave it.
 3. Turn on unit (white switch on left side), then motor (green button on front). Should get noisy. 
