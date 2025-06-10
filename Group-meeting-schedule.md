@@ -1,41 +1,26 @@
 Thursdays at 1:00 pm in the Hammer 5 seminar room
 
-**2/13** The evolution of human PFK-1 structure
+**6/12** Ligand regulation in E. coli and human PFK-1
 
-**2/20** Ligand regulation in E. coli PFK-1
+**6/19** _Juneteenth: no group meeting_
 
-**2/27** _WRC, no group meeting_
+**6/26** PARROTS: Protein Antivirals by Rapid Redesign Of Tertiary Structures
 
-**3/6** Evolutionary conservation of conformational changes in VFT-fold proteins
+**7/3** PFNet: fine-tuned model and benchmarks (+ PFLink)
 
-**3/13** Rotation students: mini-talks (Ethan's birthday)
-  * Ethan: Rationally engineering controllably inducible transcription factors
-  * Matthew: Probing the activation mechanism of the umami receptor
+**7/10** Journal club / lab cleanup day
+  * Chemical inventory
+  * Organize plates and tubes
+  * Back up data on Box & upload lab notebooks to server
 
-**3/20** Journal club / lab cleanup day
-  * Pranay: Comparing MD-MSMs to HX data using classic and quantum-accurate forcefields
-  * Shaker cleanup
-  * Flow area cleanup
-  * Back up data
+**7/17** Ensemble-activity relationships in lysozymes
 
-**3/27** Ensemble-activity relationships in lysozymes
+**7/24** Ligand binding and cooperativity in DHFR orthologs
 
-**4/3** PARROTS: Protein Antivirals by Rapid Redesign Of Tertiary Structures
+**7/31** Yeast Feast (+ Luis' practice poster presentation)
 
-**4/10** Ligand binding and cooperativity in DHFR orthologs
+**8/7** Brainstorming & troubleshooting session
 
-**4/17** _no group meeting_
+**8/14** Engineering metabolite sensors from the GABAB receptor + RosettaCon Recap
 
-**4/24** Engineering metabolite sensors from the GABAB receptor
-
-**5/1** Brainstorming & troubleshooting session
-
-**5/8** Yeast Feast
-
-**5/15** _no group meeting_
-
-**5/22** Guest speaker: Karol Buda
-
-**5/29** _no group meeting_
-
-**6/3** Sources of variability and error in p53 HX/MS analysis methods
+**8/21** Molecular basis for epistasis in p53 mutants
