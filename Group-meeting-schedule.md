@@ -8,11 +8,11 @@ Thursdays at 1:00 pm in the Hammer 5 seminar room
 
 **7/3** PFNet: fine-tuned model and benchmarks (+ PFLink)
 
-**7/10** Will's end-of-rotation presentation: autotuning PIGEON
+**7/10** Ligand binding and cooperativity in DHFR orthologs
 
-**7/17** Ensemble-activity relationships in lysozymes
+**7/17** Will's end-of-rotation presentation: autotuning PIGEON
 
-**7/24** Ligand binding and cooperativity in DHFR orthologs
+**7/24** Ensemble-activity relationships in lysozymes
 
 **7/31** Yeast Feast (+ Luis' practice poster presentation)
 
