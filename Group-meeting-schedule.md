@@ -6,7 +6,7 @@ Thursdays at 1:00 pm in the Hammer 5 seminar room
 
 **6/26** PARROTS: Protein Antivirals by Rapid Redesign Of Tertiary Structures
 
-**7/3** PFNet: fine-tuned model and benchmarks (+ PFLink)
+**7/3, _11 am_** PFNet: fine-tuned model and benchmarks (+ PFLink)
 
 **7/10** Ligand binding and cooperativity in DHFR orthologs
 
