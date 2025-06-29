@@ -30,3 +30,6 @@
 * [[Navigating the scientific literature]]
 * [Ten simple rules for reading a scientific paper](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1008032)
 * Jamie Fraser's [guide to RSS feeds](https://fraserlab.com/philosophy/rss_how_to/)
+
+#### How to write a research proposal
+* [[Structuring a research proposal]]
