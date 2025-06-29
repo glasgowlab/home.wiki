@@ -12,14 +12,19 @@ Strategies for thinking creatively and working through difficult problems
 ## Scholarly activities
 
 How to write good papers
-* [Whitesides' Group: writing a paper](https://onlinelibrary.wiley.com/doi/epdf/10.1002/adma.200400767)
+* [Whitesides Group: writing a paper](https://onlinelibrary.wiley.com/doi/epdf/10.1002/adma.200400767)
 * [Point of View: Tell me a story (Elife)](https://elifesciences.org/articles/50527)
 
 How to make figures
+* Planning figures for papers vs. presentations
 * Beautifying protein structures in PyMOL
   * [PyMOLWiki](https://pymolwiki.org/index.php/Main_Page)
   * A guide to setting up [custom .pymolrc settings](https://yarrowmadrona.substack.com/p/smarter-pymol-1?r=2vn0h2)
   * [[Lab PyMOL visualization settings]]
+* Affinity Designer: helpful links
+  * [Learning portal](https://affinity.serif.com/en-us/learn/)
+  * [YouTube channel](https://www.youtube.com/channel/UC6wX4Z3FIGUhyVbtCCwd4FA)
+  * [Help forums and FAQ](https://forum.affinity.serif.com/)
 
 How to read papers and navigate the scientific literature
 * [[Navigating the scientific literature]]
