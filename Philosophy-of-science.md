@@ -1,21 +1,21 @@
 ## Choosing and solving problems
 
-### Deciding how to spend your time
+#### Deciding how to spend your time
 * [Problem choice and decision trees in science and engineering](https://www.sciencedirect.com/science/article/pii/S0092867424003040)
 * [How to choose a good scientific problem](https://www.sciencedirect.com/science/article/pii/S1097276509006418?via%3Dihub)
 
-### Strategies for thinking creatively and working through difficult problems
+#### Strategies for thinking creatively and working through difficult problems
 * [It takes two to think](https://www.nature.com/articles/s41587-023-02074-2)
 * [Night science](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-019-1800-6)
 * [The importance of stupidity in scientific research ](https://journals.biologists.com/jcs/article/121/11/1771/30038/The-importance-of-stupidity-in-scientific-research)
 
 ## Scholarly activities
 
-### How to write good papers
+#### How to write good papers
 * [Whitesides Group: writing a paper](https://onlinelibrary.wiley.com/doi/epdf/10.1002/adma.200400767)
 * [Point of View: Tell me a story (Elife)](https://elifesciences.org/articles/50527)
 
-### How to make figures
+#### How to make figures
 * Planning figures for papers vs. presentations
 * Beautifying protein structures in PyMOL
   * [PyMOLWiki](https://pymolwiki.org/index.php/Main_Page)
@@ -26,7 +26,7 @@
   * [YouTube channel](https://www.youtube.com/channel/UC6wX4Z3FIGUhyVbtCCwd4FA)
   * [Help forums and FAQ](https://forum.affinity.serif.com/)
 
-### How to read papers and navigate the scientific literature
+#### How to read papers and navigate the scientific literature
 * [[Navigating the scientific literature]]
 * [Ten simple rules for reading a scientific paper](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1008032)
 * Jamie Fraser's [guide to RSS feeds](https://fraserlab.com/philosophy/rss_how_to/)
