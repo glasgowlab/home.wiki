@@ -1,4 +1,4 @@
-**Anum's standard settings**
+## Anum's standard settings
 
 #Basic display settings
 
@@ -27,7 +27,7 @@ set ray_texture, 1 \
 set ray_interior_texture, 1;  \
 set ray_trace_mode, 1
 
-**Chenlin's publication-quality figure settings**
+## Chenlin's publication-quality figure settings
 
 #Basic display settings
 
