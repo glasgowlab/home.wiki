@@ -27,5 +27,5 @@ There are many options: [Zotero](https://www.zotero.org/), [Mendeley](https://ww
 4. It's easy to find stuff using limited information with the search function - like if you only remember the journal, first author's last name, year, or two words in the title.  
 
 ### Get started with using Zotero
-* [Glasgow Lab Zotero group)(https://www.zotero.org/groups/4402994/glasgow_lab)
+* [Glasgow Lab Zotero group](https://www.zotero.org/groups/4402994/glasgow_lab)
 * [Learn how to use Zotero in 30 minutes](https://www.youtube.com/watch?v=BQL_7C-YqBk)
