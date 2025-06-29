@@ -16,7 +16,7 @@
 * [Point of View: Tell me a story (Elife)](https://elifesciences.org/articles/50527)
 
 #### How to make figures
-* Planning figures for papers vs. presentations
+* [[Guide to figure-making]]
 * Beautifying protein structures in PyMOL
   * [PyMOLWiki](https://pymolwiki.org/index.php/Main_Page)
   * A guide to setting up [custom .pymolrc settings](https://yarrowmadrona.substack.com/p/smarter-pymol-1?r=2vn0h2)
