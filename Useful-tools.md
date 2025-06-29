@@ -24,3 +24,5 @@
   * [AF-Cluster](https://colab.research.google.com/github/HWaymentSteele/AF_Cluster/blob/main/AFcluster.ipynb) ([paper](https://www.nature.com/articles/s41586-023-06832-9))
   * [Rubenstein method](https://github.com/GMdSilva/gms_natcomms_1705932980_data) ([paper](https://www.nature.com/articles/s41467-024-46715-9))
   * [Cfold](https://github.com/GMdSilva/gms_natcomms_1705932980_data) ([paper](https://www.nature.com/articles/s41467-024-51507-2))
+
+* [BioEmu CoLabFold](https://colab.research.google.com/github/sokrypton/ColabFold/blob/main/BioEmu.ipynb) - a machine learning method to emulate MD simulations ([preprint](https://www.biorxiv.org/content/10.1101/2024.12.05.626885v2))
