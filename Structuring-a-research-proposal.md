@@ -6,7 +6,7 @@
 * **Hypothesis**
 * 1-2 sentence summary of how you intend to address/fill this knowledge gap.
 
-Depending on the application, any of the following could be a single sentence included in the Intro, or an entire section on its own... \
+Depending on the application, any of the following could be a single sentence included in the Intro, or an entire section on its own...
 * **Broader impact**
 * **Significance**
 * **Novelty**
