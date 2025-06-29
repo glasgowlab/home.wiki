@@ -18,12 +18,13 @@ You can check out new research while you're riding the subway, drinking your cof
 * our #interesting-papers Slack channel!
 
 ## Managing references
-As you grow your knowledge of papers, it's important to keep track of what you learned and where you learned it in one place. Reference managers are super useful for this. Think of it like a virtual library.
+As you grow your knowledge, it's important to keep track of what you learned and where you learned it in one place. Reference managers are super useful for this. Think of it like a virtual library.
 
 There are many options: [Zotero](https://www.zotero.org/), [Mendeley](https://www.mendeley.com/), [Endnote](https://endnote.com/?srsltid=AfmBOoqVmoBbchGf2G9_vJbj0YLFomfmPVw5riC89O6tu17V5ZifyuFX), [Papers](https://www.papersapp.com/), [Paperpile](https://paperpile.com/), [Scrivener](https://scrivener.app/)... but in our lab we use Zotero for several reasons:
-1. Zotero allows us to share references in one place as a group. Folders to improve the organization scheme. For example, Belen and Chenlin have a shared PFK-1 references folder. Daniel and Kyle have a GPCRs folder. I sometimes make folders for specific grants. It's a good idea to make a folder early on for your thesis references. The folder system is not, however, required to collate references as long as they are somewhere in the group library or in your personal library (which is not visible to the group unless you add it there also).
+1. Zotero allows us to share references in one place as a group. Folders improve organization. For example, Belen and Chenlin have a shared PFK-1 folder. Daniel and Kyle have a GPCRs folder. I sometimes make folders for specific grants. It's a good idea to make a folder early on for your thesis references. Folders are not, however, required to collate references as long as they are somewhere in the group library or in your personal library (which is not visible to the group unless you add it there also).
 2. Zotero is compatible with Google Docs, where we write papers/grants collaboratively, via [Zotero Connector](https://www.zotero.org/support/google_docs). There is an [additional plugin](https://www.zotero.org/support/kb/moving_documents_between_word_processors) to seamlessly handle moving references between Google Docs and Microsoft Word (or another word processor). Additionally, there are [browser extensions](https://www.zotero.org/support/connector) for Chrome, Firefox, and Safari so that if you read something interesting, you can just click a button to save it to your Zotero library (and when clicking, you have the option to specify which folder in the library).
-3. You can annotate papers within Zotero, keep notes, and it will also store PDFs.  
+3. You can annotate papers within Zotero, keep notes, and it will also store PDFs.
+4. It's easy to find stuff using limited information with the search function - like if you only remember the journal, first author's last name, year, or two words in the title.  
 
 ### Get started with using Zotero
 * [Glasgow Lab Zotero group)(https://www.zotero.org/groups/4402994/glasgow_lab)
