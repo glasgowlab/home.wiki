@@ -128,7 +128,7 @@ ESM Atlas contains hundreds of millions of predicted protein models from metagen
 
 #use --tmscore-threshold 0.65
 #-a 1 allows to convert to seq but it didn't do anything maybe bec of --format-output
-foldseek easy-search input.pdb /ifs/share/foldseek_database/ESMAtlas30_db/esm input.esm.raw.txt tmp --tmscore-threshold 0.65 -c 0.5 --cov-mode 2 -a 1 --format-output "query,target,fident,mismatch,gapopen,qstart,qend,tstart,tend,evalue,prob,rmsd,lddt,alntmscore,tlen,alnlen,theader"
+foldseek easy-search input.pdb /ifs/share/foldseek_database/ESMAtlas30_db/ESMAtlas30_db/esm input.esm.raw.txt tmp --tmscore-threshold 0.65 -c 0.5 --cov-mode 2 -a 1 --format-output "query,target,fident,mismatch,gapopen,qstart,qend,tstart,tend,evalue,prob,rmsd,lddt,alntmscore,tlen,alnlen,theader"
 ```
 The output is saved in `input.esm.raw.txt`.  
 
