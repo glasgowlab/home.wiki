@@ -83,7 +83,7 @@ Parameters:
     16. `taxname` - (lowest) taxon name (e.g. species name)
     17. `theader` - name of entry from PDB
 
-2. Check thet probabilities of the hits to be in the same SCOP (higher = better). Note that these commands filter by `column id` - if you output different columns or in different sequence you have to change the columd ids (denoted by `$`):
+2. Check that probabilities of the hits to be in the same SCOP (higher = more likely). Note that these commands filter by `column id` - if you output different columns or in different sequence you have to change the columd ids (denoted by `$`):
 ```sh
 awk '$11 {print $0}' input.fsk.raw.txt
 ```
@@ -141,7 +141,6 @@ TM-score range:
 ```sh
 awk {'print $14'} input.esm.raw.txt | sort -u | sed -n '1p;$p'
 ```
-There are only **26** entries with TMs below `TM 0.7` which is great. But some of them are without the DNA-binding domain (probably PBPs or could be even truncated/poorly annotated seqs?). Filter those out (dowload inspect and remove?)
 
 ### IIIB. Download the .pdb files
 1. Get `.pdb` names (save in `ids.txt`) and also add "input.pdb" in the end (can just `echo`):  
