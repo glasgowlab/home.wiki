@@ -1,6 +1,15 @@
 ## Why read papers?
+Lots of good reasons.
+1. Learning about recent work in your field
+2. Learning about work outside the field
+3. Contextualizing your project
+4. Writing your own papers
+5. Staying on top of new methods, datasets, and experimental approaches that could be useful to you now or in the future
 
 ## How to read the literature
+Because your reasons for reading might vary, there are different ways to approach papers.
+1. **Skimming** - sometimes it's not necessary to read the whole paper. You may just be interested in the abstract/methods section/figures and captions. In the end you consume 15-20% of the paper but come away with the main point.
+2. **Deep read** - consume the whole paper with a highlighter and notepad, trying to fully understand what the authors did to get to their conclusions. Google every word you don't know.
 
 ## Keeping up with the latest developments
 Once you build a muscle for it, scanning/reading papers is really fun. It should only take a few hours per week on average to stay on top of new papers in the field. 
