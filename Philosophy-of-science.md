@@ -26,6 +26,7 @@
   * [Learning portal](https://affinity.serif.com/en-us/learn/)
   * [YouTube channel](https://www.youtube.com/channel/UC6wX4Z3FIGUhyVbtCCwd4FA)
   * [Help forums and FAQ](https://forum.affinity.serif.com/)
+* Columbia also has a ChemDraw license. ChemDraw is great for making chemical structures
 
 #### How to read papers and navigate the scientific literature
 * [[Navigating the scientific literature]]
