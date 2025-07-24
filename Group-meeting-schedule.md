@@ -12,7 +12,7 @@ Thursdays at 1:00 pm in the Hammer 5 seminar room
 
 **7/17** Will's end-of-rotation presentation: autotuning PIGEON
 
-**7/24** Ensemble-activity relationships in lysozymes
+**7/24** Energetic shifts guide partial rescue of p53 DNA binding
 
 **7/31** Yeast Feast (+ Luis' practice poster presentation)
 
