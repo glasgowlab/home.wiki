@@ -13,7 +13,7 @@
 
 #### How to write good papers
 * [Whitesides Group: writing a paper](https://onlinelibrary.wiley.com/doi/epdf/10.1002/adma.200400767)
-* [Point of View: Tell me a story (Elife)](https://elifesciences.org/articles/50527)
+* [Point of View: Tell me a story](https://elifesciences.org/articles/50527)
 * [On writing accessible computational science papers](https://www.nature.com/articles/s43588-025-00847-0)
 * [Manuscript outline](https://docs.google.com/document/d/1NnoJ46_jzy5EF2IDuNQ5hTKzcG8F_HirSYeMXjTUe5E/edit?tab=t.0) (make a copy)
 
