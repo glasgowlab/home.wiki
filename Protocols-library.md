@@ -36,6 +36,7 @@ Add your favorites!
 * [Preparing FPLC](https://github.com/glasgowlab/home/wiki/Preparing-FPLC)
 * [[FPLC fraction collector]]
 * [[Cleaning the Sephacryl Column]]
+* [[How to operate microfluidizer (100mLs minimum sample)]]
 
 ### Protein characterization
 * [[SDS-PAGE protocol]]
