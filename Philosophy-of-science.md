@@ -7,6 +7,7 @@
 #### Strategies for thinking creatively and working through difficult problems
 * [It takes two to think](https://www.nature.com/articles/s41587-023-02074-2)
 * [Night science](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-019-1800-6)
+* [Openness guides discovery](https://www.nature.com/articles/s41587-025-02635-7)
 * [The importance of stupidity in scientific research ](https://journals.biologists.com/jcs/article/121/11/1771/30038/The-importance-of-stupidity-in-scientific-research)
 
 ## Scholarly activities
