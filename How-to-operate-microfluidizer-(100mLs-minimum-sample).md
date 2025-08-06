@@ -1,5 +1,7 @@
 # How to Operate Microfluidizer (100 mL Minimum Sample)
 
+!!!!DO NOT FLOW CLUMPY SAMPLE THROUGH THE SYSTEM!!!!
+
 1. **Check if cooling unit** (metal cylinder with coil) contains any water.  
    If so, loosen clamp and drain.  
    **Tighten clamp and fill cooling unit with an ice water mixture.**  
