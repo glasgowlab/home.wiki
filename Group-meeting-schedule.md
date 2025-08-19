@@ -20,7 +20,7 @@ Thursdays at 1:00 pm in the Hammer 5 seminar room
 
 **8/14** Engineering metabolite sensors from the GABAB receptor + RosettaCon Recap
 
-**8/21** Molecular basis for epistasis in p53 mutants
+**8/21** Ensemble-activity relationships in lysozymes
 
 **8/28** Journal club / lab cleanup day
   * Chemical inventory
