@@ -1,28 +1,33 @@
-Thursdays at 1:00 pm in the Hammer 5 seminar room
+Fridays at 2:30 pm in the Hammer 5 seminar room
 
-**6/12** Ligand regulation in E. coli and human PFK-1
+**9/19** Ligand regulation in E. coli and human PFK-1
 
-**6/19** _Juneteenth: no group meeting_
+**9/26** PFNet: fine-tuned model and benchmarks (+ PFLink)
 
-**6/26** PARROTS: Protein Antivirals by Rapid Redesign Of Tertiary Structures
+**10/3** _no group meeting_
 
-**7/3, _11 am_** PFNet: fine-tuned model and benchmarks (+ PFLink)
+**10/10** PARROTS: Protein Antivirals by Rapid Redesign Of Tertiary Structures
 
-**7/10** Ligand binding and cooperativity in DHFR orthologs
+**10/17** Epistatic partial rescue of p53 DNA binding
 
-**7/17** Will's end-of-rotation presentation: autotuning PIGEON
+**10/24** _no group meeting_
 
-**7/24** Energetic shifts guide partial rescue of p53 DNA binding
+**10/31** Yeast Feast
 
-**7/31** Yeast Feast (+ Luis' practice poster presentation)
+**11/7** _no group meeting_
 
-**8/7** Brainstorming & troubleshooting session
+**11/14** Brainstorming & troubleshooting session
 
-**8/14** Engineering metabolite sensors from the GABAB receptor + RosettaCon Recap
+**11/21** _no group meeting_
 
-**8/21** Ensemble-activity relationships in lysozymes
+**11/28** _no group meeting_
 
-**8/28** Journal club / lab cleanup day
+**11/5** Engineering metabolite sensors from the GABAB receptor
+
+**12/5** Ensemble-activity relationships in lysozymes
+
+**12/12** Chenlin's proposal: PFBoost
+
+**12/19** Journal club / lab cleanup day
   * Chemical inventory
-  * Organize plates and tubes
   * Back up data on Box & upload lab notebooks to server
