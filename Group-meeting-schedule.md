@@ -18,16 +18,14 @@ Fridays at 2:30 pm in the Hammer 5 seminar room
 
 **11/14** Brainstorming & troubleshooting session
 
-**11/21** _no group meeting_
+**11/21** Journal club / lab cleanup day
+  * Chemical inventory
+  * Back up data on Box & upload lab notebooks to server
 
 **11/28** _no group meeting_
 
-**11/5** Engineering metabolite sensors from the GABAB receptor
+**12/5** Engineering metabolite sensors from the GABAB receptor
 
-**12/5** Ensemble-activity relationships in lysozymes
+**12/12** Ensemble-activity relationships in lysozymes
 
-**12/12** Chenlin's proposal: PFBoost
-
-**12/19** Journal club / lab cleanup day
-  * Chemical inventory
-  * Back up data on Box & upload lab notebooks to server
+**12/19** Chenlin's proposal: PFBoost
