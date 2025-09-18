@@ -1,8 +1,8 @@
 Fridays at 2:30 pm in the Hammer 5 seminar room
 
-**9/19** Ligand regulation in E. coli and human PFK-1
+**9/19** PFNet: fine-tuned model and benchmarks (+ PFLink)
 
-**9/26** PFNet: fine-tuned model and benchmarks (+ PFLink)
+**9/26** Ligand regulation in E. coli and human PFK-1
 
 **10/3** _no group meeting_
 
