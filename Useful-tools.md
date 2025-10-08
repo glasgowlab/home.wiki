@@ -39,3 +39,5 @@
 * [DL4Proteins Notebook Series](https://github.com/Graylab/DL4Proteins-notebooks) from Gray Lab
 
 * [Robetta Server](https://robetta.bakerlab.org/) and [Old Robetta Server](http://old.robetta.org/) - the old server includes legacy code for making fragment libraries, alanine scanning, and the DNA Interface Residue Scanning server
+
+* [ProDomino](https://github.com/Niopek-Lab/ProDomino) - automated protein domain insertion program. [Paper](https://www.nature.com/articles/s41592-025-02741-z)
