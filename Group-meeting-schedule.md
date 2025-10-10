@@ -29,3 +29,5 @@ Fridays at 2:30 pm in the Hammer 5 seminar room
 **12/12** Ensemble-activity relationships in lysozymes
 
 **12/19** Chenlin's proposal: PFBoost
+
+**1/2** PIGEON-FOOT
