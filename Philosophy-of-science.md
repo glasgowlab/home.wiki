@@ -30,10 +30,11 @@
   * [Help forums and FAQ](https://forum.affinity.serif.com/)
 * Columbia also has a [ChemDraw license](https://library.columbia.edu/collections/eresources/software/chemdraw-activation.html). Use ChemDraw to make chemical structures (as vector art).
 
-#### How to read papers and navigate the scientific literature
+#### How to read and review papers and navigate the scientific literature
 * [[Navigating the scientific literature]]
 * [Ten simple rules for reading a scientific paper](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1008032)
 * Jamie Fraser's [guide to RSS feeds](https://fraserlab.com/philosophy/rss_how_to/)
+* [Any jackass can trash a manuscript, but it takes good scholarship to create one (how MBoC promotes civil and constructive peer review)](https://www.molbiolcell.org/doi/10.1091/mbc.e11-01-0002)
 
 #### How to write a research proposal
 * [[Structuring a research proposal]]
