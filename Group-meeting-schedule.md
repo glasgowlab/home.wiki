@@ -26,8 +26,12 @@ Fridays at 2:30 pm in the Hammer 5 seminar room
 
 **12/5** Engineering metabolite sensors from the GABAB receptor
 
-**12/12** Ensemble-activity relationships in lysozymes
+**12/12** Designing tunable TFs
 
-**12/19** Chenlin's proposal: PFBoost
+**12/19** _no group meeting_
 
 **1/2** PIGEON-FOOT
+
+**1/9** Ensemble-activity relationships in lysozymes
+
+**1/16** Chenlin's proposal: PFBoost
