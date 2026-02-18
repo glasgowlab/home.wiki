@@ -23,3 +23,5 @@ Thursdays at 1 pm in the Hammer 5 seminar room
 **5/14** Designing tunable TFs
 
 **5/28** Comparing DMS vs. HX data
+
+**6/11** Molecular epistasis in p53
