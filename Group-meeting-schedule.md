@@ -2,7 +2,7 @@ Thursdays at 1 pm in the Hammer 5 seminar room
 
 **2/19** Will's talk on his recent work in the Hunt lab
 
-**2/26** PARROTS: Protein Antigen-binders by Rapid Redesign Of Tertiary Structures
+**2/26** __no group meeting (plate reader DEMO DAY)__
 
 **3/5** Yeast Feast / the molecular basis for taste perception
 
@@ -20,8 +20,12 @@ Thursdays at 1 pm in the Hammer 5 seminar room
 
 **4/30** Engineering metabolite sensors from the GABAB receptor
 
-**5/14** Designing tunable TFs
+**5/14** PARROTS: Protein Antigen-binders by Rapid Redesign Of Tertiary Structures
 
 **5/28** Comparing DMS vs. HX data
 
 **6/11** Molecular epistasis in p53
+
+***
+
+**6/18** Designing tunable TFs
