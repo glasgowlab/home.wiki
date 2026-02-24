@@ -60,7 +60,7 @@ Add your favorites!
 * [HDX data analysis workflow](https://github.com/glasgowlab/home/wiki/HDX-data-analysis-workflow)
 * [Analyze intact mass on Compass](https://github.com/glasgowlab/home/wiki/Analyze-intact-mass-on-Compass)
 * [Calibrate MS](https://github.com/glasgowlab/home/wiki/Calibrate-MS)
-* Detailed HDX/MS protocol with the LEAP system
+* [Detailed HDX/MS protocol with the LEAP system](https://docs.google.com/presentation/d/1Xszi1d1ox3QEip33676iWoDs-ExcSWvadSChqHferNs/edit?slide=id.p1#slide=id.p1)
 * [[Quench buffers]]
 
 ### Other
