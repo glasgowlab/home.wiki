@@ -12,7 +12,7 @@ Thursdays at 1 pm in the Hammer 5 seminar room
 
 **3/19** Brainstorming & troubleshooting session
 
-**4/2** Ensemble-activity relationships in lysozymes
+**4/2** Watson–Crick vs. Hoogsteen base pairing in the p53–DNA ensemble
 
 **4/16** Journal club / lab cleanup day
   * Chemical inventory
