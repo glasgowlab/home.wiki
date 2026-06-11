@@ -1,10 +1,13 @@
 * Safety officer - Belen
 * Flow cytometer maintenance - Daniel
-* Server admins - Kyle + Chenlin
+* Server admins - Kyle + Will
 * FPLC maintenance - Chenlin
-* Dry autoclave - Andrew
-* Wet autoclave - Emily
-* Pouring plates - Erin (also, replacing printer toner)
+* Dry autoclave - Andrew + Erika
+* Wet autoclave - Sav + Chloe
+* Pouring plates - Karen
 * Making comp cells - Kyle + Daniel
 * 10X SDS and TAE buffers - Steven
 * Ordering - Anum
+* Plate reader  - Chloe
+* Microfluidizer - Chenlin
+* Printer toner - Kyle
