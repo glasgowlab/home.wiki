@@ -14,7 +14,7 @@ Thursdays at 1 pm in the Hammer 5 seminar room
 
 **7/30** Ensemble-function relationships in lysozymes (Andrew, Savannah)
 
-**8/6** Comparing DMS vs. HX data (Chenlin)
+**8/6 -- no meeting due to RosettaCon**
 
 **8/13** Designing taste-activating proteins (Daniel, Kyle)
 
@@ -25,3 +25,5 @@ Thursdays at 1 pm in the Hammer 5 seminar room
 **9/3** Mechanism of p53 epistatic rescue mutations (Savannah, Andrew)
 
 **9/10** Mechanism of taste perception (Kyle, Daniel, Andrew)
+
+**9/17** Comparing DMS vs. HX data (Chenlin)
