@@ -1,31 +1,27 @@
 Thursdays at 1 pm in the Hammer 5 seminar room
 
-**2/19** Will's talk on his recent work in the Hunt lab
+**6/25** Brainstorming & troubleshooting session
 
-**2/26** __no group meeting (plate reader DEMO DAY)__
-
-**3/5** Yeast Feast / the molecular basis for taste perception
-
-***
-
-*Switching to a 2-week schedule.*
-
-**3/19** Brainstorming & troubleshooting session
-
-**4/2** Watson–Crick vs. Hoogsteen base pairing in the p53–DNA ensemble
-
-**4/16** Journal club / lab cleanup day
-  * Chemical inventory
+**7/2** Journal club / lab cleanup day
+  * Defrost -80 freezer
   * Back up data on Box & upload lab notebooks to server
 
-**4/30** Engineering metabolite sensors from the GABAB receptor
+**7/13 MONDAY** Latest PIGEON improvements (Kyle / Will)
 
-**5/14** PARROTS: Protein Antigen-binders by Rapid Redesign Of Tertiary Structures
+**7/16** p53 collaborations: full-length protein vs. DBD only / Hoogstein vs. WC base-pairing (Savannah, Andrew)
 
-**5/28** Comparing DMS vs. HX data
+**7/23** PARROTS: Protein Antigen-binders by Rapid Redesign Of Tertiary Structures (Belen, Erica, Daniel)
 
-**6/11** Analyzing large pfnet datasets, using lysozyme data
+**7/30** Ensemble-function relationships in lysozymes (Andrew, Savannah)
 
-***
+**8/6** Comparing DMS vs. HX data (Chenlin)
 
-**6/18** Designing tunable TFs
+**8/13** Designing taste-activating proteins (Daniel, Kyle)
+
+**8/20** Mechanism of p53 epistatic rescue mutations (Savannah, Andrew)
+
+**8/27** PFBoost (Savannah, Chenlin)
+
+**9/3** Designing TFs in various ways to do various functions (Karen, Belen / Chenlin / Steven)
+
+**9/10** Mechanism of taste perception (Kyle, Daniel, Andrew)
