@@ -18,10 +18,10 @@ Thursdays at 1 pm in the Hammer 5 seminar room
 
 **8/13** Designing taste-activating proteins (Daniel, Kyle)
 
-**8/20** Mechanism of p53 epistatic rescue mutations (Savannah, Andrew)
+**8/20**Designing TFs in various ways to do various functions (Karen, Belen / Chenlin / Steven)
 
 **8/27** PFBoost (Savannah, Chenlin)
 
-**9/3** Designing TFs in various ways to do various functions (Karen, Belen / Chenlin / Steven)
+**9/3** Mechanism of p53 epistatic rescue mutations (Savannah, Andrew)
 
 **9/10** Mechanism of taste perception (Kyle, Daniel, Andrew)
