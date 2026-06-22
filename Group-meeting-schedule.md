@@ -12,7 +12,7 @@ Thursdays at 1 pm in the Hammer 5 seminar room
 
 **7/23** PARROTS: Protein Antigen-binders by Rapid Redesign Of Tertiary Structures (Belen, Erica, Daniel)
 
-**7/30** Ensemble-function relationships in lysozymes (Andrew, Savannah)
+**7/30** Ensemble-function relationships in lysozymes (Andrew, Savannah, Chloe)
 
 **8/6 -- no meeting due to RosettaCon**
 
