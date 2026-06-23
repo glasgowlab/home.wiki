@@ -12,7 +12,7 @@ Thursdays at 1 pm in the Hammer 5 seminar room
 
 **7/23** PARROTS: Protein Antigen-binders by Rapid Redesign Of Tertiary Structures (Belen, Erica, Daniel)
 
-**7/30** Ensemble-function relationships in lysozymes (Andrew, Savannah, Chloe)
+**7/30** Mechanism of p53 epistatic rescue mutations (Savannah, Andrew)
 
 **8/6 -- no meeting due to RosettaCon**
 
@@ -22,7 +22,7 @@ Thursdays at 1 pm in the Hammer 5 seminar room
 
 **8/27** PFBoost (Savannah, Chenlin)
 
-**9/3** Mechanism of p53 epistatic rescue mutations (Savannah, Andrew)
+**9/3** Ensemble-function relationships in lysozymes (Andrew, Savannah, Chloe)
 
 **9/10** Mechanism of taste perception (Kyle, Daniel, Andrew)
 
