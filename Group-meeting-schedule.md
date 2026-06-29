@@ -16,7 +16,7 @@ Thursdays at 1 pm in the Hammer 5 seminar room
 
 **8/6 -- no meeting due to RosettaCon**
 
-**8/13** Designing taste-activating proteins (Daniel, Kyle)
+**8/13** Designing novel protein modulators of the human sweet taste receptor (Daniel, Kyle)
 
 **8/20** Designing TFs in various ways to do various functions (Karen, Belen / Chenlin / Steven)
 
