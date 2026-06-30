@@ -2,7 +2,7 @@ Thursdays at 1 pm in the Hammer 5 seminar room
 
 **6/25** Brainstorming & troubleshooting session
 
-**7/2** Journal club / lab cleanup day
+**7/2** Will Qual Practice / lab cleanup day
   * Defrost -80 freezer
   * Back up data on Box & upload lab notebooks to server
 
