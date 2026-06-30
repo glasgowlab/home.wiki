@@ -27,3 +27,7 @@ Thursdays at 1 pm in the Hammer 5 seminar room
 **9/10** Mechanism of taste perception (Kyle, Daniel, Andrew)
 
 **9/17** Comparing DMS vs. HX data (Chenlin)
+
+**9/24** Journal club / lab cleanup day
+  * Clean large equipment
+  * Back up data on Box & upload lab notebooks to server
