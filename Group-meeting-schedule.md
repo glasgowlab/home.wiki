@@ -3,7 +3,7 @@ Thursdays at 1 pm in the Hammer 5 seminar room
 **6/25** Brainstorming & troubleshooting session
 
 **7/2** Will Qual Practice / lab cleanup day
-  * Defrost -80 freezer
+  * Clean large equipment
   * Back up data on Box & upload lab notebooks to server
 
 **7/13 MONDAY** Latest PIGEON improvements (Kyle / Will)
@@ -29,5 +29,5 @@ Thursdays at 1 pm in the Hammer 5 seminar room
 **9/17** Comparing DMS vs. HX data (Chenlin)
 
 **9/24** Journal club / lab cleanup day
-  * Clean large equipment
+  * Defrost -80C freezer
   * Back up data on Box & upload lab notebooks to server
