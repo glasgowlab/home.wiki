@@ -10,6 +10,7 @@
 * [[Lab notebooks]]
 * [[Funding opportunities]]
 * [[Philosophy of science]]
+* [[AI policy]]
 
 ## Wet lab
 * [[Wet lab basics]]
