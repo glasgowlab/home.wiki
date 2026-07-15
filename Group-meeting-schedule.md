@@ -8,7 +8,7 @@ Thursdays at 1 pm in the Hammer 5 seminar room
 
 **7/13 MONDAY** Latest PIGEON improvements (Kyle / Will)
 
-**7/16** p53 collaborations: full-length protein vs. DBD only / Hoogstein vs. WC base-pairing (Savannah, Andrew)
+**7/16** no group meeting
 
 **7/23** PARROTS: Protein Antigen-binders by Rapid Redesign Of Tertiary Structures (Belen, Erica, Daniel)
 
