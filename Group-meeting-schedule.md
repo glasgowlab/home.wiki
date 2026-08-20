@@ -20,7 +20,7 @@ Thursdays at 1 pm in the Hammer 5 seminar room
 
 **8/20** Designing TFs in various ways to do various functions (Karen, Belen / Chenlin / Steven)
 
-**8/27** Using MD to understand p53 epistatic rescue mutations (Savannah)
+**8/27** Using MD to understand the mechanism of a p53 epistatic rescue mutant (Savannah)
 
 **9/3** Ensemble-function relationships in lysozymes (Andrew, Savannah, Chloe)
 
