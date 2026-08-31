@@ -22,7 +22,7 @@ Thursdays at 1 pm in the Hammer 5 seminar room
 
 **8/27** Using MD to understand the mechanism of a p53 epistatic rescue mutant (Savannah)
 
-**9/3** Ensemble-function relationships in lysozymes (Andrew, Savannah, Chloe)
+**9/3** no group meeting
 
 **9/10** Mechanism of taste perception (Kyle, Daniel, Andrew)
 
