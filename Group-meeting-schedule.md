@@ -1,33 +1,30 @@
-Thursdays at 1 pm in the Hammer 5 seminar room
+Wednesdays at 10 am in HHSC 305
 
-**6/25** Brainstorming & troubleshooting session
+**10/21** Brainstorming & troubleshooting session
+  * Topics of discussion in the 10/21 tab [here](https://docs.google.com/spreadsheets/d/160j8uvR0PafvbzgV9o05-bethe5JWIR2ccSREby6AIY/edit?gid=753223591#gid=753223591)
 
-**7/2** Will Qual Practice / lab cleanup day
-  * Clean large equipment
-  * Back up data on Box & upload lab notebooks to server
+**10/28** PIGEON-2 developments (Will)
 
-**7/13 MONDAY** Latest PIGEON improvements (Kyle / Will)
+**11/4** STR activation mechanism (Kyle, Daniel)
 
-**7/16** no group meeting
+**11/11** PFBoost (Savannah)
 
-**7/23** PARROTS: Protein Antigen-binders by Rapid Redesign Of Tertiary Structures (Belen, Erica, Daniel)
+**11/18** Two ways to redesign TFs (Karen, Belen, Bissan, Chenlin)
 
-**7/30** Mechanism of p53 epistatic rescue mutations (Savannah, Andrew)
+**11/25 -- no meeting 🦃** 
 
-**8/6 -- no meeting due to RosettaCon**
+**12/2** PARROTS: Protein Antigen-binders by Rapid Redesign Of Tertiary Structures (Belen, Erica)
 
-**8/13** Designing novel protein modulators for the human sweet taste receptor (Daniel, Kyle)
+**12/9** Mechanism of p53 epistatic rescue mutations (Savannah, Andrew)
 
-**8/20** Designing TFs in various ways to do various functions (Karen, Belen / Chenlin / Steven)
+**12/16** Comparing DMS vs. HX data, or a practice job/chalk talk (Chenlin)
 
-**8/27** Using MD to understand the mechanism of a p53 epistatic rescue mutant (Savannah)
+**12/23, 30 -- no meetings 🎄🎄** 
 
-**9/3** no group meeting
+**1/6** How does DNA binding impact full-length p53 vs just the DBD? (Andrew)
 
-**9/10** Mechanism of taste perception (Kyle, Daniel, Andrew)
+**1/13** Designing novel protein modulators for the human sweet taste receptor (Daniel, Kyle)
 
-**9/17** Comparing DMS vs. HX data (Chenlin)
-
-**9/24** Journal club / lab cleanup day
-  * Defrost -80C freezer
+**1/20** Journal club / lab cleanup day
+  * Defrost -80C freezer (really this time)
   * Back up data on Box & upload lab notebooks to server
