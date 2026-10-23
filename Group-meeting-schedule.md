@@ -25,6 +25,8 @@ Wednesdays at 10 am in HHSC 305
 
 **1/13** Designing novel protein modulators for the human sweet taste receptor (Daniel, Kyle)
 
-**1/20** Journal club / lab cleanup day
+**1/20** Ramachandran-based sequence design method (Will)
+
+**1/27** Journal club / lab cleanup day
   * Defrost -80C freezer (really this time)
   * Back up data on Box & upload lab notebooks to server
