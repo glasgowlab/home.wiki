@@ -13,20 +13,24 @@ Wednesdays at 10 am in HHSC 305
 
 **11/25 -- no meeting 🦃** 
 
-**12/2** PARROTS: Protein Antigen-binders by Rapid Redesign Of Tertiary Structures (Belen, Erica)
+**12/2** Journal club 1 
+- Half of lab presents 
 
-**12/9** Mechanism of p53 epistatic rescue mutations (Savannah, Andrew)
+**12/9** PARROTS: Protein Antigen-binders by Rapid Redesign Of Tertiary Structures (Belen, Erica)
 
-**12/16** Comparing DMS vs. HX data, or a practice job/chalk talk (Chenlin)
+**12/16** Mechanism of p53 epistatic rescue mutations (Savannah, Andrew)
 
-**12/23, 30 -- no meetings 🎄🎄** 
+**12/23, 30 -- no meetings 🎄🎄**
 
-**1/6** How does DNA binding impact full-length p53 vs just the DBD? (Andrew)
+**1/6** Comparing DMS vs. HX data, or a practice job/chalk talk (Chenlin)
 
-**1/13** Designing novel protein modulators for the human sweet taste receptor (Daniel, Kyle)
+**1/13** How does DNA binding impact full-length p53 vs just the DBD? (Andrew)
 
-**1/20** Ramachandran-based sequence design method (Will)
+**1/20** Designing novel protein modulators for the human sweet taste receptor (Daniel, Kyle)
 
-**1/27** Journal club / lab cleanup day
-  * Defrost -80C freezer (really this time)
-  * Back up data on Box & upload lab notebooks to server
+**1/27** Ramachandran-based sequence design method (Will)
+
+**2/3** Journal club 2 / lab cleanup day
+- Journal club 2: other half of lab presents 
+- Defrost -80C freezer (really this time)
+- Back up data on Box & upload lab notebooks to server
