@@ -14,7 +14,7 @@ Wednesdays at 10 am in HHSC 305
 **11/25 -- no meeting 🦃** 
 
 **12/2** Journal club 1 
-- Half of lab presents 
+- Savannah, Andrew, Chloe, Chenlin, Will (5 people)
 
 **12/9** PARROTS: Protein Antigen-binders by Rapid Redesign Of Tertiary Structures (Belen, Erica)
 
@@ -31,6 +31,6 @@ Wednesdays at 10 am in HHSC 305
 **1/27** Ramachandran-based sequence design method (Will)
 
 **2/3** Journal club 2 / lab cleanup day
-- Journal club 2: other half of lab presents 
+- Journal club 2: Erica, Belen, Karen, Bissan, Kyle, Daniel (6 people)  
 - Defrost -80C freezer (really this time)
 - Back up data on Box & upload lab notebooks to server
