@@ -9,14 +9,14 @@ Wednesdays at 10 am in HHSC 305
 
 **11/11** PFBoost (Savannah)
 
-**11/18** Two ways to redesign TFs (Karen, Belen, Bissan, Chenlin)
+**11/18** PARROTS: Protein Antigen-binders by Rapid Redesign Of Tertiary Structures (Belen, Erica)
 
 **11/25 -- no meeting 🦃** 
 
 **12/2** Journal club 1 
 - Erica, Belen, Karen, Bissan, Chenlin, Will
 
-**12/9** PARROTS: Protein Antigen-binders by Rapid Redesign Of Tertiary Structures (Belen, Erica)
+**12/9** Two ways to redesign TFs (Karen, Belen, Bissan, Chenlin)
 
 **12/16** Mechanism of p53 epistatic rescue mutations (Savannah, Andrew)
 
