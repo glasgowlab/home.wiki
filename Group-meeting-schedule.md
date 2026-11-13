@@ -9,7 +9,7 @@ Wednesdays at 10 am in HHSC 305
 
 **11/11** PFBoost (Savannah)
 
-**11/18** PARROTS: Protein Antigen-binders by Rapid Redesign Of Tertiary Structures (Belen, Erica)
+**11/18** PFBoost part II (Savannah)
 
 **11/25 -- no meeting 🦃** 
 
@@ -35,3 +35,5 @@ Wednesdays at 10 am in HHSC 305
 
 - Defrost -80C freezer (really this time)
 - Back up data on Box & upload lab notebooks to server
+
+**2/10** PARROTS: Protein Antigen-binders by Rapid Redesign Of Tertiary Structures (Belen, Erica)
