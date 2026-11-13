@@ -18,13 +18,13 @@ Wednesdays at 10 am in HHSC 305
 
 **12/9** Two ways to redesign TFs (Karen, Belen, Bissan, Chenlin)
 
-**12/16** Mechanism of p53 epistatic rescue mutations (Savannah, Andrew)
+**12/16** How does DNA binding impact full-length p53 vs just the DBD? (Andrew)
 
 **12/23, 30 -- no meetings 🎄🎄**
 
 **1/6** Comparing DMS vs. HX data, or a practice job/chalk talk (Chenlin)
 
-**1/13** How does DNA binding impact full-length p53 vs just the DBD? (Andrew)
+**1/13** Mechanism of p53 epistatic rescue mutations (Savannah, Andrew)
 
 **1/20** Designing novel protein modulators for the human sweet taste receptor (Daniel, Kyle)
 
