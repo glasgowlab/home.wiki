@@ -14,7 +14,7 @@ Wednesdays at 10 am in HHSC 305
 **11/25 -- no meeting 🦃** 
 
 **12/2** Journal club 1 
-- Erica, Belen, Karen, Bissan, Chenlin, Will
+- Erica, Belen, Karen, Bissan, Will
 
 **12/9** Two ways to redesign TFs (Karen, Belen, Bissan, Chenlin)
 
@@ -31,7 +31,7 @@ Wednesdays at 10 am in HHSC 305
 **1/27** Ramachandran-based sequence design method (Will)
 
 **2/3** Journal club 2 / lab cleanup day
-- Journal club 2: Savannah, Andrew, Chloe, Kyle, Daniel
+- Journal club 2: Savannah, Andrew, Chloe, Kyle, Daniel, Chenlin
 
 - Defrost -80C freezer (really this time)
 - Back up data on Box & upload lab notebooks to server
